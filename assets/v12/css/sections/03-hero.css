@@ -134,3 +134,8 @@
 .hero__grid { min-height: auto; }
 .hero__map { opacity: 0.75; }
 .hero__grid-bg { background-image: radial-gradient(rgba(22, 125, 192, 0.32) 1.3px, transparent 1.3px); }
+
+/* Taller hero: fills the first screen, content vertically centred */
+.hero { padding-block: clamp(56px, 6vw, 96px) clamp(64px, 7vw, 112px); }
+.hero__grid { min-height: min(880px, calc(100svh - var(--nav-h) - 60px)); }
+@media (max-width: 1023px) { .hero__grid { min-height: 0; } }
