@@ -1,0 +1,21 @@
+/* Upcoming-batch schedule: dense enough for comparison, readable at a glance. */
+.batches__table { overflow: hidden; }
+.batches__month { padding: 14px var(--s-5); background: var(--fog); color: var(--ink); font: 700 .88rem var(--font-display); }
+.batch-row { position: relative; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: var(--s-3); padding: var(--s-5); border-top: 1px solid var(--line); transition: background var(--t-fast); }
+.batch-row:hover { background: var(--mist); }
+.batch-row--next::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--red); }
+.batch-row__date { display: grid; place-items: center; align-content: center; width: 58px; height: 62px; border-radius: var(--r-sm); background: var(--brand-50); color: var(--brand-700); line-height: 1; }
+.batch-row__date b { font: 800 1.35rem var(--font-display); }
+.batch-row__date span { margin-top: 4px; font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+.batch-row__course { min-width: 0; }
+.batch-row__course h3 { font-size: 1rem; }
+.batch-row__course p { margin-top: 3px; color: var(--muted); font-size: .8rem; }
+.batch-row__course .chip { margin-top: 8px; }
+.batch-row__details { display: grid; gap: 6px; grid-column: 2; color: var(--muted); font-size: .8rem; }
+.batch-row__details .chip { width: max-content; }
+.batch-row__price { grid-column: 2; color: var(--ink); font: 800 1rem var(--font-display); }
+.batch-row__actions { display: flex; align-items: center; gap: 8px; grid-column: 2; }
+.batch-row__wa { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: var(--r-sm); color: var(--wa); }
+.batch-row__wa:hover { background: #ecfff3; border-color: var(--wa); }
+@media (min-width: 768px) { .batch-row { grid-template-columns: 68px minmax(240px, 2fr) minmax(130px, 1fr) minmax(110px, .7fr) auto; align-items: center; gap: var(--s-5); padding: var(--s-4) var(--s-5); } .batch-row__date { width: 62px; height: 66px; } .batch-row__details, .batch-row__price, .batch-row__actions { grid-column: auto; } .batch-row__course .chip { display: inline-flex; margin-left: 8px; } .batch-row__details { align-content: center; } }
+@media (max-width: 420px) { .batch-row { padding: var(--s-4); gap: var(--s-2); } .batch-row__date { width: 52px; height: 58px; } .batch-row__course h3 { font-size: .92rem; } }

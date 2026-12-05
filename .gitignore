@@ -1,0 +1,30 @@
+# --- dependencies / generated working files ---
+node_modules/
+tools/v12/cutouts/
+assets/v12/img/icons/src/
+.vercel
+
+# --- old design iterations (kept locally only) ---
+_archive/
+design-v*.html
+designs.html
+docs/screenshots/
+assets/css/designs/
+assets/js/designs/
+
+# --- large source images not used by the live page (webp versions are) ---
+assets/img/people-src/
+assets/img/gen/
+assets/img/gen3/
+assets/img/real/
+assets/img/v10/
+assets/courses/
+assets/img/people-hd/*.png
+assets/img/team-hd/*.png
+assets/img/photos/*.png
+assets/video/*.webm
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/

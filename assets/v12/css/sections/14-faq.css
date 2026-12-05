@@ -1,0 +1,17 @@
+.faq__grid { display: grid; gap: var(--s-7); }
+.faq__grid > div:first-child { display: grid; align-content: start; gap: var(--s-5); }
+.faq__contact { display: grid; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--mist); font-style: normal; }
+.faq__contact a { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-4); border-bottom: 1px solid var(--line); color: var(--brand); }
+.faq__contact a:last-child { border: 0; }
+.faq__contact span { display: grid; color: var(--ink); font-size: var(--fs-small); font-weight: 600; }
+.faq__contact small { color: var(--muted); font-size: .8rem; font-weight: 400; }
+.faq__items { display: grid; gap: var(--s-2); }
+.faq__item { border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
+.faq__button { display: flex; width: 100%; min-height: 64px; align-items: center; justify-content: space-between; gap: var(--s-4); padding: var(--s-4); text-align: left; color: var(--ink); font-weight: 600; }
+.faq__button .icon { color: var(--brand); transition: transform var(--t-mid) var(--ease-out); }
+.faq__button[aria-expanded="true"] .icon { transform: rotate(45deg); }
+.faq__answer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--t-mid) var(--ease-out); }
+.faq__answer > div { overflow: hidden; }
+.faq__button[aria-expanded="true"] + .faq__answer { grid-template-rows: 1fr; }
+.faq__answer p { padding: 0 var(--s-4) var(--s-4); font-size: var(--fs-small); }
+@media (min-width: 850px) { .faq__grid { grid-template-columns: minmax(280px, .75fr) 1.25fr; gap: var(--s-9); } }

@@ -1,0 +1,74 @@
+/* =========================================================================
+   06 Training solutions — corporate feature card + numbered colour tiles + trust bar
+   ========================================================================= */
+.solutions .section-head .lead { margin-inline: auto; }
+
+.solutions__grid { display: grid; gap: var(--s-5); }
+@media (min-width: 1024px) { .solutions__grid { grid-template-columns: 0.95fr 1.05fr; align-items: stretch; } }
+
+/* Corporate card */
+.solutions__corporate {
+  display: grid; grid-template-rows: auto 1fr; overflow: hidden;
+  background: var(--navy); color: #c9d6e6; border-radius: var(--r-xl); box-shadow: var(--shadow-lg);
+}
+.solutions__corporate-media { position: relative; overflow: hidden; aspect-ratio: 16 / 8; }
+.solutions__corporate-media img { width: 100%; height: 100%; object-fit: cover; }
+.solutions__corporate-media::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(to top, var(--navy), transparent); }
+.solutions__live {
+  position: absolute; top: 16px; left: 16px; z-index: 1;
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: var(--r-pill);
+  background: #fff; color: var(--ink); font: 600 0.78rem/1 var(--font-body); box-shadow: var(--shadow-md);
+}
+.solutions__corporate-copy { display: grid; align-content: start; gap: var(--s-4); padding: var(--s-5) var(--s-6) var(--s-6); }
+.solutions__kicker { display: inline-flex; align-items: center; gap: 8px; font: 700 0.74rem/1 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: #8fc4ea; }
+.solutions__corporate h3 { font: 800 clamp(1.7rem, 2.6vw, 2.2rem)/1.1 var(--font-display); color: #fff; }
+.solutions__clients { display: grid; gap: 10px; }
+.solutions__clients > span { font-size: 0.78rem; color: #8ea6c3; }
+.solutions__clients ul { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.solutions__clients li {
+  padding: 8px 14px; border-radius: var(--r-pill); border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff; font: 700 0.86rem/1 var(--font-display);
+  animation: client-glow 6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * 1.5s);
+}
+.solutions__clients li:nth-child(1) { --i: 0; } .solutions__clients li:nth-child(2) { --i: 1; }
+.solutions__clients li:nth-child(3) { --i: 2; } .solutions__clients li:nth-child(4) { --i: 3; }
+@keyframes client-glow { 0%, 20%, 100% { background: transparent; border-color: rgba(255, 255, 255, 0.18); } 8% { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.5); } }
+.solutions__corporate-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: var(--s-2); }
+.solutions__link { display: inline-flex; align-items: center; gap: 6px; color: #fff; font-weight: 600; font-size: 0.92rem; }
+.solutions__link:hover { color: #8fc4ea; }
+
+/* Tiles */
+.solutions__tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-3); }
+@media (max-width: 480px) { .solutions__tiles { grid-template-columns: 1fr; } }
+.solutions__tile {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: grid; align-content: start; gap: 6px; padding: 20px; text-align: left;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
+  transition: transform var(--t-mid) var(--ease-out), box-shadow var(--t-mid), border-color var(--t-fast), color var(--t-mid);
+}
+.solutions__tile::before { /* colour fill sweeps up on hover */
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--c);
+  clip-path: circle(0% at 30px 36px); transition: clip-path 0.6s var(--ease-out);
+}
+.solutions__num { position: absolute; top: 14px; right: 16px; font: 800 1.6rem/1 var(--font-display); color: color-mix(in srgb, var(--c) 18%, white); transition: color var(--t-mid); }
+.solutions__ico { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 6px; border-radius: 12px; color: var(--c); background: color-mix(in srgb, var(--c) 12%, white); transition: background var(--t-mid), color var(--t-mid), transform 0.5s var(--ease-out); }
+.solutions__tile h3 { font: 800 1.05rem/1.2 var(--font-display); color: var(--ink); transition: color var(--t-mid); }
+.solutions__tile p { font-size: 0.84rem; line-height: 1.45; color: var(--muted); transition: color var(--t-mid); }
+.solutions__go { position: absolute; right: 16px; bottom: 16px; color: var(--c); opacity: 0; transform: translate(-6px, 6px); transition: opacity var(--t-mid), transform var(--t-mid) var(--ease-out), color var(--t-mid); }
+.solutions__tile:hover, .solutions__tile:focus-visible { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: transparent; }
+.solutions__tile:hover::before, .solutions__tile:focus-visible::before { clip-path: circle(150% at 30px 36px); }
+.solutions__tile:hover h3, .solutions__tile:focus-visible h3 { color: #fff; }
+.solutions__tile:hover p, .solutions__tile:focus-visible p { color: rgba(255, 255, 255, 0.85); }
+.solutions__tile:hover .solutions__num, .solutions__tile:focus-visible .solutions__num { color: rgba(255, 255, 255, 0.3); }
+.solutions__tile:hover .solutions__ico, .solutions__tile:focus-visible .solutions__ico { background: rgba(255, 255, 255, 0.18); color: #fff; transform: rotate(-8deg); }
+.solutions__tile:hover .solutions__go, .solutions__tile:focus-visible .solutions__go { opacity: 1; transform: none; color: #fff; }
+
+/* Trust bar */
+.solutions__trust {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px;
+  width: fit-content; max-width: 100%; margin: var(--s-6) auto 0; padding: 14px 26px;
+  list-style: none; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow-xs);
+  font: 600 0.88rem/1.2 var(--font-body); color: var(--ink);
+}
+.solutions__trust li { display: flex; align-items: center; gap: 8px; }
+.solutions__trust span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--c); color: #fff; }

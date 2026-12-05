@@ -1,0 +1,76 @@
+/* Global community and map --------------------------------------------- */
+.impact__primary-stats { display: grid; gap: var(--s-6); margin: 0 auto var(--s-6); max-width: 920px; text-align: center; }
+.impact__primary-stats > div { display: grid; justify-items: center; gap: 10px; }
+.impact__primary-stats .icon-tile { width: 52px; height: 52px; border-radius: 13px; }
+.impact__primary-stats .icon { width: 25px; height: 25px; }
+.impact__primary-stats strong { color: var(--ink); font: 800 clamp(2.5rem, 5vw, 3.25rem)/1 var(--font-display); letter-spacing: -.04em; }
+.impact__primary-stats span:last-child { color: var(--muted); font-size: .92rem; }
+.impact__secondary-stats { display: grid; margin: 0 auto var(--s-8); max-width: 1100px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--paper); }
+.impact__secondary-stats li { display: flex; justify-content: center; gap: 6px; padding: 14px 16px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .8rem; text-align: center; }
+.impact__secondary-stats li:last-child { border-bottom: 0; }
+.impact__secondary-stats strong { color: var(--ink); font-family: var(--font-display); }
+.impact__map { position: relative; width: 100%; aspect-ratio: 139 / 70; min-height: 250px; }
+.impact__map > img { width: 100%; height: 100%; object-fit: contain; }
+.impact__place { position: absolute; z-index: 2; width: 14px; height: 14px; translate: -50% -50%; }
+.impact__pin { display: block; width: 14px; height: 14px; border: 3px solid #fff; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 5px rgba(211, 38, 29, .16); animation: impact-pulse 2.2s var(--ease-out) infinite; }
+@keyframes impact-pulse { 0%, 100% { box-shadow: 0 0 0 5px rgba(211, 38, 29, .16); } 50% { box-shadow: 0 0 0 10px rgba(211, 38, 29, 0); } }
+.impact__callout { position: absolute; display: flex; align-items: center; gap: 10px; width: max-content; max-width: 228px; padding: 8px 12px 8px 8px; color: var(--ink); }
+.impact__callout::after { position: absolute; width: 12px; height: 12px; content: ""; background: var(--paper); transform: rotate(45deg); }
+.impact__callout img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.impact__callout p { display: grid; font-size: .68rem; line-height: 1.35; color: var(--muted); }
+.impact__callout strong { color: var(--ink); font: 700 .78rem/1.25 var(--font-display); }
+.impact__callout--icon { max-width: 205px; }
+/* Callout placement — region pins (positions from dotted-map lat/lng → %). */
+.impact__place--na { left: 21.9%; top: 34.6%; }
+.impact__place--na .impact__callout { left: 50%; bottom: 34px; translate: -50% 0; }
+.impact__place--na .impact__callout::after { left: calc(50% - 6px); bottom: -6px; }
+.impact__place--europe { left: 51%; top: 26%; }
+.impact__place--europe .impact__callout { left: 50%; bottom: 34px; translate: -50% 0; }
+.impact__place--europe .impact__callout::after { left: calc(50% - 6px); bottom: -6px; }
+.impact__place--mena { left: 64%; top: 45.8%; }
+.impact__place--mena .impact__callout { right: 34px; top: 50%; translate: 0 -50%; }
+.impact__place--mena .impact__callout::after { right: -6px; top: calc(50% - 6px); }
+.impact__place--karachi { left: 70.1%; top: 44.5%; z-index: 3; }
+.impact__place--karachi .impact__callout { left: 50%; bottom: 34px; translate: -30% 0; }
+.impact__place--karachi .impact__callout::after { left: calc(30% - 6px); bottom: -6px; }
+.impact__place--malaysia { left: 80.6%; top: 58.1%; }
+.impact__place--malaysia .impact__callout { left: 34px; top: 50%; translate: 0 -50%; }
+.impact__place--malaysia .impact__callout::after { left: -6px; top: calc(50% - 6px); }
+/* HQ callout: navy card, the hub of all routes */
+.impact__callout--hq { background: var(--navy); color: #fff; }
+.impact__callout--hq::after { background: var(--navy) !important; }
+.impact__callout--hq strong { color: #fff !important; }
+.impact__callout--hq p { color: #b9c9dd !important; }
+.impact__callout--hq img { background: #fff; padding: 3px; }
+.impact__place--karachi .impact__pin { width: 20px; height: 20px; background: var(--brand); }
+.impact__regions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 12px; margin-top: var(--s-5); font-size: var(--fs-small); color: var(--muted); }
+.impact__regions .chip { transition: background var(--t-fast), color var(--t-fast); }
+.impact__regions .chip:hover { background: var(--brand); color: #fff; }
+.impact__callout p { white-space: nowrap; }
+.impact__locations { display: none; }
+@media (min-width: 560px) { .impact__primary-stats { grid-template-columns: repeat(3, 1fr); } .impact__secondary-stats { grid-template-columns: repeat(2, 1fr); } .impact__secondary-stats li:nth-child(odd) { border-right: 1px solid var(--line); } .impact__secondary-stats li:nth-last-child(-n + 2) { border-bottom: 0; } }
+@media (min-width: 768px) { .impact__secondary-stats { grid-template-columns: repeat(4, 1fr); } .impact__secondary-stats li { border-bottom: 0; border-right: 1px solid var(--line); } .impact__secondary-stats li:last-child { border-right: 0; } }
+@media (max-width: 767px) { .impact__map { min-height: 210px; } .impact__callout { display: none; } .impact__place::after { position: absolute; top: -4px; left: -4px; display: grid; place-items: center; width: 22px; height: 22px; border: 2px solid #fff; border-radius: 50%; background: var(--red); color: #fff; content: attr(data-place); font: 700 .66rem/1 var(--font-body); } .impact__pin { opacity: 0; } .impact__locations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: var(--s-5); padding: 0; list-style: none; } .impact__locations li { display: flex; gap: 9px; font-size: .78rem; line-height: 1.35; } .impact__locations b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; flex: none; font-size: .68rem; } .impact__locations span { display: grid; color: var(--muted); } .impact__locations strong { color: var(--ink); font: 700 .8rem var(--font-display); } }
+@media (max-width: 420px) { .impact__locations { grid-template-columns: 1fr; } }
+
+/* Review fix: callouts read too small next to the reference; scale them up on desktop. */
+@media (min-width: 1100px) {
+  .impact__callout { gap: 12px; padding: 10px 16px 10px 10px; border-radius: 14px; }
+  .impact__callout img { width: 44px; height: 44px; }
+  .impact__callout strong { font-size: 0.92rem; }
+  .impact__callout p { font-size: 0.78rem; }
+}
+
+/* Review fix (mobile): keep the three headline stats side by side instead of a tall stack. */
+@media (max-width: 559px) {
+  .impact__primary-stats { grid-template-columns: repeat(3, 1fr); gap: var(--s-3); }
+  .impact__primary-stats .icon-tile { width: 40px; height: 40px; border-radius: 11px; }
+  .impact__primary-stats .icon { width: 20px; height: 20px; }
+  .impact__primary-stats strong { font-size: clamp(1.45rem, 7vw, 1.9rem); }
+  .impact__primary-stats > div { gap: 6px; font-size: 0.78rem; }
+  .impact__secondary-stats { grid-template-columns: repeat(2, 1fr); }
+  .impact__secondary-stats li:nth-child(odd) { border-right: 1px solid var(--line); }
+}
+.impact__callout--hq { max-width: none; }
+/* Callout text is nowrap; let the card size to its content so text never spills under a pin. */
+.impact__callout, .impact__callout--icon { max-width: none; }

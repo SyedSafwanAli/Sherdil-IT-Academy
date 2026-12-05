@@ -1,0 +1,90 @@
+  <!-- Hero: course discovery and a real view of life at Sherdil. -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <!-- Decorative background: soft brand glows, dotted grid, faint world map, drifting cloud chips -->
+    <div class="hero__bg" aria-hidden="true">
+      <span class="hero__glow hero__glow--blue"></span>
+      <span class="hero__glow hero__glow--red"></span>
+      <span class="hero__glow hero__glow--sky"></span>
+      <span class="hero__grid-bg"></span>
+      <img class="hero__map" src="assets/v12/img/world-dots.svg" width="1390" height="700" alt="">
+      <span class="hero__ring hero__ring--1"></span>
+      <span class="hero__ring hero__ring--2"></span>
+      <span class="hero__chip hero__chip--1" style="--c:#ff9900">AWS</span>
+      <span class="hero__chip hero__chip--2" style="--c:#0078d4">Azure</span>
+      <span class="hero__chip hero__chip--3" style="--c:#34a853">GCP</span>
+      <span class="hero__chip hero__chip--4" style="--c:#ff6a00">Alibaba</span>
+      <span class="hero__chip hero__chip--5" style="--c:#6d4aff">K8s</span>
+      <span class="hero__chip hero__chip--6" style="--c:#0d1b2e">DevOps</span>
+      <svg class="hero__cloud hero__cloud--1" viewBox="0 0 24 24"><path d="M17.5 19H7a5 5 0 1 1 1.2-9.86A6 6 0 0 1 19.6 11 4 4 0 0 1 17.5 19Z"/></svg>
+      <svg class="hero__cloud hero__cloud--2" viewBox="0 0 24 24"><path d="M17.5 19H7a5 5 0 1 1 1.2-9.86A6 6 0 0 1 19.6 11 4 4 0 0 1 17.5 19Z"/></svg>
+      <svg class="hero__cloud hero__cloud--3" viewBox="0 0 24 24"><path d="M17.5 19H7a5 5 0 1 1 1.2-9.86A6 6 0 0 1 19.6 11 4 4 0 0 1 17.5 19Z"/></svg>
+    </div>
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <a class="hero__batch chip chip--red" href="https://academy.sherdil.org/courses/aws-3in1-course-outline/" data-hero-intro>
+          <span class="live-dot" aria-hidden="true"></span>
+          Batch #63 &middot; AWS 3-in-1 &middot; starts 6 Dec
+        </a>
+        <h1 class="display hero__title" id="hero-title" data-hero-intro>Build your future in the <span class="text-brand">cloud</span>.</h1>
+        <p class="lead hero__lead" data-hero-intro>Pakistan's first multi-cloud academy. Master AWS, Microsoft Azure, Google Cloud, Alibaba Cloud and DevOps with live instructor-led classes, hands-on cloud labs and expert mentorship &mdash; online worldwide or on campus in Karachi.</p>
+
+        <form class="hero-search" role="search" data-hero-search novalidate>
+          <label class="sr-only" for="hero-course-search">Search Sherdil courses</label>
+          <div class="hero-search__box">
+            <svg class="icon hero-search__icon" aria-hidden="true"><use href="#i-compass"/></svg>
+            <input class="hero-search__input" id="hero-course-search" type="search" autocomplete="off" placeholder="What do you want to learn? e.g. AWS, Kubernetes" role="combobox" aria-autocomplete="list" aria-controls="hero-course-results" aria-expanded="false" aria-activedescendant="">
+            <button class="btn btn--primary hero-search__submit" type="submit">Search</button>
+          </div>
+          <ul class="hero-search__results" id="hero-course-results" role="listbox" aria-label="Matching courses" hidden></ul>
+        </form>
+
+        <div class="hero__popular" aria-label="Popular course categories" data-hero-intro>
+          <span>Popular:</span>
+          <button type="button" class="chip" data-hero-filter="aws">AWS 3-in-1</button>
+          <button type="button" class="chip" data-hero-filter="azure">Azure 2-in-1</button>
+          <button type="button" class="chip" data-hero-filter="multi">Multi-Cloud Golden</button>
+          <button type="button" class="chip" data-hero-filter="devops">DevOps</button>
+        </div>
+
+        <div class="hero__actions" data-hero-intro>
+          <a class="btn btn--primary" href="#courses">Explore programs <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--secondary" href="https://academy.sherdil.org/free-consultation/">Free career consultation</a>
+        </div>
+
+        <div class="hero__proof" data-hero-intro>
+          <div class="hero__avatars" aria-label="Certified Sherdil alumni">
+            <img class="avatar" src="assets/img/people-hd/azhar-niaz-lg.webp" width="96" height="96" alt="Azhar Niaz, certified Sherdil alumnus">
+            <img class="avatar" src="assets/img/people-hd/fawad-aslam.webp" width="96" height="96" alt="Fawad Aslam, certified Sherdil alumnus">
+            <img class="avatar" src="assets/img/people-hd/kashif-mehmood.webp" width="96" height="96" alt="Kashif Mehmood, certified Sherdil alumnus">
+            <img class="avatar" src="assets/img/people-hd/m-zuber-khatib.webp" width="96" height="96" alt="Mohamed Zuber Khatib, certified Sherdil alumnus">
+          </div>
+          <p><strong>700+</strong> certified professionals <span aria-hidden="true"></span> <strong>10,000+</strong> students trained since 2017</p>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-label="Sherdil training and awards" data-hero-visual>
+        <div class="hero__photo-main" data-hero-parallax="main">
+          <img src="assets/img/photos/training-10pearls-b.webp" width="1000" height="1250" alt="Learners during a Sherdil IT Academy training session">
+        </div>
+        <figure class="hero__photo-small" data-hero-parallax="small">
+          <img src="assets/img/photos/anniv7-award.webp" width="700" height="525" alt="Sherdil team celebrating an academy award">
+          <figcaption>Sherdil community awards</figcaption>
+        </figure>
+        <aside class="float-card hero__next-card" data-hero-parallax="card">
+          <span>Next batch starts in</span>
+          <b class="tabular" data-countdown="2026-12-06T14:00:00+05:00" data-format="compact" data-done="Enrolment open">0d 00h 00m</b>
+          <small>AWS 3-in-1 &middot; Batch #63</small>
+        </aside>
+        <aside class="float-card hero__labs-card" data-hero-parallax="labs">
+          <span class="icon-tile icon-tile--soft icon-tile--sm"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg></span>
+          <p><strong>Hands-on cloud labs</strong><small>Cloud account included</small></p>
+        </aside>
+        <div class="hero__providers" aria-label="Cloud platforms taught">
+          <span><i class="hero__provider-dot hero__provider-dot--aws"></i>AWS</span>
+          <span><i class="hero__provider-dot hero__provider-dot--azure"></i>Azure</span>
+          <span><i class="hero__provider-dot hero__provider-dot--gcp"></i>Google Cloud</span>
+          <span><i class="hero__provider-dot hero__provider-dot--alibaba"></i>Alibaba Cloud</span>
+        </div>
+      </div>
+    </div>
+  </section>

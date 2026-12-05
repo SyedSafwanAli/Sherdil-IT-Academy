@@ -1,0 +1,3 @@
+/* Extra safeguards for controls that are globally positioned in base.css. */
+.fab-wa, .to-top { opacity: 1; }.fab-wa:hover, .to-top:hover { transform: translateY(-3px); }.lightbox { z-index: var(--z-dialog); }.lightbox__close:hover { color: var(--brand); }
+@media (max-width: 480px) { .fab-wa { right: 14px; bottom: 14px; }.to-top { right: 18px; bottom: 76px; } }

@@ -1,0 +1,184 @@
+/* =========================================================================
+   v12 motion layer styles (iSkills-style liveliness). Paired with js/modules/motion.js.
+   ========================================================================= */
+
+/* ---------- Eyebrow underline bar (centred section heads) ---------- */
+.eyebrow--bar { position: relative; padding-bottom: 12px; }
+.eyebrow--bar::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  margin-left: -28px;
+  border-radius: 3px;
+  background: var(--brand);
+  box-shadow: 18px 0 0 -0.5px var(--red); /* small red tail: Sherdil accent */
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s var(--ease-out) 0.2s;
+}
+.eyebrow--bar.is-drawn::after { transform: scaleX(1); }
+
+/* ---------- Hero: floating cards / photo bob (uses `translate`, so it stacks with JS parallax) ---------- */
+@keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+.hero__labs-card { animation: bob 5.5s ease-in-out infinite 0.8s; }
+.hero__photo-small { animation: bob 7s ease-in-out infinite 1.6s; }
+
+/* ---------- WhatsApp FAB ping (like iSkills' live dots) ---------- */
+.fab-wa::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--wa);
+  animation: fab-ping 2.4s var(--ease-out) infinite;
+  pointer-events: none;
+}
+@keyframes fab-ping { 0% { transform: scale(1); opacity: 0.8; } 80%, 100% { transform: scale(1.6); opacity: 0; } }
+
+/* ---------- Reel play button pulse ---------- */
+.reel__play::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  animation: fab-ping 2.2s var(--ease-out) infinite;
+}
+
+/* ---------- World map route arcs ---------- */
+.impact__routes { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.impact__route {
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 5 7;
+  opacity: 0;
+}
+.impact__map.is-routed .impact__route {
+  animation: route-in 1.2s var(--ease-out) forwards, route-flow 1.6s linear infinite;
+  animation-delay: var(--route-delay, 0s), var(--route-delay, 0s);
+}
+@keyframes route-in { from { opacity: 0; } to { opacity: 0.75; } }
+@keyframes route-flow { to { stroke-dashoffset: -24; } }
+@media (max-width: 767px) { .impact__routes { display: none; } }
+
+/* ---------- Batch rows: accent bar grows on hover ---------- */
+.batch-row { transition: background var(--t-fast), transform var(--t-mid) var(--ease-out); }
+.batch-row:hover { transform: translateX(4px); }
+
+/* ---------- Trainer orbit (desktop) ---------- */
+.orbit { display: none; }
+
+@media (min-width: 1024px) {
+  .instructors__grid { display: none; }
+
+  .orbit {
+    --size: min(640px, 70vw);
+    --item: 112px;
+    position: relative;
+    display: block;
+    width: var(--size);
+    height: var(--size);
+    margin: var(--s-4) auto 0;
+  }
+
+  .orbit__ring { position: absolute; border-radius: 50%; border: 1px dashed var(--line-strong); }
+  .orbit__ring--1 { inset: 0; }
+  .orbit__ring--2 { inset: 24%; border-style: solid; border-color: var(--brand-100); }
+
+  /* Centre: Managing Director, with a soft pulsing halo */
+  .orbit__center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    width: 220px;
+    translate: -50% -50%;
+    text-align: center;
+  }
+  .orbit__center img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 5px solid #fff;
+    box-shadow: 0 0 0 10px var(--brand-50), var(--shadow-lg);
+    animation: halo 3.2s ease-in-out infinite;
+  }
+  @keyframes halo {
+    0%, 100% { box-shadow: 0 0 0 10px var(--brand-50), var(--shadow-lg); }
+    50% { box-shadow: 0 0 0 20px rgba(22, 125, 192, 0.08), var(--shadow-lg); }
+  }
+  .orbit__center strong, .orbit__person strong { font: 700 1rem/1.25 var(--font-display); color: var(--ink); }
+  .orbit__center span, .orbit__person span { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+
+  /* Ring of trainers: the track rotates, each person counter-rotates to stay upright */
+  .orbit__track {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    animation: orbit-spin 60s linear infinite;
+  }
+  .orbit__item {
+    --angle: calc(360deg / var(--n) * var(--i) - 90deg);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 170px;
+    margin: calc(var(--item) / -2) 0 0 -85px;
+    transform: rotate(var(--angle)) translate(calc(var(--size) / 2)) rotate(calc(-1 * var(--angle)));
+  }
+  .orbit__person {
+    display: grid;
+    justify-items: center;
+    gap: 3px;
+    text-align: center;
+    animation: orbit-spin 60s linear infinite reverse; /* cancels the track rotation */
+  }
+  .orbit__person img {
+    width: var(--item);
+    height: var(--item);
+    margin-bottom: 8px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 4px solid #fff;
+    box-shadow: var(--shadow-md);
+    transition: transform var(--t-mid) var(--ease-out), box-shadow var(--t-mid);
+  }
+  .orbit__person:hover img, .orbit__person:focus-visible img { transform: scale(1.08); box-shadow: 0 0 0 4px var(--brand-100), var(--shadow-lg); }
+  a.orbit__person:hover strong { color: var(--brand); }
+
+  .orbit.is-paused .orbit__track, .orbit.is-paused .orbit__person { animation-play-state: paused; }
+
+  /* Entrance: ring scales in, people fade in one by one */
+  .js .orbit .orbit__ring, .js .orbit .orbit__center { opacity: 0; scale: 0.85; transition: opacity 0.9s var(--ease-out), scale 0.9s var(--ease-out); }
+  .js .orbit.is-in .orbit__ring, .js .orbit.is-in .orbit__center { opacity: 1; scale: 1; }
+  .js .orbit .orbit__person img { opacity: 0; }
+  .js .orbit.is-in .orbit__person img { opacity: 1; transition: opacity 0.7s var(--ease-out) calc(0.3s + var(--i) * 0.12s), transform var(--t-mid) var(--ease-out), box-shadow var(--t-mid); }
+}
+@keyframes orbit-spin { to { rotate: 360deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit__track, .orbit__person, .orbit__center img { animation: none !important; }
+}
+
+/* Orbit people extend ~one avatar + label beyond the ring; reserve that space. */
+@media (min-width: 1024px) {
+  .orbit { margin: calc(var(--item) * 0.9) auto calc(var(--item) * 1.35); }
+}
+
+/* Section files set thin scrollbars on some scrollers; the site rule is: no inner scrollbars at all. */
+.courses__tabs, .milestones__track, .reels, .stories__alumni, .partners__marquee { scrollbar-width: none; }
+.courses__tabs::-webkit-scrollbar, .milestones__track::-webkit-scrollbar, .reels::-webkit-scrollbar { display: none; }

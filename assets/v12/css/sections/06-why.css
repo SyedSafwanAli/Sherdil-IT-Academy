@@ -1,0 +1,122 @@
+/* =========================================================================
+   05 Why Sherdil — iSkills "signature program" style:
+   intro + stat row + framed photo, colourful feature tiles, fact tiles,
+   and a blue enrolment band with a live countdown.
+   ========================================================================= */
+
+.why__top { display: grid; gap: var(--s-8); align-items: center; margin-bottom: var(--s-7); }
+@media (min-width: 1024px) { .why__top { grid-template-columns: 1.15fr 0.85fr; gap: var(--s-9); } }
+
+.why__intro { display: grid; gap: var(--s-5); }
+.why__tags { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.why__tag {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--r-pill);
+  background: var(--brand-50); color: var(--brand-700); font: 700 0.75rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase;
+}
+.why__tagline { padding-left: 12px; border-left: 1px solid var(--line-strong); font: 600 0.72rem/1 var(--font-body); letter-spacing: 0.08em; color: var(--muted); }
+.why__title { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+.why__lead { font-size: var(--fs-lead); line-height: 1.7; color: var(--body); max-width: 60ch; }
+
+.why__stats { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); padding: 0; margin: 0; list-style: none; }
+.why__stats li { display: flex; align-items: center; gap: 12px; padding-right: var(--s-6); border-right: 1px solid var(--line); }
+.why__stats li:last-child { border-right: 0; padding-right: 0; }
+.why__stats b { display: block; font: 800 1.02rem/1.2 var(--font-display); color: var(--ink); }
+.why__stats small { font-size: 0.78rem; color: var(--muted); }
+.why__stat-ico { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; }
+.why__stat-ico--orange { background: #fff4e5; color: #ea7a00; }
+.why__stat-ico--blue { background: var(--brand-50); color: var(--brand); }
+.why__stat-ico--red { background: var(--red-50); color: var(--red); }
+
+/* Framed photo with trainer caption (like iSkills founder card) */
+.why__photo { position: relative; margin: 0; }
+.why__photo-frame { overflow: hidden; aspect-ratio: 1 / 1.02; border-radius: var(--r-xl) var(--r-xl) 0 0; box-shadow: var(--shadow-lg); }
+.why__photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+.why__photo-cap {
+  display: flex; align-items: center; gap: 12px; padding: 14px 18px;
+  background: var(--paper); border: 1px solid var(--line); border-top: 0; border-radius: 0 0 var(--r-xl) var(--r-xl); box-shadow: var(--shadow-md);
+}
+.why__photo-cap img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: center 15%; }
+.why__photo-cap b { display: block; font: 700 0.98rem/1.2 var(--font-display); color: var(--ink); }
+.why__photo-cap small { font-size: 0.78rem; color: var(--muted); }
+.why__photo-badge {
+  position: absolute; left: -22px; top: 58%;
+  display: flex; align-items: center; gap: 12px; padding: 12px 18px 12px 12px;
+  background: var(--brand); color: #fff; border-radius: var(--r-md); box-shadow: 0 18px 40px -16px rgba(22, 125, 192, 0.8);
+  animation: why-float 5s ease-in-out infinite;
+}
+.why__photo-badge .icon-tile { background: rgba(255, 255, 255, 0.18); }
+.why__photo-badge b { display: block; font: 700 0.98rem/1.2 var(--font-display); }
+.why__photo-badge small { font-size: 0.74rem; opacity: 0.85; }
+@keyframes why-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+
+/* Colourful feature tiles */
+.why__tiles { display: grid; gap: var(--s-4); padding: 0; margin: 0 0 var(--s-4); list-style: none; }
+@media (min-width: 640px) { .why__tiles { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .why__tiles { grid-template-columns: repeat(4, 1fr); } }
+.why__tile {
+  --tc: var(--brand); --tb: var(--brand-50);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 14px; padding: 20px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
+  transition: transform var(--t-mid) var(--ease-out), box-shadow var(--t-mid), border-color var(--t-fast);
+}
+.why__tile::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--tc); transform: scaleX(0); transform-origin: left; transition: transform 0.5s var(--ease-out); }
+.why__tile:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: transparent; }
+.why__tile:hover::after { transform: scaleX(1); }
+.why__tile-ico { display: grid; place-items: center; width: 52px; height: 52px; flex: none; border-radius: 14px; background: var(--tb); color: var(--tc); transition: transform 0.5s var(--ease-out), background var(--t-mid), color var(--t-mid); }
+.why__tile:hover .why__tile-ico { transform: rotate(-8deg) scale(1.08); background: var(--tc); color: #fff; }
+.why__tile h3 { font: 800 1.08rem/1.2 var(--font-display); color: var(--tc); }
+.why__tile p { margin-top: 3px; font-size: 0.84rem; line-height: 1.45; color: var(--body); }
+.why__tile--purple { --tc: #7c3aed; --tb: #f3edff; }
+.why__tile--green { --tc: #059669; --tb: #e7f8f1; }
+.why__tile--blue { --tc: var(--brand); --tb: var(--brand-50); }
+.why__tile--orange { --tc: #ea7a00; --tb: #fff4e5; }
+
+/* Small fact tiles */
+.why__facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-3); padding: 0; margin: 0 0 var(--s-6); list-style: none; }
+@media (min-width: 768px) { .why__facts { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1100px) { .why__facts { grid-template-columns: repeat(6, 1fr); } }
+.why__facts li {
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center;
+  padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
+  transition: transform var(--t-mid) var(--ease-out), border-color var(--t-fast);
+}
+.why__facts li:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+.why__fact-ico { grid-row: span 2; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--c); background: color-mix(in srgb, var(--c) 12%, white); }
+.why__facts b { font: 700 0.86rem/1.2 var(--font-display); color: var(--ink); }
+.why__facts small { font-size: 0.74rem; color: var(--muted); }
+
+/* Enrolment band */
+.btn--yellow { --btn-bg: #f5b301; --btn-fg: #0d1b2e; }
+.btn--yellow:hover { --btn-bg: #ffc61a; }
+.enroll-band {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: grid; gap: var(--s-5); align-items: center;
+  padding: 26px 30px; border-radius: var(--r-lg);
+  background: var(--brand); color: #fff;
+}
+.enroll-band::before, .enroll-band::after { /* slow drifting rings */
+  content: ""; position: absolute; z-index: -1; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.12);
+  animation: band-drift 14s ease-in-out infinite alternate;
+}
+.enroll-band::before { width: 340px; height: 340px; right: -80px; top: -170px; }
+.enroll-band::after { width: 220px; height: 220px; left: 30%; bottom: -150px; animation-delay: -6s; }
+@keyframes band-drift { to { transform: translate(-40px, 20px) scale(1.1); } }
+.enroll-band__ico { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: rgba(255, 255, 255, 0.16); }
+.enroll-band__copy b { display: block; font: 800 1.35rem/1.25 var(--font-display); }
+.enroll-band__copy b span { color: #ffd34d; }
+.enroll-band__copy small { font-size: 0.86rem; opacity: 0.9; }
+.enroll-band__timer { display: grid; justify-items: center; gap: 6px; }
+.enroll-band__label { font: 600 0.68rem/1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; }
+.enroll-band__units { display: flex; align-items: flex-start; gap: 6px; }
+.enroll-band__units span { display: grid; justify-items: center; gap: 4px; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.9; }
+.enroll-band__units b { display: grid; place-items: center; min-width: 48px; height: 46px; border-radius: 10px; background: rgba(4, 30, 60, 0.35); font: 800 1.35rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.enroll-band__units i { font-style: normal; font-weight: 800; margin-top: 10px; opacity: 0.7; }
+.enroll-band__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.enroll-band__actions small { flex-basis: 100%; text-align: center; font-size: 0.72rem; opacity: 0.85; }
+@media (min-width: 1100px) {
+  .enroll-band { grid-template-columns: auto 1fr auto auto; gap: var(--s-6); }
+  .enroll-band__actions small { text-align: center; }
+}
+@media (max-width: 1099px) { .enroll-band { justify-items: center; text-align: center; } }
+@media (min-width: 1024px) { .why__stats { flex-wrap: nowrap; gap: var(--s-4); } .why__stats li { padding-right: var(--s-4); } .why__stats small { white-space: nowrap; } }

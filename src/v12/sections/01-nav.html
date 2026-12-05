@@ -1,0 +1,61 @@
+  <header class="site-nav" data-nav>
+    <div class="site-nav__bar">
+      <div class="site-nav__inner container">
+        <a class="site-nav__brand" href="#top" aria-label="Sherdil IT Academy home">
+          <img src="assets/img/live/academylogo-small.webp" width="44" height="44" alt="Sherdil IT Academy logo">
+          <span><strong>Sherdil</strong><small>IT Academy</small></span>
+        </a>
+        <nav class="site-nav__links" aria-label="Primary navigation">
+          <a href="#top" data-nav-link>Home</a>
+          <button class="site-nav__trigger" type="button" aria-expanded="false" aria-controls="courses-menu" data-menu-trigger="courses">Courses <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <button class="site-nav__trigger" type="button" aria-expanded="false" aria-controls="programs-menu" data-menu-trigger="programs">Programs <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <a href="#batches" data-nav-link>Upcoming Batches</a><a href="#about" data-nav-link>About</a><a href="#stories" data-nav-link>Success Stories</a>
+          <button class="site-nav__trigger" type="button" aria-expanded="false" aria-controls="resources-menu" data-menu-trigger="resources">Resources <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <a href="#contact" data-nav-link>Contact</a>
+        </nav>
+        <div class="site-nav__actions"><a class="site-nav__phone" href="https://wa.me/923318367709"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"/></svg>+92 331 8367709</a><a class="btn btn--primary btn--sm" href="#batches">Enroll Now</a></div>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <div class="site-nav__menus" aria-label="Course and resource menus">
+      <section class="mega-menu" id="courses-menu" data-menu="courses" aria-label="Courses" hidden>
+        <div class="mega-menu__grid container">
+          <div class="mega-menu__rail" role="tablist" aria-label="Course categories">
+            <button role="tab" aria-selected="true" aria-controls="course-cloud" id="course-tab-cloud" data-course-tab="cloud">Cloud Computing</button>
+            <button role="tab" aria-selected="false" aria-controls="course-multi" id="course-tab-multi" data-course-tab="multi">Multi-Cloud &amp; Career</button>
+            <button role="tab" aria-selected="false" aria-controls="course-devops" id="course-tab-devops" data-course-tab="devops">DevOps</button>
+          </div>
+          <div class="mega-menu__course-list">
+            <div role="tabpanel" id="course-cloud" aria-labelledby="course-tab-cloud" data-course-panel="cloud">
+              <a href="https://academy.sherdil.org/courses/aws-3in1-course-outline/"><b class="provider-badge provider-badge--aws">AWS</b><span><strong>AWS 3-in-1 — Weekends #63</strong><small>Three AWS associate certifications in one batch</small></span><em>PKR 90,000</em></a>
+              <a href="https://academy.sherdil.org/courses/aws-3in1-weekdays/"><b class="provider-badge provider-badge--aws">AWS</b><span><strong>AWS 3-in-1 — Weekdays #64</strong><small>A weekday route through the AWS associate track</small></span><em>PKR 42,000</em></a>
+              <a href="https://academy.sherdil.org/courses/aws-fundamentals/"><b class="provider-badge provider-badge--aws">AWS</b><span><strong>AWS Fundamentals: One-Day Training</strong><small>A practical introduction to core AWS services</small></span><em>PKR 5,000</em></a>
+              <a href="https://academy.sherdil.org/courses/azure-2-in-1-course-outline/"><b class="provider-badge provider-badge--azure">AZ</b><span><strong>Azure 2-in-1</strong><small>Administrator and Security Engineer preparation</small></span><em>PKR 90,000</em></a>
+              <a href="https://academy.sherdil.org/courses/google-cloud-masterclass/"><b class="provider-badge provider-badge--gcp">GCP</b><span><strong>Google Cloud Masterclass</strong><small>Live cloud theory and hands-on labs</small></span><em>PKR 90,000</em></a>
+              <a href="https://academy.sherdil.org/courses/alibaba-2-in-1-course-outline/"><b class="provider-badge provider-badge--alibaba">ALI</b><span><strong>Alibaba Cloud 2-in-1</strong><small>Two Alibaba Cloud certifications</small></span><em>PKR 125,000</em></a>
+              <a href="https://academy.sherdil.org/courses/cloud-computing-bootcamp-for-teens/"><b class="provider-badge provider-badge--aws">AWS</b><span><strong>Cloud Computing Bootcamp for Teens</strong><small>Cloud learning for young learners</small></span><em>PKR 30,000</em></a>
+            </div>
+            <div role="tabpanel" id="course-multi" aria-labelledby="course-tab-multi" data-course-panel="multi" hidden>
+              <a href="https://academy.sherdil.org/courses/aws-gcp-alibaba-weekday/"><b class="provider-badge provider-badge--multi">MULTI</b><span><strong>Multi-Cloud Golden — Weekdays #19</strong><small>AWS, Azure, Google Cloud and Alibaba Cloud</small></span><em>PKR 175,000</em></a>
+              <a href="https://academy.sherdil.org/courses/aws-gcp-alibaba/"><b class="provider-badge provider-badge--multi">MULTI</b><span><strong>Multi-Cloud Golden — Weekends #20</strong><small>The Golden track for working professionals</small></span><em>PKR 175,000</em></a>
+              <a href="https://academy.sherdil.org/courses/aws-gcp-alibaba-azure-weekday/"><b class="provider-badge provider-badge--multi">MULTI</b><span><strong>Golden with FREE AZ-104 training</strong><small>Multi-cloud with Azure training included</small></span><em>PKR 120,000</em></a>
+              <a href="https://academy.sherdil.org/courses/multicloud-premium-course/"><b class="provider-badge provider-badge--multi">MULTI</b><span><strong>Multicloud Premium #3</strong><small>Premium programme with 1-on-1 mentorship</small></span><em>PKR 300,000</em></a>
+              <a href="https://academy.sherdil.org/courses/professional-diploma-in-multicloud/"><b class="provider-badge provider-badge--multi">MULTI</b><span><strong>Professional Diploma</strong><small>A structured multi-cloud engineering track</small></span><em>PKR 245,000</em></a>
+              <a href="https://academy.sherdil.org/courses/sherdil-multicloud-mentorship-program/"><b class="provider-badge provider-badge--career">PRO</b><span><strong>Mentorship Program</strong><small>Guided, mentor-led career progression</small></span><em>Contact for fee</em></a>
+              <a href="https://academy.sherdil.org/courses/professional-freelancing/"><b class="provider-badge provider-badge--career">PRO</b><span><strong>Freelancing Launchpad</strong><small>Upwork and Fiverr practical training</small></span><em>PKR 20,000</em></a>
+            </div>
+            <div role="tabpanel" id="course-devops" aria-labelledby="course-tab-devops" data-course-panel="devops" hidden>
+              <a href="https://academy.sherdil.org/courses/devops-engineer/"><b class="provider-badge provider-badge--devops">OPS</b><span><strong>Certified DevOps Engineer</strong><small>Linux, Docker, Kubernetes and CI/CD</small></span><em>PKR 90,000</em></a>
+              <a href="https://academy.sherdil.org/courses/devops-bootcamp/"><b class="provider-badge provider-badge--devops">OPS</b><span><strong>DevOps 1-Day BootCamp</strong><small>A concise hands-on DevOps introduction</small></span><em>Contact for fee</em></a>
+            </div>
+          </div>
+          <aside class="mega-menu__next card"><img src="assets/img/photos/training-10pearls-a.webp" width="480" height="320" alt="Sherdil instructor leading a training session"><span class="chip chip--red"><i class="live-dot"></i>Starts soon</span><strong>AWS 3-in-1 #63</strong><small>6 Dec 2026 · Online</small><span class="mega-menu__countdown tabular" data-countdown="2026-12-06T14:00:00+05:00" data-format="compact">Starts soon</span><a class="btn btn--primary btn--sm" href="#batches">View batch</a></aside>
+        </div>
+        <div class="mega-menu__footer"><div class="container"><a href="https://academy.sherdil.org/courses/">All courses <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://academy.sherdil.org/course-category/upcoming-global-trainings/">Upcoming batches <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://academy.sherdil.org/course-category/cloud-speciality-courses/">Cloud specialty courses <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+      </section>
+      <section class="menu-card container" id="programs-menu" data-menu="programs" aria-label="Programs" hidden><a href="https://academy.sherdil.org/co-learning-space/"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span><strong>Co-Learning Space</strong><small>Learn alongside an active community.</small></span></a><a href="https://academy.sherdil.org/sherdil-elearning/"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span><strong>Sherdil E-Learning</strong><small>23 self-paced courses, available 24/7.</small></span></a><a href="https://academy.sherdil.org/sponsorship/"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span><strong>Sponsorship Program</strong><small>Support for motivated learners.</small></span></a><a href="https://academy.sherdil.org/free-consultation/"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span><strong>Free Career Consultation</strong><small>Choose a path with practical guidance.</small></span></a></section>
+      <section class="menu-card menu-card--resources container" id="resources-menu" data-menu="resources" aria-label="Resources" hidden><a href="https://academy.sherdil.org/students-success-stories/">Students' Success Stories</a><a href="https://academy.sherdil.org/students-feedback/">Students Feedback</a><a href="https://academy.sherdil.org/gallery/">Gallery</a><a href="https://academy.sherdil.org/faqs/">FAQs</a><a href="https://academy.sherdil.org/case-studies/">Case Studies</a><a href="https://academy.sherdil.org/our-clients/">Our Clients</a><a href="https://academy.sherdil.org/sherdil-updates/">Sherdil Updates</a></section>
+    </div>
+    <div class="site-nav__overlay" data-nav-overlay hidden></div>
+    <aside class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" hidden><div class="mobile-nav__head"><strong>Menu</strong><button type="button" data-nav-close aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><nav><a href="#top">Home</a><details><summary>Courses</summary><a href="#courses">Browse all courses</a><a href="#batches">Upcoming batches</a></details><details><summary>Programs</summary><a href="https://academy.sherdil.org/co-learning-space/">Co-Learning Space</a><a href="https://academy.sherdil.org/sherdil-elearning/">Sherdil E-Learning</a><a href="https://academy.sherdil.org/sponsorship/">Sponsorship Program</a><a href="https://academy.sherdil.org/free-consultation/">Free Career Consultation</a></details><a href="#batches">Upcoming Batches</a><a href="#about">About</a><a href="#stories">Success Stories</a><details><summary>Resources</summary><a href="https://academy.sherdil.org/students-success-stories/">Success Stories</a><a href="https://academy.sherdil.org/faqs/">FAQs</a><a href="https://academy.sherdil.org/gallery/">Gallery</a></details><a href="#contact">Contact</a></nav><div class="mobile-nav__actions"><a class="btn btn--primary" href="#batches">Enroll Now</a><a class="btn btn--secondary" href="https://wa.me/923318367709"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp us</a></div></aside>
+  </header>

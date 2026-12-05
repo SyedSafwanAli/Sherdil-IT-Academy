@@ -1,0 +1,13 @@
+/* Partners and clients -------------------------------------------------- */
+.partners .section-head { margin-bottom: var(--s-6); }
+.partners .section-head p { color: var(--muted); }
+.partners__marquees { display: grid; gap: 16px; overflow: hidden; }
+.partners__marquee { overflow: hidden; padding-block: 5px; mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
+.partners__track { display: flex; width: max-content; animation: partners-scroll 40s linear infinite; }
+.partners__marquee--reverse .partners__track { animation-direction: reverse; }
+.partners__marquee:hover .partners__track { animation-play-state: paused; }
+.partners__set { display: flex; gap: 16px; padding-right: 16px; }
+.partners__set img { width: 160px; height: 80px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--paper); object-fit: contain; filter: grayscale(1); opacity: .72; transition: filter var(--t-mid), opacity var(--t-mid), border-color var(--t-fast); }
+.partners__set img:hover { border-color: var(--line-strong); filter: grayscale(0); opacity: 1; }
+@keyframes partners-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .partners__track { animation: none; } .partners__marquee { overflow-x: auto; mask-image: none; } }
