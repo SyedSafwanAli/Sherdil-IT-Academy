@@ -1615,3 +1615,19 @@ html[data-theme="dark"] .c2__price b, html[data-theme="dark"] .c2 h3 a { color: 
 .about__copy, .partners--slide, .partners__viewport { min-width: 0; max-width: 100%; }
 .partners__viewport { width: 100%; }
 @media (max-width: 1024px) { .about { grid-template-columns: minmax(0, 1fr); } }
+
+.c2__media > img { display: none; }
+.course-art { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 8%; overflow: hidden; background: linear-gradient(100deg, rgba(3,16,39,.96) 5%, rgba(4,26,56,.85) 52%, rgba(2,34,67,.25)), url('../../v13/courses/cloud-infrastructure-v2.png') center / cover; color: #fff; }
+.course-art__eyebrow { position: relative; z-index: 1; color: #92d9ff; font-size: clamp(.55rem, .8vw, .7rem); font-weight: 800; letter-spacing: .13em; }
+.course-art strong { position: relative; z-index: 1; max-width: 68%; margin-top: 12px; color: #fff; font-size: clamp(1.1rem, 1.6vw, 1.55rem); line-height: 1.18; }
+.course-art__icon { position: absolute; right: 7%; bottom: 9%; width: 27%; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.35); border-radius: 30%; background: rgba(255,255,255,.13); backdrop-filter: blur(10px); transform: rotate(-8deg); }
+.course-art__icon img { width: 90%; height: 90%; object-fit: contain; }
+.course-art__number { position: absolute; right: 8%; top: 8%; color: rgba(255,255,255,.45); font-weight: 800; letter-spacing: .12em; }
+.course-art--2, .course-art--6 { background-color: #1d5e76; background-blend-mode: screen, normal; }
+.course-art--3, .course-art--8 { background-color: #51347a; background-blend-mode: screen, normal; }
+.course-art--4, .course-art--5 { background-color: #835119; background-blend-mode: screen, normal; }
+.course-art--7, .course-art--9 { background-color: #126356; background-blend-mode: screen, normal; }
+.c2 .course__trainer { display: flex !important; padding-top: 4px; }
+.c2 .course__trainer img, .c2 .course__trainer .initials { width: 38px; height: 38px; flex: none; }
+.c2 .course__trainer b { font-size: .72rem; text-transform: none; }
+.c2 .course__trainer .pill-mini { display: none; }
