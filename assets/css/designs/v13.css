@@ -1616,7 +1616,7 @@ html[data-theme="dark"] .c2__price b, html[data-theme="dark"] .c2 h3 a { color: 
 .partners__viewport { width: 100%; }
 @media (max-width: 1024px) { .about { grid-template-columns: minmax(0, 1fr); } }
 
-.c2__media > img { display: none; }
+.c2__media > img { display: block; }
 .course-art { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 8%; overflow: hidden; background: linear-gradient(100deg, rgba(3,16,39,.96) 5%, rgba(4,26,56,.85) 52%, rgba(2,34,67,.25)), url('../../v13/courses/cloud-infrastructure-v2.png') center / cover; color: #fff; }
 .course-art__eyebrow { position: relative; z-index: 1; color: #92d9ff; font-size: clamp(.55rem, .8vw, .7rem); font-weight: 800; letter-spacing: .13em; }
 .course-art strong { position: relative; z-index: 1; max-width: 68%; margin-top: 12px; color: #fff; font-size: clamp(1.1rem, 1.6vw, 1.55rem); line-height: 1.18; }
@@ -1641,3 +1641,11 @@ html[data-theme="dark"] .c2__price b, html[data-theme="dark"] .c2 h3 a { color: 
 .course-art--7 { background-image: url('../../v13/courses/featured-azure.png'); }
 .course-art--8 { background-image: url('../../v13/courses/featured-devops.png'); }
 .course-art--9 { background-image: url('../../v13/courses/featured-gcp.png'); }
+
+/* Instructor-led covers, matching the academy's navy and blue palette. */
+.course-art { background: radial-gradient(circle at 83% 48%, #176aa5, transparent 38%), linear-gradient(135deg, #071a35, #0b3155); }
+.course-art > .course-art__eyebrow, .course-art > strong, .course-art > .course-art__portrait { display: block; }
+.course-art__eyebrow { max-width: 58%; }
+.course-art strong { max-width: 58%; font-size: clamp(1rem, 1.4vw, 1.35rem); }
+.course-art__portrait { position: absolute; right: 6%; top: 50%; transform: translateY(-50%); width: 33%; aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 4px solid rgba(255,255,255,.9); background: #1269a7; box-shadow: 0 0 0 7px rgba(126,203,255,.16); color: white; text-align: center; align-content: center; font-size: clamp(1.4rem, 3vw, 2.5rem); font-weight: 800; }
+.course-art__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: top; }

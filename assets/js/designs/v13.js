@@ -134,21 +134,6 @@
   }
 })();
 
-(function () {
-  document.querySelectorAll('.course.c2').forEach(function (card, index) {
-    var media = card.querySelector('.c2__media'), title = card.querySelector('h3'), category = card.querySelector('.c2__tag');
-    if (!media || !title || !category) return;
-    var artwork = document.createElement('span');
-    artwork.className = 'course-art course-art--' + (index + 1);
-    var icon = card.dataset.cat.indexOf('devops') !== -1 ? 'layers' : card.dataset.cat.indexOf('multi') !== -1 ? 'globe' : 'cloud';
-    artwork.innerHTML = '<span class="course-art__eyebrow"></span><strong></strong><span class="course-art__icon"><img alt="" src="assets/v13/icons3d/duo/web/' + icon + '.webp"></span><span class="course-art__number"></span>';
-    artwork.querySelector('.course-art__eyebrow').textContent = category.textContent + ' / SHERDIL IT ACADEMY';
-    artwork.querySelector('strong').textContent = title.textContent;
-    artwork.querySelector('.course-art__number').textContent = '0' + (index + 1);
-    media.appendChild(artwork);
-  });
-})();
-
 /* ==========================================================================
    design-v13 additions: theme toggle + pointer specular highlight on mirror cards
    ========================================================================== */
