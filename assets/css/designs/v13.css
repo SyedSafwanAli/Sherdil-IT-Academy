@@ -1631,3 +1631,13 @@ html[data-theme="dark"] .c2__price b, html[data-theme="dark"] .c2 h3 a { color: 
 .c2 .course__trainer img, .c2 .course__trainer .initials { width: 38px; height: 38px; flex: none; }
 .c2 .course__trainer b { font-size: .72rem; text-transform: none; }
 .c2 .course__trainer .pill-mini { display: none; }
+
+/* Featured images, tailored to each course subject. */
+.course-art { background-size: cover; background-position: center; background-blend-mode: normal; }
+.course-art > * { display: none; }
+.course-art--1, .course-art--5 { background-image: url('../../v13/courses/featured-aws.png'); }
+.course-art--2, .course-art--3, .course-art--6 { background-image: url('../../v13/courses/featured-multicloud.png'); }
+.course-art--4 { background-image: url('../../v13/courses/featured-teens.png'); }
+.course-art--7 { background-image: url('../../v13/courses/featured-azure.png'); }
+.course-art--8 { background-image: url('../../v13/courses/featured-devops.png'); }
+.course-art--9 { background-image: url('../../v13/courses/featured-gcp.png'); }
