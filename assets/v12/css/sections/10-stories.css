@@ -225,7 +225,7 @@
 @media (max-width: 1023px) { .spot__marquee { height: 380px; } }
 
 /* =========================================================================
-   Reels v2 — own section after courses; centred carousel; active reel in a
+   Reels v2, own section after courses; centred carousel; active reel in a
    phone frame; muted videos loop continuously (like importedvitamins.vercel.app)
    ========================================================================= */
 .reels-section { padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); }

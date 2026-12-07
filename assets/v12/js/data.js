@@ -1,5 +1,5 @@
 /* =========================================================================
-   v12 content — VERIFIED from academy.sherdil.org (fetched 2026-12-05).
+   v12 content, VERIFIED from academy.sherdil.org (fetched 2026-12-05).
    Never add numbers, dates, prices or people that are not on the official site.
    Used by: modules/courses.js, modules/batches.js, modules/stories.js and tools/v12/build.mjs
    ========================================================================= */
@@ -32,22 +32,22 @@ export const FILTERS = [
 
 /*
  * Course fields
- *  id, img (thumbnail-style banner made by tools/v12/make_banners.py — real trainer cut-outs / real photos only), title, provider (PROVIDERS key), tags (extra filter ids), url (official),
+ *  id, img (thumbnail-style banner made by tools/v12/make_banners.py, real trainer cut-outs / real photos only), title, provider (PROVIDERS key), tags (extra filter ids), url (official),
  *  price (number|null), priceLabel (display), was (verified strike price, optional), priceNote,
  *  start (ISO date|null), mode[], schedule, duration, batch, trainer {name, img|null}, certs (codes), blurb
  */
 export const COURSES = [
   {
-    id: 'aws-63', img: 'assets/v12/img/courses/aws-3in1-800.webp', title: 'AWS 3-in-1 — Batch #63 (Weekends)', provider: 'aws', tags: ['aws'],
+    id: 'aws-63', img: 'assets/v12/img/courses/aws-3in1-800.webp', title: 'AWS 3-in-1, Batch #63 (Weekends)', provider: 'aws', tags: ['aws'],
     url: `${SITE}/courses/aws-3in1-course-outline/`,
     price: 72500, priceLabel: 'PKR 72,500', was: 'PKR 90,000', priceNote: 'Year-end lump-sum offer · or 3 × PKR 30,000',
-    start: '2026-12-06T14:00:00+05:00', mode: ['Online'], schedule: 'Sat–Sun · 2–4 PM PKT', duration: '~4 months', batch: '#63',
+    start: '2026-12-06T14:00:00+05:00', mode: ['Online'], schedule: 'Sat-Sun · 2-4 PM PKT', duration: '~4 months', batch: '#63',
     trainer: { name: 'Nausherwan Khan Adil', img: 'assets/img/team-hd/Nausherwan-Khan-Adil.webp' },
     certs: ['SAA', 'SOA', 'DVA'],
     blurb: 'Solutions Architect, SysOps Administrator and Developer Associate in one weekend batch, with hands-on AWS labs.',
   },
   {
-    id: 'golden-19', img: 'assets/v12/img/courses/multicloud-golden-800.webp', title: 'Multi-Cloud Golden — Batch #19 (Weekdays)', provider: 'multi', tags: ['multi', 'aws', 'azure', 'gcp', 'alibaba'],
+    id: 'golden-19', img: 'assets/v12/img/courses/multicloud-golden-800.webp', title: 'Multi-Cloud Golden, Batch #19 (Weekdays)', provider: 'multi', tags: ['multi', 'aws', 'azure', 'gcp', 'alibaba'],
     url: `${SITE}/courses/aws-gcp-alibaba-weekday/`,
     price: 175000, priceLabel: 'PKR 175,000',
     start: '2026-12-07', mode: ['Online', 'Onsite'], schedule: 'Weekdays', duration: null, batch: '#19',
@@ -61,10 +61,10 @@ export const COURSES = [
     price: 5000, priceLabel: 'PKR 5,000',
     start: '2026-12-18', mode: ['Online', 'Onsite'], schedule: 'One day', duration: '1 day', batch: null,
     trainer: null, certs: ['CORE AWS'],
-    blurb: 'A one-day introduction to core AWS services — the fastest way to see if cloud is for you.',
+    blurb: 'A one-day introduction to core AWS services, the fastest way to see if cloud is for you.',
   },
   {
-    id: 'golden-20', img: 'assets/v12/img/courses/multicloud-golden-800.webp', title: 'Multi-Cloud Golden — Batch #20 (Weekends)', provider: 'multi', tags: ['multi', 'aws', 'azure', 'gcp', 'alibaba'],
+    id: 'golden-20', img: 'assets/v12/img/courses/multicloud-golden-800.webp', title: 'Multi-Cloud Golden, Batch #20 (Weekends)', provider: 'multi', tags: ['multi', 'aws', 'azure', 'gcp', 'alibaba'],
     url: `${SITE}/courses/aws-gcp-alibaba/`,
     price: 175000, priceLabel: 'PKR 175,000',
     start: '2026-12-19', mode: ['Online', 'Onsite'], schedule: 'Weekends', duration: null, batch: '#20',
@@ -81,7 +81,7 @@ export const COURSES = [
     blurb: 'Welcome kit, AWS LMS access, exam account access and AWS lab practice for young learners.',
   },
   {
-    id: 'aws-64', img: 'assets/v12/img/courses/aws-3in1-weekdays-800.webp', title: 'AWS 3-in-1 — Batch #64 (Weekdays)', provider: 'aws', tags: ['aws'],
+    id: 'aws-64', img: 'assets/v12/img/courses/aws-3in1-weekdays-800.webp', title: 'AWS 3-in-1, Batch #64 (Weekdays)', provider: 'aws', tags: ['aws'],
     url: `${SITE}/courses/aws-3in1-weekdays/`,
     price: 42000, priceLabel: 'PKR 42,000',
     start: '2027-01-05', mode: ['Online', 'Onsite'], schedule: 'Weekdays', duration: null, batch: '#64',
@@ -89,7 +89,7 @@ export const COURSES = [
     blurb: 'The same AWS 3-in-1 curriculum in a weekday batch.',
   },
   {
-    id: 'premium-3', img: 'assets/v12/img/courses/multicloud-premium-800.webp', title: 'Multicloud Premium — Batch #3', provider: 'multi', tags: ['multi', 'mentorship'],
+    id: 'premium-3', img: 'assets/v12/img/courses/multicloud-premium-800.webp', title: 'Multicloud Premium, Batch #3', provider: 'multi', tags: ['multi', 'mentorship'],
     url: `${SITE}/courses/multicloud-premium-course/`,
     price: 300000, priceLabel: 'PKR 300,000',
     start: '2027-01-08', mode: ['Online'], schedule: null, duration: null, batch: '#3',
@@ -97,10 +97,10 @@ export const COURSES = [
     blurb: 'Premium multi-cloud programme with 1-on-1 mentorship for serious career switchers.',
   },
   {
-    id: 'azure-25', img: 'assets/v12/img/courses/azure-2in1-800.webp', title: 'Azure 2-in-1 — Batch #25', provider: 'azure', tags: ['azure'],
+    id: 'azure-25', img: 'assets/v12/img/courses/azure-2in1-800.webp', title: 'Azure 2-in-1, Batch #25', provider: 'azure', tags: ['azure'],
     url: `${SITE}/courses/azure-2-in-1-course-outline/`,
     price: 90000, priceLabel: 'PKR 90,000',
-    start: '2027-01-16', mode: ['Online'], schedule: 'Sat–Sun', duration: '~4 months', batch: '#25',
+    start: '2027-01-16', mode: ['Online'], schedule: 'Sat-Sun', duration: '~4 months', batch: '#25',
     trainer: { name: 'Muhammad Usman Khan', img: 'assets/img/team-hd/M.Usman-New.webp' }, certs: ['AZ-104', 'AZ-500'],
     blurb: 'Azure Administrator (AZ-104) and Azure Security Engineer (AZ-500) in one batch.',
   },
@@ -117,14 +117,14 @@ export const COURSES = [
     url: `${SITE}/courses/google-cloud-masterclass/`,
     price: 90000, priceLabel: 'PKR 90,000', start: null, mode: ['Online'], schedule: null, duration: null, batch: null,
     trainer: { name: 'Muhammad Usman Khan', img: 'assets/img/team-hd/M.Usman-New.webp' }, certs: ['MASTERCLASS'],
-    blurb: 'Theory, hands-on labs and discussion across Google Cloud — from Pakistan\'s exclusive GCP training provider.',
+    blurb: 'Theory, hands-on labs and discussion across Google Cloud, from Pakistan\'s exclusive GCP training provider.',
   },
   {
     id: 'devops-engineer', img: 'assets/v12/img/courses/devops-engineer-800.webp', title: 'Sherdil Certified DevOps Engineer', provider: 'devops', tags: ['devops'],
     url: `${SITE}/courses/devops-engineer/`,
     price: 90000, priceLabel: 'PKR 90,000', start: null, mode: ['Online'], schedule: null, duration: '~4 months', batch: null,
     trainer: { name: 'Muhammad Saqib', img: 'assets/img/team-hd/Muhammad-Saqib-DP.webp' }, certs: ['LINUX', 'K8S', 'CI/CD'],
-    blurb: 'Linux, Docker, Kubernetes and CI/CD pipelines — the full DevOps toolchain, hands-on.',
+    blurb: 'Linux, Docker, Kubernetes and CI/CD pipelines, the full DevOps toolchain, hands-on.',
   },
   {
     id: 'diploma', img: 'assets/v12/img/courses/diploma-800.webp', title: 'Professional Diploma in Multi-Cloud Engineering', provider: 'multi', tags: ['multi'],
@@ -155,7 +155,7 @@ export const COURSES = [
     blurb: 'The Golden multi-cloud programme with Azure AZ-104 training included free.',
   },
   {
-    id: 'freelancing', img: 'assets/v12/img/courses/freelancing-800.webp', title: 'Professional Freelancing Launchpad — Upwork & Fiverr', provider: 'career', tags: ['mentorship'],
+    id: 'freelancing', img: 'assets/v12/img/courses/freelancing-800.webp', title: 'Professional Freelancing Launchpad, Upwork & Fiverr', provider: 'career', tags: ['mentorship'],
     url: `${SITE}/courses/professional-freelancing/`,
     price: 20000, priceLabel: 'PKR 20,000', start: null, mode: ['Online'], schedule: null, duration: null, batch: null,
     trainer: null, certs: ['UPWORK', 'FIVERR'],
@@ -165,7 +165,7 @@ export const COURSES = [
 
 export const ELEARNING = {
   title: 'Sherdil E-Learning',
-  blurb: '23 self-paced courses — Multi-Cloud, DevOps, Linux and more. Learn 24/7 at your own pace.',
+  blurb: '23 self-paced courses, Multi-Cloud, DevOps, Linux and more. Learn 24/7 at your own pace.',
   url: `${SITE}/sherdil-elearning/`,
 };
 
@@ -180,14 +180,14 @@ export const TESTIMONIALS = [
 ];
 
 export const ALUMNI = [
-  { name: 'Azhar Niaz', cert: 'AWS Solutions Architect – Associate', provider: 'aws', img: 'assets/img/people-hd/azhar-niaz-lg.webp', certImg: 'assets/img/certs/azhar-niaz.webp' },
+  { name: 'Azhar Niaz', cert: 'AWS Solutions Architect - Associate', provider: 'aws', img: 'assets/img/people-hd/azhar-niaz-lg.webp', certImg: 'assets/img/certs/azhar-niaz.webp' },
   { name: 'Kashif Mehmood', cert: 'Azure Security Engineer Associate', provider: 'azure', img: 'assets/img/people-hd/kashif-mehmood.webp', certImg: 'assets/img/certs/kashif-mehmood.webp' },
   { name: 'Mohamed Zuber Khatib', cert: 'Google Associate Cloud Engineer', provider: 'gcp', img: 'assets/img/people-hd/m-zuber-khatib.webp', certImg: 'assets/img/certs/m-zuber-khatib.webp' },
   { name: 'SM Qamar Shamim', cert: 'Alibaba Cloud Associate', provider: 'alibaba', img: 'assets/img/people-hd/sm-qamar-shamim.webp', certImg: 'assets/img/certs/sm-qamar-shamim.webp' },
   { name: 'Muhammad Immaduddin', cert: 'Kubernetes Administrator (CKA)', provider: 'devops', img: 'assets/img/people-hd/m-immaduddin.webp', certImg: 'assets/img/certs/m-immaduddin.webp' },
-  { name: 'Fawad Aslam', cert: 'AWS Solutions Architect – Associate', provider: 'aws', img: 'assets/img/people-hd/fawad-aslam.webp', certImg: 'assets/img/certs/fawad-aslam.webp' },
+  { name: 'Fawad Aslam', cert: 'AWS Solutions Architect - Associate', provider: 'aws', img: 'assets/img/people-hd/fawad-aslam.webp', certImg: 'assets/img/certs/fawad-aslam.webp' },
   { name: 'Muhammad Saad Khan', cert: 'Azure Administrator Associate', provider: 'azure', img: 'assets/img/people-hd/m-saad-azure.webp', certImg: 'assets/img/certs/m-saad-azure.webp' },
-  { name: 'Hassan Ali Jauhar', cert: 'AWS Solutions Architect – Associate', provider: 'aws', img: 'assets/img/people-hd/hassan-ali-jauhar.webp', certImg: 'assets/img/certs/hassan-ali-jauhar.webp' },
+  { name: 'Hassan Ali Jauhar', cert: 'AWS Solutions Architect - Associate', provider: 'aws', img: 'assets/img/people-hd/hassan-ali-jauhar.webp', certImg: 'assets/img/certs/hassan-ali-jauhar.webp' },
 ];
 
 /** Upcoming (dated) courses sorted by start date. */
@@ -201,7 +201,7 @@ export const formatDate = (iso, opts = { day: 'numeric', month: 'short', year: '
  * TO ADD A STUDENT VIDEO: put the vertical MP4 (H.264, ~720x1280, muted-friendly) in
  * assets/video/reels/<slug>.mp4 and set `video` to that path. Optionally set `instagram`
  * to the reel's own URL. Until a video is set, the card shows the student's real photo and
- * opens their certificate instead of a player — so nothing on the page is a dead button.
+ * opens their certificate instead of a player, so nothing on the page is a dead button.
  */
 const REEL_VIDEOS = {
   // PLACEHOLDERS until real student videos arrive: Sherdil's own academy loops, cropped to 9:16.

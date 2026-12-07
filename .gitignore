@@ -28,3 +28,15 @@ assets/video/*.webm
 .DS_Store
 Thumbs.db
 .vscode/
+
+# --- design-v13 is the live page on Vercel (served at / via vercel.json) ---
+!design-v13.html
+!assets/css/designs/
+assets/css/designs/*
+!assets/css/designs/v13.css
+!assets/js/designs/
+assets/js/designs/*
+!assets/js/designs/v13.js
+# v13 source renders / originals (web versions are committed)
+assets/v13/**/*.png
+tools/v12/nav-icons.html

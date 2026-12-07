@@ -77,7 +77,7 @@
 @media (max-width: 767px) { .hero__providers { max-width: none; right: 8px; flex-wrap: nowrap; gap: 5px; } .hero__providers span { padding: 5px 7px; font-size: 0.64rem; } }
 
 /* =========================================================================
-   Hero background — fills the white space without competing with the copy
+   Hero background, fills the white space without competing with the copy
    ========================================================================= */
 .hero { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(180deg, #f3f8fd 0%, #ffffff 70%); }
 .hero__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }

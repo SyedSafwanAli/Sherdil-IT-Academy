@@ -1,5 +1,5 @@
 /* =========================================================================
-   04 Explore courses — category tabs, search, "upcoming only" toggle,
+   04 Explore courses, category tabs, search, "upcoming only" toggle,
    KnowledgeHut-style cards rendered from data.js. Static HTML is the no-JS
    fallback. Listens to window `sherdil:filter` (detail = filter id).
    ========================================================================= */

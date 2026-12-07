@@ -20,7 +20,7 @@
 .impact__callout p { display: grid; font-size: .68rem; line-height: 1.35; color: var(--muted); }
 .impact__callout strong { color: var(--ink); font: 700 .78rem/1.25 var(--font-display); }
 .impact__callout--icon { max-width: 205px; }
-/* Callout placement — region pins (positions from dotted-map lat/lng → %). */
+/* Callout placement, region pins (positions from dotted-map lat/lng → %). */
 .impact__place--na { left: 21.9%; top: 34.6%; }
 .impact__place--na .impact__callout { left: 50%; bottom: 34px; translate: -50% 0; }
 .impact__place--na .impact__callout::after { left: calc(50% - 6px); bottom: -6px; }

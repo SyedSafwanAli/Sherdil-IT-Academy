@@ -1,5 +1,5 @@
 /* =========================================================================
-   v12 core — shared runtime used by every module.
+   v12 core, shared runtime used by every module.
    gsap, ScrollTrigger and Lenis are UMD globals loaded with <script defer>.
    ========================================================================= */
 

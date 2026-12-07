@@ -1,6 +1,6 @@
 /* ==== css/tokens.css ==== */
 /* =========================================================================
-   Sherdil IT Academy v12 — Design tokens ("Clean Light")
+   Sherdil IT Academy v12, Design tokens ("Clean Light")
    Light, editorial, photo-led. Sherdil classic blue + Sherdil red accent.
    No neon, no glows, no gradient text. Single source of truth.
    ========================================================================= */
@@ -80,7 +80,7 @@
 
 /* ==== css/base.css ==== */
 /* =========================================================================
-   v12 base — reset, typography, layout primitives, shared components.
+   v12 base, reset, typography, layout primitives, shared components.
    Section files may use (and must not redefine) everything in here.
    ========================================================================= */
 
@@ -387,7 +387,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 @media (max-width: 767px) { .hero__providers { max-width: none; right: 8px; flex-wrap: nowrap; gap: 5px; } .hero__providers span { padding: 5px 7px; font-size: 0.64rem; } }
 
 /* =========================================================================
-   Hero background — fills the white space without competing with the copy
+   Hero background, fills the white space without competing with the copy
    ========================================================================= */
 .hero { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(180deg, #f3f8fd 0%, #ffffff 70%); }
 .hero__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
@@ -471,7 +471,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 
 /* ==== sections/05-courses.css ==== */
 /* =========================================================================
-   04 Explore courses — KnowledgeHut-style catalogue
+   04 Explore courses, KnowledgeHut-style catalogue
    Tab bar (scrollable) + search button, then 3-column photo cards with
    title, meta, "Start from" price and two equal action buttons.
    ========================================================================= */
@@ -732,7 +732,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 
 /* ==== sections/06-why.css ==== */
 /* =========================================================================
-   05 Why Sherdil — iSkills "signature program" style:
+   05 Why Sherdil, iSkills "signature program" style:
    intro + stat row + framed photo, colourful feature tiles, fact tiles,
    and a blue enrolment band with a live countdown.
    ========================================================================= */
@@ -856,7 +856,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 
 /* ==== sections/07-solutions.css ==== */
 /* =========================================================================
-   06 Training solutions — corporate feature card + numbered colour tiles + trust bar
+   06 Training solutions, corporate feature card + numbered colour tiles + trust bar
    ========================================================================= */
 .solutions .section-head .lead { margin-inline: auto; }
 
@@ -953,7 +953,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 .impact__callout p { display: grid; font-size: .68rem; line-height: 1.35; color: var(--muted); }
 .impact__callout strong { color: var(--ink); font: 700 .78rem/1.25 var(--font-display); }
 .impact__callout--icon { max-width: 205px; }
-/* Callout placement — region pins (positions from dotted-map lat/lng → %). */
+/* Callout placement, region pins (positions from dotted-map lat/lng → %). */
 .impact__place--na { left: 21.9%; top: 34.6%; }
 .impact__place--na .impact__callout { left: 50%; bottom: 34px; translate: -50% 0; }
 .impact__place--na .impact__callout::after { left: calc(50% - 6px); bottom: -6px; }
@@ -1259,7 +1259,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 @media (max-width: 1023px) { .spot__marquee { height: 380px; } }
 
 /* =========================================================================
-   Reels v2 — own section after courses; centred carousel; active reel in a
+   Reels v2, own section after courses; centred carousel; active reel in a
    phone frame; muted videos loop continuously (like importedvitamins.vercel.app)
    ========================================================================= */
 .reels-section { padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); }
@@ -1561,7 +1561,7 @@ body *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 @media (min-width: 1024px) { .steps { grid-template-columns: repeat(3, 1fr); gap: var(--s-5); } }
 
 
-/* Desktop: all 7 milestones fit in one row — no sideways scrolling. */
+/* Desktop: all 7 milestones fit in one row, no sideways scrolling. */
 @media (min-width: 1100px) {
   .milestones__track { grid-auto-flow: row; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; gap: var(--s-4); padding-bottom: 0; }
   .milestone h3 { font-size: 0.95rem; }
