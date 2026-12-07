@@ -669,6 +669,8 @@ figure, blockquote { margin: 0; }
   .journey__photo { padding-left: 0; padding-top: 70px; }
   .journey__circle { top: 0; transform: none; width: 120px; height: 120px; }
   .timeline { grid-template-columns: 1fr 1fr; }
+  .timeline li:last-child:nth-child(odd) { grid-column: 1 / -1; align-items: center; padding-left: 0; text-align: center; }
+  .timeline li:last-child:nth-child(odd) em { margin-left: 0; }
   .eco__map { grid-template-columns: 1fr; }
   .eco__hub { width: 200px; height: 200px; }
   .eco__hub > div { width: 124px; height: 124px; }
