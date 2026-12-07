@@ -682,7 +682,9 @@ figure, blockquote { margin: 0; }
   .faq-card__q { display: none; }
   .faq details p { padding-left: 12px; }
   .lead__row { grid-template-columns: 1fr; }
-  .office__row { flex-wrap: wrap; }
+  .office__row { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: start; }
+  .office__row > a, .office__row > .chip { grid-column: 2; justify-self: start; }
+  .faq-card::after, .contact-card::after { display: none; }
   .footer__grid { grid-template-columns: 1fr; }
   .footer__bottom span:first-child { width: 100%; }
 }
