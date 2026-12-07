@@ -1,7 +1,7 @@
 {
   "cleanUrls": true,
-  "rewrites": [
-    { "source": "/", "destination": "/design-v13.html" }
+  "redirects": [
+    { "source": "/", "destination": "/design-v13", "permanent": false }
   ],
   "headers": [
     {
