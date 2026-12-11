@@ -61,8 +61,9 @@ const build = Date.now().toString(36);
 const html = readFileSync(p('src/v12/shell.html'), 'utf8')
   .replaceAll('@@BUILD@@', build)
   .replace('@@JSONLD@@', JSON.stringify(jsonld).replace(/</g, '\\u003c'))
-  .replace('@@SECTIONS@@', sections);
-const out = process.argv.includes('--preview') ? 'index-v12.html' : 'index.html';
+  .replace('@@SECTIONS@@', sections)
+  .replace('<head>', '<head>\n  <base href="../">');
+const out = '_backup/index-v12.html';   // v12 is archived; the live site is index.html (design-v13)
 writeFileSync(p(out), html);
 
 console.log(`built ${out} (${(html.length / 1024).toFixed(1)} KB, ${COURSES.length} courses) + site.css (${(css.length / 1024).toFixed(1)} KB, ${cssFiles.length} files) [${build}]`);

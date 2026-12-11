@@ -40,3 +40,6 @@ assets/js/designs/*
 # v13 source renders / originals (web versions are committed)
 assets/v13/**/*.png
 tools/v12/nav-icons.html
+
+# --- old designs + v12 kept locally as backup only (not on the live site) ---
+_backup/

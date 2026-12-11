@@ -19,7 +19,7 @@ import av
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-PAGE = os.path.join(ROOT, 'design-v13.html')
+PAGE = os.path.join(ROOT, 'index.html')   # design-v13 is now the live index.html
 OUT = os.path.join(ROOT, 'assets', 'video', 'feedback')
 CLIPS = ['academy-highlights.mp4', 'hero-loop.mp4', 'hero-wide.mp4']
 FEMALE = {'Umaima Tanveer'}  # names that get the female voice

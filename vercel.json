@@ -1,12 +1,21 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/", "destination": "/design-v13", "permanent": false }
+    {
+      "source": "/design-v13",
+      "destination": "/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }
