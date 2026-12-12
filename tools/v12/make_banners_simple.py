@@ -24,7 +24,7 @@ def font(size, style='Bold'):
     return f
 
 
-ACCENT = {'aws': '#ff9900', 'azure': '#3aa0ff', 'gcp': '#34c47c', 'multi': '#22d3ee', 'devops': '#8b6cff', 'teens': '#ffb020'}
+ACCENT = {'alibaba': '#ff6a00', 'special': '#f472b6', 'aws': '#ff9900', 'azure': '#3aa0ff', 'gcp': '#34c47c', 'multi': '#22d3ee', 'devops': '#8b6cff', 'teens': '#ffb020'}
 
 COURSES = [
     ('aws-63', 'AWS 3-in-1', 'Weekend batch #63', 'Solutions Architect · SysOps · Developer', 'aws'),
@@ -36,6 +36,17 @@ COURSES = [
     ('azure', 'Azure 2-in-1', 'Batch #25', 'AZ-104 Administrator + AZ-500 Security', 'azure'),
     ('devops', 'DevOps Engineer', 'Sherdil Certified', 'Linux · Docker · Kubernetes · CI/CD', 'devops'),
     ('gcp', 'Google Cloud 2-in-1', 'Associate + Professional', 'Two Google Cloud certifications', 'gcp'),
+    # inner-page course banners (data in src/site/data.mjs)
+    ('golden-17', 'Multi-Cloud', 'Golden · Batch #17', 'AWS · Google Cloud · Alibaba Cloud', 'multi'),
+    ('golden-18', 'Multi-Cloud', 'Golden · Batch #18', 'AWS · Google Cloud · Alibaba Cloud', 'multi'),
+    ('golden-az104', 'Multi-Cloud Golden', 'Free AZ-104 training', 'AWS · Google Cloud · Alibaba · Azure', 'multi'),
+    ('aws-fundamentals', 'AWS Fundamentals', 'One-day training', 'VPC · S3 · Trusted Advisor · CloudTrail', 'aws'),
+    ('mentorship', 'Multicloud Mentorship', 'Sherdil Program', 'Hands-on labs · real client tasks', 'multi'),
+    ('alibaba', 'Alibaba Cloud 2-in-1', 'Authorised partner', 'Networking · ECS · OSS · RAM · Security', 'alibaba'),
+    ('diploma', 'Multi-Cloud Diploma', '12-month professional diploma', 'AWS · GCP · Alibaba · Azure · DevOps', 'multi'),
+    ('gcp-masterclass', 'Google Cloud Masterclass', '25 hours', 'IAM · VPC · Compute Engine · Load balancing', 'gcp'),
+    ('freelancing', 'Freelancing Launchpad', 'Upwork & Fiverr', '6 practical sessions for beginners', 'special'),
+    ('devops-bootcamp', 'DevOps Bootcamp', '1-day · 80% hands-on', 'Linux · Git · Jenkins · Docker · K8s', 'devops'),
 ]
 
 
@@ -100,5 +111,8 @@ def make(cid, title, chip, sub, acc):
 
 
 if __name__ == '__main__':
+    import sys
+    only = set(sys.argv[1:])
     for c in COURSES:
-        make(*c)
+        if not only or c[0] in only:
+            make(*c)

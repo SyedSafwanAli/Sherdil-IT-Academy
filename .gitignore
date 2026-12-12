@@ -34,12 +34,16 @@ Thumbs.db
 !assets/css/designs/
 assets/css/designs/*
 !assets/css/designs/v13.css
+!assets/css/designs/v13-pages.css
 !assets/js/designs/
 assets/js/designs/*
 !assets/js/designs/v13.js
+!assets/js/designs/v13-pages.js
 # v13 source renders / originals (web versions are committed)
 assets/v13/**/*.png
 tools/v12/nav-icons.html
 
 # --- old designs + v12 kept locally as backup only (not on the live site) ---
 _backup/
+tools/site/cache/
+assets/v13/clients/src/

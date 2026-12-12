@@ -112,26 +112,32 @@
     d.addEventListener('toggle', function () { if (d.open) faqs.forEach(function (o) { if (o !== d) o.open = false; }); });
   });
 
-  /* Lead form (static demo, WordPress will handle submission) */
-  var form = $('form.lead');
-  if (form) {
+  /* Lead forms: validate, then hand the details to WhatsApp (WordPress will replace this with a real form handler) */
+  $$('form.lead').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var ok = true;
       $$('[required]', form).forEach(function (f) {
         var bad = !f.value.trim();
-        f.closest('.field').classList.toggle('is-invalid', bad);
+        var box = f.closest('.field'); if (box) box.classList.toggle('is-invalid', bad);
         if (bad) ok = false;
       });
-      if (!ok) return;
-      var name = form.elements.name.value.trim().split(' ')[0];
+      if (!ok) { var first = $('.is-invalid input, .is-invalid select, .is-invalid textarea', form); if (first) first.focus(); return; }
+      var lines = [form.getAttribute('data-subject') || 'Enquiry from the Sherdil IT Academy website'];
+      $$('input, select, textarea', form).forEach(function (f) {
+        if (!f.name || !f.value.trim() || f.type === 'hidden' && f.name === 'website') return;
+        var label = f.getAttribute('data-label') || f.name.charAt(0).toUpperCase() + f.name.slice(1);
+        lines.push(label + ': ' + f.value.trim());
+      });
+      window.open('https://wa.me/923318367709?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      var name = (form.elements.name ? form.elements.name.value.trim().split(' ')[0] : '');
       var msg = document.createElement('div');
       msg.className = 'form-ok';
       msg.setAttribute('role', 'status');
-      msg.textContent = 'Thanks ' + name + '! A Sherdil advisor will contact you on WhatsApp shortly.';
+      msg.textContent = 'Thanks' + (name ? ' ' + name : '') + '! WhatsApp has opened with your details. Send the message and a Sherdil advisor will reply shortly.';
       form.replaceWith(msg);
     });
-  }
+  });
 })();
 
 /* ==========================================================================
@@ -149,7 +155,8 @@
     // 3D icon colour follows the theme: blue + black (duo) on light pages, all-blue on dark pages
     var set = theme === 'dark' ? 'blue' : 'duo';   // duo = Sherdil blue + black details
     Array.prototype.forEach.call(document.querySelectorAll('img.ico3d[data-icon]'), function (img) {
-      var src = 'assets/v13/icons3d/' + set + '/web/' + img.dataset.icon + '.webp';
+      // keep the page's own relative prefix (inner pages live in sub-folders)
+      var src = img.getAttribute('src').replace(/icons3d\/[a-z]+\/web\/[a-z0-9-]+\.webp$/, 'icons3d/' + set + '/web/' + img.dataset.icon + '.webp');
       if (img.getAttribute('src') !== src) img.setAttribute('src', src);
     });
     var meta = document.querySelector('meta[name="theme-color"]');

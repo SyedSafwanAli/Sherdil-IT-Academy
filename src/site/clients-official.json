@@ -1,0 +1,482 @@
+[
+ {
+  "name": "AALogics",
+  "region": "south-asia",
+  "slug": "aalogics",
+  "file": "assets/v13/clients/aalogics.webp",
+  "w": 111,
+  "h": 140
+ },
+ {
+  "name": "Alibaba Cloud",
+  "region": "south-asia",
+  "slug": "alibaba-cloud",
+  "file": "assets/v13/clients/alibaba-cloud.webp",
+  "w": 283,
+  "h": 132
+ },
+ {
+  "name": "Astaa",
+  "region": "south-asia",
+  "slug": "astaa",
+  "file": "assets/v13/clients/astaa.webp",
+  "w": 320,
+  "h": 65
+ },
+ {
+  "name": "Astera",
+  "region": "south-asia",
+  "slug": "astera",
+  "file": "assets/v13/clients/astera.webp",
+  "w": 310,
+  "h": 115
+ },
+ {
+  "name": "Codup",
+  "region": "south-asia",
+  "slug": "codup",
+  "file": "assets/v13/clients/codup.webp",
+  "w": 320,
+  "h": 85
+ },
+ {
+  "name": "Corvit",
+  "region": "south-asia",
+  "slug": "corvit",
+  "file": "assets/v13/clients/corvit.webp",
+  "w": 297,
+  "h": 140
+ },
+ {
+  "name": "Credit Book",
+  "region": "south-asia",
+  "slug": "credit-book",
+  "file": "assets/v13/clients/credit-book.webp",
+  "w": 203,
+  "h": 111
+ },
+ {
+  "name": "Digicop",
+  "region": "south-asia",
+  "slug": "digicop",
+  "file": "assets/v13/clients/digicop.webp",
+  "w": 130,
+  "h": 46
+ },
+ {
+  "name": "Dot & Line",
+  "region": "south-asia",
+  "slug": "dot-line",
+  "file": "assets/v13/clients/dot-line.webp",
+  "w": 320,
+  "h": 54
+ },
+ {
+  "name": "Garranto Academy",
+  "region": "south-asia",
+  "slug": "garranto-academy",
+  "file": "assets/v13/clients/garranto-academy.webp",
+  "w": 136,
+  "h": 140
+ },
+ {
+  "name": "Hefazat Technologies",
+  "region": "south-asia",
+  "slug": "hefazat-technologies",
+  "file": "assets/v13/clients/hefazat-technologies.webp",
+  "w": 140,
+  "h": 140
+ },
+ {
+  "name": "Hilton Pharma",
+  "region": "south-asia",
+  "slug": "hilton-pharma",
+  "file": "assets/v13/clients/hilton-pharma.webp",
+  "w": 131,
+  "h": 132
+ },
+ {
+  "name": "Indolj",
+  "region": "south-asia",
+  "slug": "indolj",
+  "file": "assets/v13/clients/indolj.webp",
+  "w": 320,
+  "h": 138
+ },
+ {
+  "name": "Innovative PVT LTD",
+  "region": "south-asia",
+  "slug": "innovative-pvt-ltd",
+  "file": "assets/v13/clients/innovative-pvt-ltd.webp",
+  "w": 140,
+  "h": 140
+ },
+ {
+  "name": "KE",
+  "region": "south-asia",
+  "slug": "ke",
+  "file": "assets/v13/clients/ke.webp",
+  "w": 301,
+  "h": 134
+ },
+ {
+  "name": "Matrix Systems",
+  "region": "south-asia",
+  "slug": "matrix-systems",
+  "file": "assets/v13/clients/matrix-systems.webp",
+  "w": 200,
+  "h": 52
+ },
+ {
+  "name": "MeatOne",
+  "region": "south-asia",
+  "slug": "meatone",
+  "file": "assets/v13/clients/meatone.webp",
+  "w": 108,
+  "h": 140
+ },
+ {
+  "name": "Mobitising",
+  "region": "south-asia",
+  "slug": "mobitising",
+  "file": "assets/v13/clients/mobitising.webp",
+  "w": 138,
+  "h": 140
+ },
+ {
+  "name": "Net2Apps",
+  "region": "south-asia",
+  "slug": "net2apps",
+  "file": "assets/v13/clients/net2apps.webp",
+  "w": 320,
+  "h": 81
+ },
+ {
+  "name": "Qi Card",
+  "region": "south-asia",
+  "slug": "qi-card",
+  "file": "assets/v13/clients/qi-card.webp",
+  "w": 217,
+  "h": 140
+ },
+ {
+  "name": "Redtone",
+  "region": "south-asia",
+  "slug": "redtone",
+  "file": "assets/v13/clients/redtone.webp",
+  "w": 200,
+  "h": 52
+ },
+ {
+  "name": "Safepay",
+  "region": "south-asia",
+  "slug": "safepay",
+  "file": "assets/v13/clients/safepay.webp",
+  "w": 266,
+  "h": 88
+ },
+ {
+  "name": "Sasta Ticket",
+  "region": "south-asia",
+  "slug": "sasta-ticket",
+  "file": "assets/v13/clients/sasta-ticket.webp",
+  "w": 210,
+  "h": 44
+ },
+ {
+  "name": "SmartHCM",
+  "region": "south-asia",
+  "slug": "smarthcm",
+  "file": "assets/v13/clients/smarthcm.webp",
+  "w": 320,
+  "h": 65
+ },
+ {
+  "name": "Sofdigital Systems",
+  "region": "south-asia",
+  "slug": "sofdigital-systems",
+  "file": "assets/v13/clients/sofdigital-systems.webp",
+  "w": 152,
+  "h": 140
+ },
+ {
+  "name": "Speedy Automation",
+  "region": "south-asia",
+  "slug": "speedy-automation",
+  "file": "assets/v13/clients/speedy-automation.webp",
+  "w": 190,
+  "h": 38
+ },
+ {
+  "name": "The Citizens Foundation",
+  "region": "south-asia",
+  "slug": "the-citizens-foundation",
+  "file": "assets/v13/clients/the-citizens-foundation.webp",
+  "w": 320,
+  "h": 125
+ },
+ {
+  "name": "TPS",
+  "region": "south-asia",
+  "slug": "tps",
+  "file": "assets/v13/clients/tps.webp",
+  "w": 314,
+  "h": 140
+ },
+ {
+  "name": "Viftech",
+  "region": "south-asia",
+  "slug": "viftech",
+  "file": "assets/v13/clients/viftech.webp",
+  "w": 320,
+  "h": 121
+ },
+ {
+  "name": "Money Flex",
+  "region": "mena",
+  "slug": "money-flex",
+  "file": "assets/v13/clients/money-flex.webp",
+  "w": 320,
+  "h": 95
+ },
+ {
+  "name": "Alramly",
+  "region": "mena",
+  "slug": "alramly",
+  "file": "assets/v13/clients/alramly.webp",
+  "w": 225,
+  "h": 140
+ },
+ {
+  "name": "Bahrain Airport Service",
+  "region": "mena",
+  "slug": "bahrain-airport-service",
+  "file": "assets/v13/clients/bahrain-airport-service.webp",
+  "w": 320,
+  "h": 121
+ },
+ {
+  "name": "Etisalcom",
+  "region": "mena",
+  "slug": "etisalcom",
+  "file": "assets/v13/clients/etisalcom.webp",
+  "w": 289,
+  "h": 99
+ },
+ {
+  "name": "iERP",
+  "region": "mena",
+  "slug": "ierp",
+  "file": "assets/v13/clients/ierp.webp",
+  "w": 223,
+  "h": 97
+ },
+ {
+  "name": "Indigo Gulf Computers",
+  "region": "mena",
+  "slug": "indigo-gulf-computers",
+  "file": "assets/v13/clients/indigo-gulf-computers.webp",
+  "w": 320,
+  "h": 113
+ },
+ {
+  "name": "ivolve",
+  "region": "mena",
+  "slug": "ivolve",
+  "file": "assets/v13/clients/ivolve.webp",
+  "w": 320,
+  "h": 57
+ },
+ {
+  "name": "King Saud Medical City",
+  "region": "mena",
+  "slug": "king-saud-medical-city",
+  "file": "assets/v13/clients/king-saud-medical-city.webp",
+  "w": 197,
+  "h": 131
+ },
+ {
+  "name": "Megamind",
+  "region": "mena",
+  "slug": "megamind",
+  "file": "assets/v13/clients/megamind.webp",
+  "w": 262,
+  "h": 140
+ },
+ {
+  "name": "Ofoq Consulting",
+  "region": "mena",
+  "slug": "ofoq-consulting",
+  "file": "assets/v13/clients/ofoq-consulting.webp",
+  "w": 198,
+  "h": 55
+ },
+ {
+  "name": "Pentagram",
+  "region": "mena",
+  "slug": "pentagram",
+  "file": "assets/v13/clients/pentagram.webp",
+  "w": 217,
+  "h": 53
+ },
+ {
+  "name": "Sowaan",
+  "region": "mena",
+  "slug": "sowaan",
+  "file": "assets/v13/clients/sowaan.webp",
+  "w": 221,
+  "h": 69
+ },
+ {
+  "name": "Vapor VM",
+  "region": "mena",
+  "slug": "vapor-vm",
+  "file": "assets/v13/clients/vapor-vm.webp",
+  "w": 293,
+  "h": 140
+ },
+ {
+  "name": "Wajda Group",
+  "region": "mena",
+  "slug": "wajda-group",
+  "file": "assets/v13/clients/wajda-group.webp",
+  "w": 320,
+  "h": 113
+ },
+ {
+  "name": "Wide Horizon",
+  "region": "mena",
+  "slug": "wide-horizon",
+  "file": "assets/v13/clients/wide-horizon.webp",
+  "w": 320,
+  "h": 59
+ },
+ {
+  "name": "BraunAbility",
+  "region": "north-america",
+  "slug": "braunability",
+  "file": "assets/v13/clients/braunability.webp",
+  "w": 183,
+  "h": 140
+ },
+ {
+  "name": "Code Creators",
+  "region": "north-america",
+  "slug": "code-creators",
+  "file": "assets/v13/clients/code-creators.webp",
+  "w": 198,
+  "h": 140
+ },
+ {
+  "name": "Core Technologies",
+  "region": "north-america",
+  "slug": "core-technologies",
+  "file": "assets/v13/clients/core-technologies.webp",
+  "w": 125,
+  "h": 140
+ },
+ {
+  "name": "Data Beavers",
+  "region": "north-america",
+  "slug": "data-beavers",
+  "file": "assets/v13/clients/data-beavers.webp",
+  "w": 115,
+  "h": 132
+ },
+ {
+  "name": "Emplifi",
+  "region": "north-america",
+  "slug": "emplifi",
+  "file": "assets/v13/clients/emplifi.webp",
+  "w": 212,
+  "h": 56
+ },
+ {
+  "name": "Femispace",
+  "region": "north-america",
+  "slug": "femispace",
+  "file": "assets/v13/clients/femispace.webp",
+  "w": 173,
+  "h": 115
+ },
+ {
+  "name": "Homie.ca",
+  "region": "north-america",
+  "slug": "homie-ca",
+  "file": "assets/v13/clients/homie-ca.webp",
+  "w": 320,
+  "h": 88
+ },
+ {
+  "name": "Jared James",
+  "region": "north-america",
+  "slug": "jared-james",
+  "file": "assets/v13/clients/jared-james.webp",
+  "w": 320,
+  "h": 118
+ },
+ {
+  "name": "Rawcaster",
+  "region": "north-america",
+  "slug": "rawcaster",
+  "file": "assets/v13/clients/rawcaster.webp",
+  "w": 77,
+  "h": 74
+ },
+ {
+  "name": "Smart Cloud Solution",
+  "region": "north-america",
+  "slug": "smart-cloud-solution",
+  "file": "assets/v13/clients/smart-cloud-solution.webp",
+  "w": 153,
+  "h": 57
+ },
+ {
+  "name": "Blue Arrow Latam",
+  "region": "europe",
+  "slug": "blue-arrow-latam",
+  "file": "assets/v13/clients/blue-arrow-latam.webp",
+  "w": 320,
+  "h": 105
+ },
+ {
+  "name": "Crofti Innovation Consulting",
+  "region": "europe",
+  "slug": "crofti-innovation-consulting",
+  "file": "assets/v13/clients/crofti-innovation-consulting.webp",
+  "w": 320,
+  "h": 87
+ },
+ {
+  "name": "epay",
+  "region": "europe",
+  "slug": "epay",
+  "file": "assets/v13/clients/epay.webp",
+  "w": 133,
+  "h": 140
+ },
+ {
+  "name": "Sanofi",
+  "region": "europe",
+  "slug": "sanofi",
+  "file": "assets/v13/clients/sanofi.webp",
+  "w": 320,
+  "h": 105
+ },
+ {
+  "name": "Xyno Tech Ltd",
+  "region": "europe",
+  "slug": "xyno-tech-ltd",
+  "file": "assets/v13/clients/xyno-tech-ltd.webp",
+  "w": 200,
+  "h": 48
+ },
+ {
+  "name": "Zadel Property Education",
+  "region": "europe",
+  "slug": "zadel-property-education",
+  "file": "assets/v13/clients/zadel-property-education.webp",
+  "w": 315,
+  "h": 109
+ }
+]

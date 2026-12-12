@@ -1,0 +1,5267 @@
+[
+ {
+  "slug": "aws-3in1-course-outline",
+  "h1": "AWS 3in1 - Batch #63 (Weekends)",
+  "meta": "Get AWS Architect, SysOps & Developer Associate certifications in one course. Hands-on labs, exam prep. Fast-track your AWS career, call +92 331 8367709.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3in1.webp",
+  "video": "UNlYSe3Qzyo",
+  "downloads": [
+   {
+    "name": "AWS 3IN1 Course Outline",
+    "size": "189.38 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3IN1-Course-Outline.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Start Date",
+    "6 December 2026"
+   ],
+   [
+    "Days",
+    "Saturday & Sunday"
+   ],
+   [
+    "Timings",
+    "2 PM to 4 PM PKT"
+   ],
+   [
+    "Duration",
+    "Approx. 4 Months"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "AWS 3in1 fee",
+    ""
+   ],
+   [
+    "3 Installments plan",
+    "PKR 30,000 per month"
+   ],
+   [
+    "Year End Discount",
+    ""
+   ],
+   [
+    "Flat 20% Off",
+    "PKR 72,000 (lump sum, until 30 Dec 2026)"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS Prerequisites:",
+    "items": [
+     "A strong foundation in Linux would be highly beneficial because it’s the popular operating system within AWS; AWS even has its own Linux distribution.",
+     "Knowing the basics of networking, especially how subnets work, will go a long way. A strong comfort in basic networking is key because setting up VPC involves knowledge of routes, subnets, and rules. Think of AWS as an abstracted data center - you don’t need to worry about the underlying hardware, however, resources still need to interact with each other, and networking provides that in AWS.",
+     "Knowledge of virtualization is important because the same concepts used in on-premises solutions (VMWare, Citrix, Xen) will also apply in AWS. Virtualization is at the core of AWS; understanding how virtual machines or instances are used will enable users to maintain their EC2-based ecosystem."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM):",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "SNS Essentials",
+     "Create Topic and Add Subscribers ( Email & SMS)",
+     "Configure Subscriber using SNS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Comprehensive theory and hands-on demo sessions led by the instructor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "aws-gcp-alibaba-weekday",
+  "h1": "Multi-Cloud Golden Batch #17 (Weekdays)",
+  "meta": "6-month AWS, Google Cloud and Alibaba Cloud batch on Monday and Friday evenings, online or onsite in Karachi. Starts 7 December 2026.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3IN1-GCP-Alibaba-Cloud.webp",
+  "video": "hejaBf1pnPA",
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    "7 December 2026"
+   ],
+   [
+    "Days",
+    "Monday & Friday"
+   ],
+   [
+    "Timings",
+    "7 PM to 9 PM PKT"
+   ],
+   [
+    "Duration",
+    "Approx. 6 Months"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Flexible Fee Options",
+    ""
+   ],
+   [
+    "Installments Plan",
+    "PKR 35,000 x 5 months"
+   ],
+   [
+    "Year End Discount",
+    ""
+   ],
+   [
+    "Flat 15% Off",
+    "PKR 148,750 (lump sum, until 30 Dec 2026)"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS 3in1 Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS App Runner",
+    "items": [
+     "A fully managed service to deploy web apps directly from GitHub/Container registry. Fits in Solutions Architect & Developer roles."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management Roles:",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "aws-fundamentals",
+  "h1": "AWS Fundamentals: One-Day Training",
+  "meta": "A practical one-day workshop covering cloud basics, AWS services and hands-on labs in the AWS Management Console. No prior AWS experience is needed. Introduction to Cloud Computing What cloud computing is and how it differs from traditional on-premises IT Service models: IaaS, PaaS and SaaS Public, private and hybrid cloud, and the benefits of moving",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2026/12/AWS-Fundamentals.webp",
+  "video": null,
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    "18 December 2026"
+   ],
+   [
+    "Days",
+    "Friday"
+   ],
+   [
+    "Timings",
+    "6 PM to 11 PM PKT"
+   ],
+   [
+    "Duration",
+    "5 Hours"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Fee",
+    "PKR 5,000 (lump sum)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "A practical one-day workshop covering cloud basics, AWS services and hands-on labs in the AWS Management Console. No prior AWS experience is needed.",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "What cloud computing is and how it differs from traditional on-premises IT",
+     "Service models: IaaS, PaaS and SaaS",
+     "Public, private and hybrid cloud, and the benefits of moving to the cloud"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Fundamentals",
+    "items": [
+     "Overview of AWS and its global infrastructure (Regions and Availability Zones)",
+     "Core AWS services: compute, storage, networking, database, security and monitoring",
+     "All AWS services covered in the theory portion of the course"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Virtual Private Cloud-VPC",
+    "items": [
+     "What a Virtual Private Cloud is and why it is the base of every AWS setup",
+     "Create a VPC with public and private subnets",
+     "Set up route tables, internet gateway and security groups"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Storage Service-S3",
+    "items": [
+     "What Amazon S3 object storage is and where it is used",
+     "Create a bucket and upload and download files",
+     "Manage permissions, access control and versioning"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Trusted Advisor",
+    "items": [
+     "How Trusted Advisor checks an AWS account automatically",
+     "Review recommendations on cost, security, performance and fault tolerance",
+     "Learn how to act on the findings"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "How CloudTrail records activity in an AWS account",
+     "Create a trail and view event history",
+     "Find out who did what, and when, for security and auditing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Career Counseling & Career Path Discussion",
+    "items": [
+     "Career roles in cloud computing and AWS",
+     "AWS certification path and learning roadmap",
+     "Guidance on skills for faculty and students"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "cloud-computing-bootcamp-for-teens",
+  "h1": "Cloud Computing Bootcamp For Teens",
+  "meta": "A 2-month cloud computing bootcamp for teens aged 12 to 19, online or onsite in Karachi. Learn cloud basics with hands-on practice. Fee PKR 30,000.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/Cloud-Computing-Bootcamp.webp",
+  "video": "s9EqLVicXPU",
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    "21 December 2026"
+   ],
+   [
+    "Days",
+    "Monday & Tuesday"
+   ],
+   [
+    "Timings",
+    "4 PM to 6 PM PKT"
+   ],
+   [
+    "Duration",
+    "~2 Months"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Age Group",
+    "12-19 Years"
+   ],
+   [
+    "Cloud Bootcamp Fee",
+    ""
+   ],
+   [
+    "2 Installments plan",
+    "PKR 15,000 per month"
+   ],
+   [
+    "Year End Discount",
+    ""
+   ],
+   [
+    "Flat 25% Off",
+    "PKR 22,500 (lump sum, until 30 Dec 2026)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "What’s Included:",
+    "items": [
+     "Welcome Kit",
+     "Access to AWS Learning Management System (LMS)",
+     "Exam Account Access",
+     "AWS Lab Account Access",
+     "Study Materials & Books",
+     "Course Completion Certificate"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Understanding the Basics of Cloud Computing",
+     "Exploring the Advantages of Cloud Computing",
+     "Introduction to Amazon Web Services (AWS)",
+     "Understanding Free Tier Limit"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Fundamentals",
+    "items": [
+     "Navigating the AWS Management Console",
+     "Introduction to AWS Services (Compute, Storage, Database, Networking)",
+     "Understanding the Shared Responsibility Model"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Optimization and Monitoring with AWS Trusted Advisor and CloudTrail",
+    "items": [
+     "Introduction to AWS Trusted Advisor",
+     "Analyzing AWS Infrastructure for Cost Optimization and Performance Improvement",
+     "Implementing Recommendations from AWS Trusted Advisor",
+     "Understanding AWS CloudTrail for Logging and Monitoring API Activity"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Monitoring and Troubleshooting with AWS CloudWatch",
+    "items": [
+     "Introduction to AWS CloudWatch",
+     "Monitoring AWS Resources and Services",
+     "Creating Custom Metrics and Setting Alarms"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security and Identity Management with AWS IAM",
+    "items": [
+     "Introduction to AWS Identity and Access Management (IAM)",
+     "Creating IAM Users, Groups, and Roles",
+     "Implementing Security Policies and Best Practices"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Storage Solutions with Amazon S3",
+    "items": [
+     "Introduction to Amazon S3 (Simple Storage Service)",
+     "Uploading, Downloading, and Managing Objects in S3 Buckets"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking Essentials with Amazon VPC",
+    "items": [
+     "Introduction to Amazon VPC (Virtual Private Cloud)",
+     "Creating and Configuring VPCs, Subnets, and Route Tables",
+     "Implementing Security with Network Access Control Lists (NACLs) and Security Groups"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Computing in the Cloud with Amazon EC2",
+    "items": [
+     "Introduction to Amazon EC2 (Elastic Compute Cloud)",
+     "Launching and Managing EC2 Instances",
+     "Exploring Different Instance Types and Pricing Options"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database Services with Amazon RDS and DynamoDB",
+    "items": [
+     "Introduction to Amazon RDS (Relational Database Service)",
+     "Creating and Managing RDS Instances (MySQL, PostgreSQL, etc.)",
+     "Introduction to Amazon DynamoDB (NoSQL Database)"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "aws-gcp-alibaba",
+  "h1": "Multi-Cloud Golden Batch #18 (Weekends)",
+  "meta": "6-month multi-cloud golden batch covering AWS, Google Cloud and Alibaba Cloud certifications with live classes and hands-on labs. Check batch dates.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3IN1-GCP-Alibaba-Cloud.webp",
+  "video": "hejaBf1pnPA",
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    "19 December 2026"
+   ],
+   [
+    "Days",
+    "Saturday & Sunday"
+   ],
+   [
+    "Timings",
+    "12 PM to 2 PM (PKT)"
+   ],
+   [
+    "Duration",
+    "Approx. 6 Months"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Flexible Fee Options",
+    ""
+   ],
+   [
+    "Installments Plan",
+    "PKR 35,000 x 5 months"
+   ],
+   [
+    "Year End Discount",
+    ""
+   ],
+   [
+    "Flat 15% Off",
+    "PKR 148,750 (lump sum, until 30 Dec 2026)"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS 3in1 Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management Roles:",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "aws-3in1-weekdays",
+  "h1": "AWS 3in1 - Batch #64 (Weekdays)",
+  "meta": "AWS 3-in-1 weekday batch on Tuesday and Wednesday evenings, online or onsite in Karachi, for the Architect, SysOps and Developer exams. Starts 5 Jan 2027.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3in1.webp",
+  "video": "UNlYSe3Qzyo",
+  "downloads": [
+   {
+    "name": "AWS 3IN1 Course Outline",
+    "size": "189.38 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3IN1-Course-Outline.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Start Date",
+    "19 January 2027"
+   ],
+   [
+    "Days",
+    "Tuesday & Wednesday"
+   ],
+   [
+    "Timings",
+    "5 PM to 7 PM PKT"
+   ],
+   [
+    "Duration",
+    "Approx. 4 Months"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Lump sum fee",
+    "PKR 42,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS Prerequisites:",
+    "items": [
+     "A strong foundation in Linux would be highly beneficial because it’s the popular operating system within AWS; AWS even has its own Linux distribution.",
+     "Knowing the basics of networking, especially how subnets work, will go a long way. A strong comfort in basic networking is key because setting up VPC involves knowledge of routes, subnets, and rules. Think of AWS as an abstracted data center - you don’t need to worry about the underlying hardware, however, resources still need to interact with each other, and networking provides that in AWS.",
+     "Knowledge of virtualization is important because the same concepts used in on-premises solutions (VMWare, Citrix, Xen) will also apply in AWS. Virtualization is at the core of AWS; understanding how virtual machines or instances are used will enable users to maintain their EC2-based ecosystem."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Additional Topic: Networking Fundamentals (Pre-AWS Foundation):",
+    "items": [
+     "Introduction to Computer Networking",
+     "Types of Networks (LAN, WAN, MAN)",
+     "IP Addressing (IPv4, Public IP & Private IP)",
+     "Subnetting and CIDR Notation",
+     "Subnet Masks and Network Ranges",
+     "TCP vs UDP Protocols",
+     "Common Network Ports (HTTP, HTTPS, SSH, RDP, DNS)",
+     "DNS (Domain Name System)",
+     "OSI Model & TCP/IP Model",
+     "Basic Network Troubleshooting (Ping, Traceroute, NSLookup)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM):",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "SNS Essentials",
+     "Create Topic and Add Subscribers ( Email & SMS)",
+     "Configure Subscriber using SNS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Comprehensive theory and hands-on demo sessions led by the instructor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "multicloud-premium-course",
+  "h1": "Multicloud Premium Course - Batch #3",
+  "meta": "6-month live online multicloud course: AWS 3-in-1, Google Cloud and Alibaba Cloud with hands-on labs and career support. Lump sum fee PKR 270,000.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/AWS-3IN1-GCP-Alibaba-Cloud.webp",
+  "video": "kfChBZZJH7c",
+  "downloads": [],
+  "includes": [
+   [
+    "Date",
+    "8 January 2027"
+   ],
+   [
+    "Days",
+    "Friday/Saturday & Sunday"
+   ],
+   [
+    "Timings",
+    "9 PM to 11 PM PKT"
+   ],
+   [
+    "Duration",
+    "Approx. 6 Months"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "Fee",
+    ""
+   ],
+   [
+    "6 Installments plan",
+    "PKR 50,000 per month"
+   ],
+   [
+    "Lump sum Fee",
+    "PKR 270,000"
+   ],
+   [
+    "Exclusive Benefit",
+    "2 Months of free part-time Co-Learning with lump-sum payment"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS 3in1 Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management Roles:",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "azure-2-in-1-course-outline",
+  "h1": "Azure 2in1 - Batch #25",
+  "meta": "Earn Azure Administrator & Security Engineer certs in one program. Hands-on labs, expert guidance. Enroll, call +92 331 8367709.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/Azure-2in1.webp",
+  "video": "OZJnXrXy_uY",
+  "downloads": [
+   {
+    "name": "Azure 2 in 1 Course Outline",
+    "size": "192.02 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2023/12/Azure-2in1-Course-Outline.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Start Date",
+    "Starting Soon"
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "Approx. 4 Months"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "Azure 2in1 fee",
+    ""
+   ],
+   [
+    "Lump sum fee",
+    "PKR 75,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AZ-104 Azure Administrator Associate Modules:",
+    "items": [
+     "Module 1 Manage Azure identities and governance",
+     "Module 2 Implement and manage storage",
+     "Module 3 Deploy and manage Azure compute resources",
+     "Module 4 Configure and manage virtual networking",
+     "Module 5 Monitor and back up Azure resources"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AZ-500 Azure Security Engineer Associate Modules:",
+    "items": [
+     "Module 1 Security"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Prerequisites:",
+    "items": [
+     "Basic networking knowledge required i.e. IP address/Routers/Subnet/Gateway/Firewall/Switch/LAN/WAN"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Azure Fundamentals and Security:",
+    "items": [
+     "Benefits and Considerations",
+     "As A Service Offerings",
+     "Azure Tools",
+     "Core Identity",
+     "Azure Pricing and Support",
+     "Planning and Managing Cost",
+     "Azure Regions",
+     "Azure Resource Manager",
+     "Defense in Depth",
+     "Security Layers",
+     "Compliance and Security Requirements"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Manage Azure Subscriptions and Security Operations (Theory):",
+    "items": [
+     "Intro to Accounts and Subscriptions",
+     "Naming and Tagging",
+     "Azure Subscriptions Configurations",
+     "RBAC Overview",
+     "Azure Monitor",
+     "Log Analytics",
+     "Azure Security Center Overview",
+     "Azure Policy"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Manage Azure Subscriptions and Security Operations (Lab):",
+    "items": [
+     "Azure Trial Account Creation",
+     "Quotas, Cost Analysis and Tagging",
+     "Monitoring, Alerts, Activity log",
+     "Billing Alerts",
+     "Cost Management",
+     "Subscription Policies",
+     "Implement Role-Based Access",
+     "Azure Monitor and Alerts",
+     "Log Analytics",
+     "Prevent and Respond to Threats in Azure Security Center",
+     "Implement Azure Policy",
+     "Implement a Resource Lock"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Virtual Networks and Security (Theory):",
+    "items": [
+     "Network Overview",
+     "Network Security Overview",
+     "Network Security Groups (NSGs)",
+     "Cross Site Connectivity",
+     "Azure Load Balancing Services",
+     "Azure Firewall",
+     "Distributed Denial of Service (DDoS)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Virtual Networks and Security (Lab):",
+    "items": [
+     "Create VNets and Subnets via the Azure Portal and PowerShell",
+     "Configure User-Defined Routes and VNet Peering",
+     "Create and Configure a NSG",
+     "Cross Site Connectivity",
+     "Create and Configure an Azure Load Balancer",
+     "Configure Azure DNS",
+     "Configure App Gateway",
+     "Configure Azure Firewall"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Host Operations and Security (Theory):",
+    "items": [
+     "Virtual Machines (VMs) Overview",
+     "VM Configuration, Networking, Storage",
+     "VM Availability, Scalability, Extensions",
+     "Azure Disk Encryption",
+     "VM Security Best Practices"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Host Operations and Security (Lab):",
+    "items": [
+     "Create and Connect to Azure VM",
+     "Deploying Virtual Machine Images, Custom Images, Linux",
+     "Configuring Virtual Machines",
+     "Create Key Vault for Disk Encryption",
+     "Configure Disk Encryption",
+     "Azure Security Center and VMManagement",
+     "VM Hardening in Security Center",
+     "Storage and Data Services with Security (Theory):",
+     "Storage Account Overview",
+     "Manage Permissions",
+     "Encryption Keys and Key Vault",
+     "Key Vault Overview",
+     "Azure Backup and Recovery Services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Storage and Data Services with Security (Lab):",
+    "items": [
+     "Create a Storage Account via Portal",
+     "Use Storage Explorer with Azure Storage",
+     "Create and Manage SAS",
+     "Azure File and Sync Services",
+     "Configure Azure Backup and Recovery Services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Active Directory for Workloads (Theory):",
+    "items": [
+     "Azure Active Directory (AD) Overview",
+     "AD Connect Overview",
+     "Authentication Options",
+     "Service Principals",
+     "Identity Protection",
+     "Privileged Identity Management (PIM)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Active Directory for Workloads (Lab):",
+    "items": [
+     "Create Azure AD Tenant",
+     "Move Subscription to another Directory",
+     "Create Users and Groups",
+     "Implementing AD Connect",
+     "Monitoring with AD Connect Health",
+     "Create a Service Principal",
+     "App Registration",
+     "Configure Identity Protection",
+     "Configure Privileged Identity Management"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Azure Database (Lab):",
+    "items": [
+     "Create Azure SQL database",
+     "Database connectivity",
+     "Private Endpoint to connect to Azure SQL Database",
+     "Database backup & restore",
+     "Import & export database"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project:",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "sherdil-multicloud-mentorship-program",
+  "h1": "Sherdil Multicloud Mentorship Program",
+  "meta": "Sherdil Multicloud Mentorship Program: guided learning from senior cloud engineers, real projects and career guidance across major clouds. Apply now.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/Mentorship-Program.webp",
+  "video": "R3M6WSvIDGE",
+  "downloads": [],
+  "includes": [
+   [
+    "On-Demand Training",
+    ""
+   ],
+   [
+    "To book your slot, email us at",
+    "training@sherdil.org"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "BENEFITS",
+    "items": [
+     "Mentorship under Cloud professionals",
+     "Onsite Training",
+     "Hands-on lab on MultiCloud",
+     "Solve real client tasks & projects",
+     "Working on Freelancing platforms",
+     "Self-paced & Instructor LED training",
+     "Working desk and Internet provided",
+     "And much more (Beyond the Basics)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AFTER COMPLETION, INDIVIDUALS WILL BE ABLE TO",
+    "items": [
+     "Earn Upto PKR 50,000/-",
+     "Start a career as a freelancer & Cloud Engineer",
+     "Start his/her own business & Company",
+     "Provide solution & services on MultiCloud & DevOps",
+     "Become a market-ready MultiCloud professional",
+     "Attempt MultiCloud exams at discounted rate",
+     "Join Sherdil Cloud team as a trainee"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Amazon Web Services",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "COURSE & EXAM INTRODUCTION",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS REGIONS & AVAILABILITY ZONES",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "INTRODUCTION TO CLOUD COMPUTING",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SERVICES OVERVIEW (165+ SERVICES)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "VIRTUAL PRIVATE CLOUD-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS TRUSTED ADVISOR",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CLOUDFRONT",
+    "items": [
+     "About CDN & CloudFront service",
+     "Using of CloudFront with origin location like S3 bucket",
+     "Configure S3 based static website with CloudFront"
+    ],
+    "paras": []
+   },
+   {
+    "h": "IDENTITY & ACCESS MANAGEMENT (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "SIMPLE STORAGE SERVICE-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CLOUDTRAIL",
+    "items": [
+     "About the CloudTrail",
+     "Trail history",
+     "Verify user & service audit using CloudTrail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CLOUDWATCH",
+    "items": [
+     "About the usage of CloudWatch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ELASTIC COMPUTE CLOUD (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket · privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "ELASTIC LOADBALANCER & AUTOSCALING",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ROUTE53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SIMPLE QUEUE SERVICE-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SIMPLE NOTIFICATION SERVICE-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS LAMBDA",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DYNAMODB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ELASTIC BEANSTALK",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CLOUDFORMATION",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CICD",
+    "items": [
+     "Code Start, Code Commit, Code Deploy, Code Build & Code Pipe line Essentials",
+     "Deploy Sample PHP Application using Code star"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS FSX & AWS BACKUP",
+    "items": [
+     "Create Backup Job",
+     "Create SMB based File share using managed AD & FSX"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CLOUD COMPUTING WHITE PAPERS",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud Platform",
+    "items": [
+     "Certification Road map",
+     "Cloud computing basics",
+     "Signup & login Process",
+     "GCP Calculator",
+     "GCP Services Overview",
+     "Cloud Project & Billing (Theory + Hands-on Lab)",
+     "IAM (Theory + Hands-on Lab)",
+     "VPC Networks - Controlling Access with IAM Predefined Roles & Service Accounts",
+     "Cloud Shell + Cloud SDK (Theory)",
+     "Cloud Shell + Cloud SDK (Hands-on Lab)",
+     "GCP Cloud Storage (Theory) + Costing",
+     "GCP Cloud Storage (Hands-on Lab)",
+     "VPC Theory + VPC Lab",
+     "Google Compute Engine (Theory + Hands-on Lab)",
+     "Load balancing & AutoScaling (Theory + Lab)",
+     "Internal Load Balancer + MIG (LAB)",
+     "Cloud CDN (Theory)",
+     "GCP Multiple NICs MS s+ Multiple VPC + IAP LAB (Advanced Topic)",
+     "DDOs Protection in GCP using Cloud Armor (LAB)",
+     "GCP Deployment manager + Marketplace + DNS (Theory + Lab)",
+     "Google Cloud Operations (Theory+Lab)",
+     "Google Cloud Databases",
+     "Google App Engine (Theory+Lab)",
+     "Cloud Run & Cloud function",
+     "Google Kubernetes Engine Overview + Lab",
+     "AI/ML Services + Google BQ (Theory + Lab)",
+     "Big Data Overview (Dataflow, dataproc, Bigtable) · Case Studies ( All 4)",
+     "Exam tips & tricks (Final exam)",
+     "Final Project",
+     "Final Exam"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Microsoft Azure (Self-paced)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "INTRODUCTION TO AZURE FUNDAMENTALS AND SECURITY",
+    "items": [
+     "Benefits and Considerations",
+     "As Service Offerings",
+     "Azure Tools",
+     "Core Identity",
+     "Azure Pricing and Support",
+     "Azure Regions",
+     "Azure Resource Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "MANAGE AZURE SUBSCRIPTIONS AND SECURITY OPERATIONS",
+    "items": [
+     "Intro to Accounts and Subscriptions",
+     "Naming and Tagging",
+     "RBAC Overview",
+     "Azure Monitor and Alerts",
+     "Monitoring, Alerts, and Activity log",
+     "Implement Role-Based Access",
+     "Billing Alerts",
+     "Cost Management",
+     "Subscription Policies",
+     "Log Analytics",
+     "Azure Policy",
+     "Implement Azure Policy",
+     "Implement a Resource Lock",
+     "Azure Trial Account Creation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AZURE VIRTUAL NETWORKS AND SECURITY",
+    "items": [
+     "Network Overview",
+     "Network Security Overview",
+     "Network Security Groups (NSGs)",
+     "Create VNets and Subnets via Azure Portal and",
+     "PowerShell",
+     "Peering",
+     "Create and Configure an NSG",
+     "Azure Load Balancing Services",
+     "Create and Configure an Azure Load Balancer",
+     "Azure Firewall",
+     "Distributed Denial of Service (DDoS)",
+     "Configure Azure DNS",
+     "Configure App Gateway",
+     "Configure Azure Firewall"
+    ],
+    "paras": []
+   },
+   {
+    "h": "HOST OPERATIONS AND SECURITY",
+    "items": [
+     "Virtual Machines (VMs) Overview",
+     "VM Configuration, Networking, Storage",
+     "VM Availability, Scalability, Extensions",
+     "Create and Connect to Azure VM",
+     "Deploying Virtual Machine Images, Custom Images, Linux",
+     "Azure Disk Encryption",
+     "Create a Key Vault for Disk Encryption",
+     "Configure Disk Encryption"
+    ],
+    "paras": []
+   },
+   {
+    "h": "STORAGE AND DATA SERVICES WITH SECURITY",
+    "items": [
+     "Storage Account Overview",
+     "Manage Permissions",
+     "Create a Storage Account via Portal",
+     "Use Storage Explorer with Azure Storage",
+     "Encryption Keys and Key Vault",
+     "Key Vault Overview",
+     "Create and Manage SAS",
+     "Azure File and Sync Services",
+     "Azure Backup and Recovery Services",
+     "Configure Azure Backup and Recovery Services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AZURE ACTIVE DIRECTORY FOR WORKLOADS",
+    "items": [
+     "Azure Active Directory (AD) Overview",
+     "AD Connect Overview",
+     "Authentication Options",
+     "Service Principals",
+     "Create Users and Groups",
+     "Create a Service Principal"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Docker & Terraform (Self-paced)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "DOCKER",
+    "items": [
+     "Intro to Docker",
+     "Installation",
+     "Container",
+     "Images",
+     "Docker file",
+     "Docker with ECS",
+     "Docker Pipeline"
+    ],
+    "paras": []
+   },
+   {
+    "h": "TERRAFORM",
+    "items": [
+     "Introduction to Terraform",
+     "Terraform installation And Commands",
+     "Terraform Coding",
+     "Terraform Cloud"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "alibaba-2-in-1-course-outline",
+  "h1": "Alibaba Cloud 2in1",
+  "meta": "1.5-month live online Alibaba Cloud 2-in-1 course covering two certifications with hands-on labs. Lump sum fee PKR 100,000. Check batch dates.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/Alibaba-2in1.webp",
+  "video": "N7D-12qlIAI",
+  "downloads": [
+   {
+    "name": "Alibaba Cloud Course Outline",
+    "size": "173.17 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2023/12/Alibaba-Cloud-Course-Outline.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Start Date",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "~1.5 Months"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "Fee",
+    ""
+   ],
+   [
+    "2 Installments plan",
+    "PKR 62,500 per month"
+   ],
+   [
+    "Lump sum fee",
+    "PKR 100,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Prerequisites:",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Basic Understanding of Cloud Computing:",
+    "items": [],
+    "paras": [
+     "Familiarity with fundamental cloud concepts, such as IaaS, PaaS, and SaaS, is recommended."
+    ]
+   },
+   {
+    "h": "General IT Knowledge:",
+    "items": [],
+    "paras": [
+     "Background in networking, operating systems (especially Linux/Windows), and databases will be helpful."
+    ]
+   },
+   {
+    "h": "Technical Experience (Optional but Beneficial):",
+    "items": [],
+    "paras": [
+     "Some experience with web servers, storage, and virtualization technologies is an advantage."
+    ]
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "professional-diploma-in-multicloud",
+  "h1": "Sherdil Professional Diploma in Multi-Cloud Engineering",
+  "meta": "Sherdil Professional Diploma in Multi-Cloud Engineering: live classes, hands-on projects and career support across major clouds. Fee PKR 200,000.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2025/03/Sherdil-Professional-Diploma-in-Multi-Cloud-Engineering.webp",
+  "video": null,
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "12 months in total (6 months live + 6 months self-learning)"
+   ],
+   [
+    "AWS, GCP, & Alibaba Cloud",
+    "Approx. 6 Months"
+   ],
+   [
+    "Self Learning of Azure & DevOps",
+    "6 Months"
+   ],
+   [
+    "7 Installments Plan",
+    "PKR 35,000 per month"
+   ],
+   [
+    "Lump sum Fee",
+    "PKR 200,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS • GCP • Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Includes Self-Learning Access to Azure & DevOps",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Benefits:",
+    "items": [
+     "Mentorship under Cloud professionals",
+     "Online/Onsite Training",
+     "Hands-on lab on MultiCloud",
+     "Solve real client tasks & projects",
+     "Self-paced & Instructor LED training",
+     "Working desk and Internet provided",
+     "And much more (Beyond the Basics)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "What’s Included:",
+    "items": [
+     "Lifetime LMS access upon full payment",
+     "Complimentary mock exam account included",
+     "Hands-on cloud lab environment access (available any 2 days per week as scheduled by the trainer)",
+     "Certificate awarded upon successful completion of the training"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS 3in1 Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management Roles:",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Terms & Conditions:",
+    "items": [
+     "In case a student leaves the program in the middle of the session or at the end of any specific course, he will pay the full individual fees of that course."
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "google-cloud-masterclass",
+  "h1": "Google Cloud Masterclass",
+  "meta": "25-hour Google Cloud masterclass with hands-on labs covering core GCP services and certification prep. Fee PKR 75,000. Next batch coming soon.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2025/09/Google-Masterclass.webp",
+  "video": "doqaIjkSdAE",
+  "downloads": [
+   {
+    "name": "Gogle Cloud Course Outline",
+    "size": "199.07 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2025/02/Google-Cloud-Masterclass.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Coming Soon",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "25 Hours"
+   ],
+   [
+    "Mode",
+    ""
+   ],
+   [
+    "GCP Masterclass fee",
+    "PKR 90,000"
+   ],
+   [
+    "3 Installments plan",
+    "PKR 30,000 per month"
+   ],
+   [
+    "Lump sum fee",
+    "PKR 75,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Cloud computing basics",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL:",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "aws-gcp-alibaba-azure-weekday",
+  "h1": "Multi-Cloud Golden Batch (FREE Training: AZ-104)",
+  "meta": "8-month weekday multi-cloud batch covering AWS, Google Cloud, Alibaba Cloud and Azure (AZ-104), online or onsite in Karachi. Reserve your seat.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2026/04/AWS-GCP-Alibaba-Az104.webp",
+  "video": "hejaBf1pnPA",
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "Approx. 8 Months"
+   ],
+   [
+    "Mode",
+    "Online/Onsite"
+   ],
+   [
+    "Flexible Pricing Options",
+    ""
+   ],
+   [
+    "Installments Plan",
+    "PKR 30,000 x 4 months"
+   ],
+   [
+    "Lump Sum Payment",
+    "PKR 100,000"
+   ],
+   [
+    "Special Offer",
+    "FREE Training for AZ-104"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "AWS 3in1 Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Solutions Architect:",
+    "items": [
+     "MODULE 1 · Design Resilient Architectures",
+     "MODULE 2 · Design High-Performing Architectures",
+     "MODULE 3 · Deploy and manage AWS compute resources",
+     "MODULE 4 · Design Cost-Optimized Architectures"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS SysOps Admin Associate:",
+    "items": [
+     "MODULE 1 · Monitoring, Logging, and Remediation",
+     "MODULE 2 · Reliability and Business Continuity",
+     "MODULE 3 · Deployment, Provisioning, and Automation",
+     "MODULE 4 · Security and Compliance",
+     "MODULE 5 · Networking and Content Delivery",
+     "MODULE 6 · Cost and Performance Optimization"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Modules of AWS Developer Associate:",
+    "items": [
+     "MODULE 1 · Deployment",
+     "MODULE 2 · Security",
+     "MODULE 3 · Development with AWS Services",
+     "MODULE 4 · Refactoring",
+     "MODULE 5 · Monitoring and Troubleshooting"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Please note:",
+    "items": [
+     "AWS Lab access for hands-on practice will be available on weekends only."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Course & Exam Introduction",
+    "items": [
+     "Overview of AWS course",
+     "Overview of AWS Exam",
+     "Certification Roadmap"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Regions & AZ",
+    "items": [
+     "Global footprint",
+     "Regions & availability Zones",
+     "Edge locations",
+     "Regional & local edge cache"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing",
+    "items": [
+     "Types, Categories & Features"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Services Overview (165+ Services)",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Virtual Private Cloud-VPC",
+    "items": [
+     "CIDR Blocks",
+     "Subnets",
+     "Network ACL",
+     "Route & Route tables",
+     "Internet Gateway (IGW)",
+     "NAT Gateway",
+     "VPC Peering",
+     "Security groups",
+     "S3 Endpoint",
+     "Traffic Mirroring",
+     "VPC Flow log"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Trusted Advisor:",
+    "items": [
+     "Understand the categories",
+     "Core checks",
+     "Support plan",
+     "How to use AWS trusted advisor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFront",
+    "items": [
+     "About CDN & cloud front service",
+     "Using of cloud front with origin location like S3 bucket",
+     "Configure S3 based static website with cloud front"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management (IAM)",
+    "items": [
+     "About authentication & authorization",
+     "IAM Users, Roles & Policies",
+     "Creation of Users, Groups, Roles & Policies",
+     "AWS & custom managed IAM Policies",
+     "Fine grained Policy verification on IAM users",
+     "Multi Factor Authentication (MFA)",
+     "Creation of JSON based custom Policies & testing",
+     "KMS encryption configuration & implementation"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Simple Storage Service-S3",
+    "items": [
+     "Create & configure S3 bucket & upload/drag objects",
+     "Bucket versioning & encryption",
+     "Deploy a static website on S3 bucket",
+     "Storage classes",
+     "Lifecycle policies",
+     "Bucket policies (JSON)",
+     "Bucket ACL",
+     "Tagging",
+     "Object Lock",
+     "Cross Region Replication (CRR)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudTrail",
+    "items": [
+     "About the cloud trail",
+     "Trail history",
+     "Verify user & service audit using cloud trail events",
+     "Create & configure trail with S3 bucket"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudWatch",
+    "items": [
+     "About the usage of Cloud watch",
+     "Working with metric Namespace, Dimension, metric, timestamp & units",
+     "Dashboard, Events, Logs & Alarm"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Compute Cloud (EC2)",
+    "items": [
+     "About the usage of EC2",
+     "Types & categories of EC2",
+     "On demand, Spot, reserved & scheduled Instances",
+     "AMII , templates & snapshots",
+     "Provisioning of EC2 based WIndows & linux Instances",
+     "Bastion Host & Nat Gateway",
+     "Key pairs & Security groups with port based rules",
+     "Server accessibility using RDP & SSH connection",
+     "Instance templates",
+     "Usage of Internet Gateway & NAT Gateway with EC2",
+     "Instance termination protection",
+     "Using of Instance profile to connect with S3 bucket privately in Linux VM",
+     "Working with Amazon Marketplace",
+     "SSD & HDD Volume & snapshots",
+     "Encryption at rest & in transit",
+     "Event Bridge",
+     "EC2 Image builder"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Load Balancer & Autoscaling",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Route53",
+    "items": [
+     "Route 53 & DNS Load Balancing with Route Policies",
+     "Create DNS record"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Queue Service-SQS",
+    "items": [
+     "SQS Essentials",
+     "Create Standard and FIFO Queue",
+     "Fanning out Using SNS & SQS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Simple Notification Service-SNS",
+    "items": [
+     "ELB & Auto scaling 10,000 Foot Overview",
+     "Create Application Load Balancer",
+     "AS Launch Config & AS Group",
+     "Create an EC2 Instance using AS Group"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Lambda",
+    "items": [
+     "Create Lambda Function using provided code",
+     "Test Lambda function",
+     "Create EBS Volume and take automated snapshot using Lambda"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS DynamoDB",
+    "items": [
+     "Create & configure Primary (Hash) & Sort(Range) Keys.",
+     "Modify Read Capacity Unit (RCU) & Write Capacity Unit (WCU).",
+     "Create multiple sort keys using JSON tree",
+     "Create & configure Local secondary Index (LSI)."
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS RDS",
+    "items": [
+     "Create & configure Subnet Security Group",
+     "Create & configure MYSQL based RDS with Read replica",
+     "Verify the connectivity using a MYSQL client"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Elastic Beanstalk",
+    "items": [
+     "Create Application environments (Dev, stage)",
+     "Deploy sample Node.js application",
+     "Explorer Different deployment method"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS CloudFormation",
+    "items": [
+     "About Infrastructure as Code (IaC)",
+     "Create a stack using pre-write JSON code using cloud formation.",
+     "Verify VPC & WordPress servers that were created using Cloud formation stack.",
+     "Drift Detection"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS ECR",
+    "items": [
+     "Amazon ECR (Elastic Container Registry) is a fully managed Docker container registry. It allows you to store, manage, and deploy Docker container images securely on AWS"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Systems Manager (SSM)",
+    "items": [
+     "Manage EC2 with Run Command, Patch Manager, and Session Manager"
+    ],
+    "paras": []
+   },
+   {
+    "h": "EC2 Rescue",
+    "items": [
+     "Troubleshoot EC2 issues"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS SDKs (Boto3, AWS CLI)",
+    "items": [
+     "For interacting programmatically with AWS services"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AWS Cloud Computing White Papers",
+    "items": [
+     "Overview of Amazon Web Services",
+     "Overview of Security Processes",
+     "AWS Risk & Compliance Whitepaper",
+     "Storage Options in the Cloud",
+     "Architecting for the AWS Cloud: Best Practices",
+     "Well Architected Framework"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Final Project",
+    "items": [
+     "Final Overview & Exam Discussion"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Identity & Access Management Roles:",
+    "items": [
+     "IAM roles",
+     "User types",
+     "Primitive, predefined & custom role"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Virtual Networks:",
+    "items": [
+     "Multi region network deployment",
+     "Discontiguous network implementation",
+     "Multi-region subnet",
+     "Route & route table",
+     "Cloud router",
+     "Cloud NAT",
+     "Firewall rules with tags"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud SQL",
+    "items": [
+     "Deployment of Cloud SQL",
+     "Using MySQL to setup a database engine",
+     "Using Dbeavers/ MySQL workbench to connect Database engine"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Cloud Storage:",
+    "items": [
+     "Folder setup",
+     "Upload file & folder",
+     "File lock",
+     "Change storage classes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Google Compute Engine (GCE):",
+    "items": [
+     "Windows machine deployment",
+     "Linux machine deployment",
+     "SSH & RDP access",
+     "Image & Backup",
+     "Cloud shell SSH access",
+     "Firewall tagging"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Global Load Balancer:",
+    "items": [
+     "HTTP & HTTPS load balancer",
+     "Frontend & Backend services",
+     "Link with scaling services",
+     "Global anycast IP",
+     "Application deployment using scaling & load balancing"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AutoScaling:",
+    "items": [
+     "Setup launch template",
+     "Configure & deployment of managed instance group",
+     "Link with global load balancer"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Billing, IAM & Projects:",
+    "items": [
+     "Signup & login Google cloud account",
+     "Use GCP Project 1st time",
+     "Link billing account with multiple projects",
+     "Working with IAM, IAM groups, Roles & service accounts"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Alibaba Cloud",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Introduction to Cloud Computing:",
+    "items": [
+     "Overview of Alibaba Cloud Services",
+     "Alibaba Cloud certification Roadmap & pricing",
+     "Alibaba Cloud Regions and Availability Zones",
+     "Signup & login Alibaba Cloud Account"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Networking:",
+    "items": [
+     "Design a Virtual Private Cloud (VPC) in detail",
+     "Route, Routing table & Subnets",
+     "Configure NAT Gateway",
+     "Optional Components with VPC",
+     "Design a complete VPC with HA (Complete Lab)",
+     "VPC Final Review with Exam Discussion",
+     "Server Load Balancer (SLB) in detail",
+     "Alibaba Cloud CDN & Alibaba Cloud DNS in detail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Elastic Computing Services (ECS):",
+    "items": [
+     "Alibaba ECS essentials & Components",
+     "ECS Scale in, Scale-up VS Scale-out the concept",
+     "Launch ECS with Template & Custom Image",
+     "Block Storage devices Types & Its Encryption",
+     "Private, Public & Elastic IP Address",
+     "Create and Launch ECS Linux & Windows Instance",
+     "Create Image & Snapshot",
+     "Server Load balancer (SLB) & Autoscaling concepts",
+     "Create an ECS Instance using AS Group",
+     "ECS & AS group Q/A & discussions",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Object Storage Service (OSS):",
+    "items": [
+     "Object Storage Service (OSS) essentials & components",
+     "OSS Permissions (Bucket Policies)",
+     "OSS Storage Types (Standard, IA, Archive)",
+     "Website hosting with OSS",
+     "Object Storage Service (OSS) exams Q/A discussions"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Database (RDS):",
+    "items": [
+     "RDS essentials",
+     "RDS LAB (MySql)",
+     "Lab Access: Read-Only Lab Access Provided"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Management & Monitoring:",
+    "items": [
+     "RAM essentials and best practices",
+     "RAM Policies, MFA and Roles",
+     "RAM users and groups",
+     "Create a user, group with RAM policies (Lab)",
+     "RAM Exam Q/A Discussions",
+     "Cloud Monitor"
+    ],
+    "paras": []
+   },
+   {
+    "h": "Security (OPTIONAL PART):",
+    "items": [
+     "Game Shield (Network security)",
+     "DDoS Protection (Basic, Pro, Premium) [Network security]",
+     "Cloud Firewall (Network security)",
+     "Alibaba Cloud SSL Certificate Service (Application security)",
+     "Web Application Firewall (WAF) [Application security]",
+     "Server Guard (Server security)",
+     "ActionTrail"
+    ],
+    "paras": []
+   },
+   {
+    "h": "AZ-104 (Azure Administrator Associate)",
+    "items": [
+     "Certification Road Map",
+     "Azure Fundamentals",
+     "Getting Started",
+     "Azure Portal",
+     "Subscriptions",
+     "RBAC",
+     "Cost Analysis",
+     "Budget Alerts",
+     "Azure Virtual Networking, Subnets, IP Addressing, NSGs",
+     "Azure Compute Services",
+     "Creating Azure VMs",
+     "Basic Settings of VMs",
+     "Azure AD",
+     "Create Users and Groups",
+     "Self-Service Password Reset",
+     "Azure Monitoring",
+     "Azure Bastions",
+     "Management Groups"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "professional-freelancing",
+  "h1": "Professional Freelancing Launchpad - Upwork & Fiverr Practical Training",
+  "meta": "Learn to win clients on Upwork and Fiverr in 6 live online sessions: profile, gigs, proposals and client handling. Fee PKR 20,000. Enrol now.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2026/10/Professional-Freelancing-Launchpad-Upwork-Fiverr-Practical-Training.webp",
+  "video": null,
+  "downloads": [],
+  "includes": [
+   [
+    "Start Date",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "6 Sessions"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "Fee",
+    "PKR 20,000 lumpsum"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "Course Overview:",
+    "items": [],
+    "paras": [
+     "This practical training program is designed to introduce a beginner to Upwork and Fiverr. The course includes three sessions focused on Upwork and three sessions focused on Fiverr. Each session combines concept explanation, live demonstrations, hands-on activities, and homework so the student can apply what they learn."
+    ]
+   },
+   {
+    "h": "SESSION 1 - Upwork Fundamentals & Profile Setup",
+    "items": [
+     "Understand what Upwork is and how the platform works.",
+     "Learn about clients, freelancers, job posts, Connects, and proposals.",
+     "Choose a suitable niche and clearly define the services to offer.",
+     "Build or improve the profile title, overview, skills, and profile photo.",
+     "Practical activity: Set up or optimize the student’s Upwork profile."
+    ],
+    "paras": []
+   },
+   {
+    "h": "SESSION 2 - Job Search & Proposal Writing",
+    "items": [
+     "Find relevant jobs using search filters and keywords.",
+     "Understand client requirements and identify the main project problem.",
+     "Write personalized proposals instead of generic templates.",
+     "Understand project budgets, Connects, and proposal boosting options.",
+     "Practical activity: Review real job posts and write tailored proposals."
+    ],
+    "paras": []
+   },
+   {
+    "h": "SESSION 3 - Client Conversion & Upwork Growth",
+    "items": [
+     "Communicate professionally with potential clients.",
+     "Prepare concise answers to screening questions.",
+     "Understand pricing, milestones, contracts, and basic project expectations.",
+     "Recognize common scams and avoid mistakes that can risk an account.",
+     "Practical activity: Conduct a mock client interview and create a 7-day action plan."
+    ],
+    "paras": []
+   },
+   {
+    "h": "SESSION 4 - Fiverr Fundamentals & Gig Creation",
+    "items": [
+     "Understand Fiverr’s gig-based marketplace model.",
+     "Select a niche and a clearly defined service.",
+     "Create a gig title, choose a suitable category, and add relevant search tags.",
+     "Set packages, pricing, delivery time, and service scope.",
+     "Practical activity: Create the first Fiverr gig draft."
+    ],
+    "paras": []
+   },
+   {
+    "h": "SESSION 5 - Fiverr SEO & Gig Optimization",
+    "items": [
+     "Research keywords relevant to the service and target buyers.",
+     "Write a clear gig description and useful FAQs.",
+     "Configure buyer requirements and instructions.",
+     "Plan a professional gig thumbnail and relevant portfolio samples.",
+     "Practical activity: Optimize the gig based on search intent and buyer needs."
+    ],
+    "paras": []
+   },
+   {
+    "h": "SESSION 6 - Fiverr Orders, Client Communication & Growth",
+    "items": [
+     "Handle buyer messages and inquiries professionally.",
+     "Understand custom offers and the order workflow.",
+     "Manage delivery, revisions, and review requests appropriately.",
+     "Understand Fiverr policies and account safety basics.",
+     "Practical activity: Simulate an order, draft client replies, and build a simple action plan."
+    ],
+    "paras": []
+   },
+   {
+    "h": "Expected Learning Outcomes",
+    "items": [
+     "An optimized Upwork profile and a basic portfolio plan.",
+     "Practical experience searching for jobs and writing customized proposals.",
+     "A basic understanding of client interviews and professional communication.",
+     "At least one well-structured Fiverr gig draft.",
+     "An understanding of Fiverr keyword research, pricing, packages, and gig optimization.",
+     "A simple daily client-hunting and improvement routine for both platforms."
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "devops-engineer",
+  "h1": "Sherdil Certified DevOps Engineer",
+  "meta": "Become a Sherdil Certified DevOps Engineer. Learn CI/CD, Docker, Kubernetes, Jenkins, Ansible & more. Limited seats, call +92 331 8367709 now.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2023/12/DevOps-Engineer.webp",
+  "video": "GYJvcb5sJco",
+  "downloads": [
+   {
+    "name": "DevOps Engineer Course Outline",
+    "size": "147.39 KB",
+    "url": "https://academy.sherdil.org/wp-content/uploads/2025/04/DevOps-Engineer-Course-Outline.pdf"
+   }
+  ],
+  "includes": [
+   [
+    "Start Date",
+    ""
+   ],
+   [
+    "Days",
+    ""
+   ],
+   [
+    "Timings",
+    ""
+   ],
+   [
+    "Duration",
+    "Approx. 4 Months"
+   ],
+   [
+    "Mode",
+    "Online"
+   ],
+   [
+    "DevOps Engineer Course Fee",
+    "PKR 90,000"
+   ],
+   [
+    "3 Installments plan",
+    "PKR 30,000 per month"
+   ],
+   [
+    "Lump sum fee",
+    "PKR 75,000"
+   ],
+   [
+    "Exam fee",
+    "Not included (paid to the exam provider)"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Course Outline",
+    "items": [],
+    "paras": []
+   },
+   {
+    "h": "DevOps Prerequisites:",
+    "items": [
+     "Basic IT (Information Technology) Knowledge",
+     "An understanding of networking concepts",
+     "Hardware/Software required: PC or laptop with minimum 08 GB RAM and Virtualisation features",
+     "Oracle Virtual Box or VMWare"
+    ],
+    "paras": []
+   },
+   {
+    "h": "01. Linux Essentials:",
+    "items": [
+     "Introduction",
+     "Differences between Windows, OS X, and Linux",
+     "Installation",
+     "File system",
+     "Linux Basic Commands",
+     "Shell scripting",
+     "Directory structure / permission",
+     "Storage / configuration",
+     "Archiving and compression",
+     "System monitoring tools",
+     "Job scheduling",
+     "Services",
+     "Rpm / yum"
+    ],
+    "paras": []
+   },
+   {
+    "h": "02. Git:",
+    "items": [
+     "Version Control System",
+     "Git Introduction",
+     "Installation of Git",
+     "Configuration of Git",
+     "Local Repository",
+     "Initialising Git Repository",
+     "Git Basic Example",
+     "Git branch, Git Merge",
+     "Git Diff",
+     "Git Clone",
+     "Securing Git using ssh-keys",
+     "Git Remote Repository",
+     "Git Logs"
+    ],
+    "paras": []
+   },
+   {
+    "h": "03. Docker:",
+    "items": [
+     "Introduction to Docker",
+     "Install & Setup Docker on Linux",
+     "Remove, Downgrade, Upgrade",
+     "Storage & Logging driver",
+     "Docker Registry",
+     "Docker Images",
+     "Docker Containers",
+     "Docker Diagnose",
+     "Docker file",
+     "Docker Compose",
+     "Docker Swarm",
+     "Docker Stack",
+     "Docker Networking",
+     "Docker Services",
+     "Docker Volume",
+     "Docker Swarm vs Kubernetes"
+    ],
+    "paras": []
+   },
+   {
+    "h": "04. Kubernetes:",
+    "items": [
+     "Kubernetes and its importance",
+     "Background & future",
+     "Need of Kubernetes & Big picture",
+     "What is Kubernetes for",
+     "Micro-services, What, Why and How",
+     "Containerisation and Kubernetes",
+     "Docker and Container Lifecycle",
+     "Working with Docker images"
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.1 Kubernetes Walkthrough:",
+    "items": [
+     "Architecture of Kubernetes",
+     "Cluster Architecture",
+     "Kubernetes core concepts",
+     "Overview of other installations’ options",
+     "Kubernetes API primitives"
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.2 Application Environment, Configuration:",
+    "items": [
+     "Pods, labels/selectors, replication controllers, services, API Services and other network primitives",
+     "Deployments, jobs, and services",
+     "Declarative vs imperative mode",
+     "Getting Started with YAML",
+     "Interacting with kubectl"
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.3 Observability & Maintenance:",
+    "items": [
+     "Pods health checks",
+     "Readiness/Liveness Probe",
+     "Understand how to monitor applications.",
+     "Manage application logs.",
+     "Use label selectors to schedule Pods.",
+     "Understand how resource limits"
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.4 Application Deployment & Lifecycle Management:",
+    "items": [
+     "Understand Deployments and how to perform rolling updates and rollbacks.",
+     "Know various ways to configure applications.",
+     "Know how to scale applications.",
+     "Understand the primitives necessary to create a self- healing application."
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.5 Storage / Persistence:",
+    "items": [
+     "Understand persistent volumes and know how to create them.",
+     "Understand access modes for volumes.",
+     "Understand persistent volume claims primitive.",
+     "Understand Kubernetes storage objects",
+     "Know how to configure applications with persistent storage"
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.6 Services & Networking:",
+    "items": [
+     "Services Know how",
+     "Understand the networking configuration on the cluster nodes.",
+     "Understand Pod networking concepts.",
+     "Understand service networking.",
+     "Deploy and configure network load balancer.",
+     "Know how to use Ingress rules."
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.7 Troubleshooting Best Practices:",
+    "items": [
+     "Troubleshoot application failure.",
+     "Troubleshoot control/worker plane failure.",
+     "Troubleshoot networking."
+    ],
+    "paras": []
+   },
+   {
+    "h": "4.8 Bonus Topics:",
+    "items": [
+     "Managed Kubernetes.",
+     "Getting Started with Kubernetes on EKS.",
+     "Guide to pass CKAD / CKA exam."
+    ],
+    "paras": []
+   },
+   {
+    "h": "05. Jenkins:",
+    "items": [
+     "Introduction",
+     "Download and Install Jenkins",
+     "Jenkins Configuration",
+     "Jenkins Plugins",
+     "Security Management",
+     "Freestyle jobs",
+     "Integration of Jenkins with GIT",
+     "Build Web via Code",
+     "Building a Jenkins Pipeline (CI/CD)"
+    ],
+    "paras": []
+   },
+   {
+    "h": "06. Ansible:",
+    "items": [
+     "About Ansible",
+     "How to Install Ansible",
+     "Configuring SSH and Sudo for Ansible",
+     "The Ansible Configuration File",
+     "Setting Up the Ansible Inventory",
+     "The Ansible Command",
+     "The Shell and Command Modules",
+     "Ansible course summary"
+    ],
+    "paras": []
+   }
+  ]
+ },
+ {
+  "slug": "devops-bootcamp",
+  "h1": "DevOps Engineer 1-Day BootCamp",
+  "meta": "One-day online DevOps bootcamp, 80% hands-on: Linux, Git, Jenkins, Docker, Ansible and Kubernetes. Built for developers and sysadmins moving into DevOps.",
+  "ogImage": "https://academy.sherdil.org/wp-content/uploads/2024/02/DevOps-Bootcamp.webp",
+  "video": "r19rwLT2pQM",
+  "downloads": [],
+  "includes": [
+   [
+    "On-Demand Training",
+    ""
+   ],
+   [
+    "To book your slot, email us at",
+    "training@sherdil.org"
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Master the Tools for DevOps!",
+    "items": [
+     "This intensive bootcamp equips you with the essential skills and tools to thrive in the dynamic world of DevOps. Through a blend of 80% practical hands-on exercises and 20% insightful theory, you’ll gain hands-on experience of Linux, Git, Jenkins, Docker, Ansible, and Kubernetes.",
+     "Developers transitioning to DevOps roles",
+     "IT professionals seeking DevOps expertise",
+     "System administrators looking to automate tasks",
+     "Anyone interested in streamlining software delivery",
+     "Basic knowledge of Linux is a must and DevOps concepts are essential"
+    ],
+    "paras": [
+     "Who Should Attend:"
+    ]
+   },
+   {
+    "h": "DevOps Bootcamp Key Learning Outcomes",
+    "items": [
+     "Command the power of the open-source operating system, navigating the shell and essential commands.",
+     "Master Git workflows, from creating repositories to branching, merging, and collaboration.",
+     "Automate build, test, and deployment processes using Jenkins, the leading CI/CD tool.",
+     "Package your applications into portable, self-contained Docker containers for consistent and efficient deployments.",
+     "Configure and manage your infrastructure with Ansible playbooks, automating repetitive tasks and ensuring consistency./li>",
+     "Deploy and manage containerized applications at scale using the industry-standard Kubernetes platform."
+    ],
+    "paras": [
+     "Linux Fundamentals:",
+     "Git Version Control:",
+     "Jenkins Pipeline Automation:",
+     "Docker Containerization:",
+     "Ansible Infrastructure Automation:",
+     "Kubernetes Container Orchestration:"
+    ]
+   }
+  ]
+ }
+]
