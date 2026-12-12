@@ -158,6 +158,7 @@ Allow: /
 Disallow: /_backup/
 Disallow: /tools/
 Disallow: /src/
+Disallow: /concepts/
 
 Sitemap: ${SITE.url}/sitemap.xml
 `);

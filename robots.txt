@@ -3,5 +3,6 @@ Allow: /
 Disallow: /_backup/
 Disallow: /tools/
 Disallow: /src/
+Disallow: /concepts/
 
 Sitemap: https://sherdil-it-academy.vercel.app/sitemap.xml
