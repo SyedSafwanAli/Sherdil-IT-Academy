@@ -70,3 +70,14 @@ Moving to WordPress keeps every URL, so no redirects and no lost rankings.
 * `SITE.url` in `src/site/data.mjs` is the Vercel preview domain; change it to the final domain.
 * Forms currently open WhatsApp with the filled details; WordPress should post to a real form handler.
 * Blog posts link to the articles on academy.sherdil.org until they are migrated.
+
+## Forms (SMTP)
+
+Every form is `form.lead` with `method="post"`, `data-endpoint` (empty today) and these field names:
+`name`, `email`, `phone`, `city`, `team`, `subject`, `interest`, `level`, `goal`, `message`, `consent`,
+plus hidden `form_subject`, `page_url` and the honeypot `website` (must stay empty).
+
+* WordPress: build the same fields in Contact Form 7 or Fluent Forms (keep the markup/classes), send with
+  **WP Mail SMTP** (Gmail app password or a transactional mail service), and point `data-endpoint` at the plugin.
+* Until a backend exists, `SITE.formEndpoint` is empty and submitting opens an email draft to training@sherdil.org.
+* UI states already built: required/invalid fields, consent checkbox, error banner, loading spinner, success card.

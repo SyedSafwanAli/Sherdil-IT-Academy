@@ -20,7 +20,7 @@ import pages from '../../src/site/pages.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true }); fs.writeFileSync(path.join(ROOT, p), s); };
-const CSS_V = 22;
+const CSS_V = 24;
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const HOME_RAW = read('index.html');
@@ -137,7 +137,7 @@ ${body}
   </main>
 
 ${chrome(FOOT, L, '')}
-  <script src="${L.u('assets/js/designs/v13.js?v=9')}"></script>
+  <script src="${L.u('assets/js/designs/v13.js?v=10')}"></script>
   <script src="${L.u(`assets/js/designs/v13-pages.js?v=${CSS_V}`)}" defer></script>
 </body>
 

@@ -133,12 +133,12 @@ function courseOptionsHtml(opts) {
 }
 
 /* ---------------------------------------------------------------- lead form (submits to WhatsApp; WP form plugin later) */
-export function leadForm(L, { title = 'Not sure which course fits you?', sub = 'Share a few details and a Sherdil advisor will reply on WhatsApp.', subject = 'Website enquiry', courseOptions = null, button = 'Send on WhatsApp', fields = ['name', 'phone', 'interest', 'message'] } = {}) {
+export function leadForm(L, { title = 'Not sure which course fits you?', sub = 'Share a few details and a Sherdil advisor will reply by email or phone.', subject = 'Website enquiry', courseOptions = null, button = 'Send on WhatsApp', fields = ['name', 'phone', 'interest', 'message'] } = {}) {
   const opts = courseOptions || ['AWS', 'Microsoft Azure', 'Google Cloud', 'Alibaba Cloud', 'Multi-Cloud', 'DevOps / Kubernetes', 'Corporate / team training', 'Not sure yet'];
   const f = {
     name: `<label class="field">${ico('i-user')}<span>Name<input name="name" data-label="Name" placeholder="Enter your name" required autocomplete="name"></span></label>`,
-    phone: `<label class="field">${ico('i-phone')}<span>WhatsApp number<input name="phone" data-label="WhatsApp" type="tel" placeholder="03XX XXXXXXX" required autocomplete="tel"></span></label>`,
-    email: `<label class="field">${ico('i-mail')}<span>Email<input name="email" data-label="Email" type="email" placeholder="you@example.com" autocomplete="email"></span></label>`,
+    phone: `<label class="field">${ico('i-phone')}<span>Phone / WhatsApp<input name="phone" data-label="Phone" type="tel" placeholder="03XX XXXXXXX" required autocomplete="tel"></span></label>`,
+    email: `<label class="field">${ico('i-mail')}<span>Email<input name="email" data-label="Email" type="email" placeholder="you@example.com" required autocomplete="email"></span></label>`,
     city: `<label class="field">${ico('i-pin')}<span>City<input name="city" data-label="City" placeholder="Karachi" autocomplete="address-level2"></span></label>`,
     interest: `<label class="field field--select">${ico('i-cloud')}<span>Course interest<select name="interest" data-label="Interested in" required><option value="">Choose a course</option>${courseOptionsHtml(opts)}</select></span></label>`,
     team: `<label class="field">${ico('i-users')}<span>Team size<input name="team" data-label="Team size" inputmode="numeric" placeholder="e.g. 10"></span></label>`,
@@ -153,13 +153,18 @@ export function leadForm(L, { title = 'Not sure which course fits you?', sub = '
     if (n && n !== 'message' && n !== 'interest') { rows.push(`<div class="lead__row">${f[k]}${f[n]}</div>`); i++; } else rows.push(f[k]);
   }
   return `
-          <form class="lead" novalidate data-subject="${esc(subject)}">
-            <div class="lead__head"><span class="icon-box has-3d">${ico3d(L.u, 'chat')}</span>
+          <form class="lead" method="post" action="${esc(SITE.formEndpoint)}" data-endpoint="${esc(SITE.formEndpoint)}" data-mailto="${esc(CONTACT.email)}" novalidate data-subject="${esc(subject)}">
+            <input type="hidden" name="form_subject" value="${esc(subject)}">
+            <input type="hidden" name="page_url" value="">
+            <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+            <div class="lead__head"><span class="icon-box has-3d">${ico3d(L.u, 'mail')}</span>
               <div><b>${esc(title)}</b><small>${esc(sub)}</small></div>
             </div>
             ${rows.join('\n            ')}
-            <button class="btn btn--primary btn--block btn--lg" type="submit">${ico('i-wa')}${esc(button)}</button>
-            <p class="lead__note">${ico('i-shield')}Your details are only used to reply to you.</p>
+            <label class="lead__consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Sherdil IT Academy may contact me about my enquiry.</span></label>
+            <p class="lead__error" role="alert" hidden></p>
+            <button class="btn btn--primary btn--block btn--lg lead__submit" type="submit">${ico('i-send')}<span>${esc(button)}</span></button>
+            <p class="lead__note">${ico('i-shield')}Your details are only used to reply to you. Prefer WhatsApp? <a href="${wa('Hello Sherdil IT Academy')}" target="_blank" rel="noopener">Chat with us</a></p>
           </form>`;
 }
 

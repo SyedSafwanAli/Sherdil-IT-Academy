@@ -14,6 +14,9 @@ export const SITE = {
   url: 'https://sherdil-it-academy.vercel.app',   // canonical base; switch to the WP domain at go-live
   logo: 'assets/img/live/academylogo-small.webp',
   ogImage: 'assets/img/photos/anniv7-group.webp',
+  // Form submissions (SMTP). Empty = no backend yet: the form opens an email draft to CONTACT.email.
+  // Vercel: '/api/contact'. WordPress: the form plugin's endpoint (Contact Form 7 / Fluent Forms + WP Mail SMTP).
+  formEndpoint: '',
   locale: 'en_PK',
   twitter: null,
 };

@@ -29,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="assets/css/designs/v13.css?v=9">
-  <link rel="stylesheet" href="assets/css/designs/v13-pages.css?v=22">
+  <link rel="stylesheet" href="assets/css/designs/v13-pages.css?v=24">
   <script>document.documentElement.classList.add("js");(function(){try{var t=localStorage.getItem("sherdil-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}})()</script>
   <link rel="icon" href="assets/img/live/academylogo-small.webp" type="image/webp">
   <meta name="color-scheme" content="light dark">
@@ -759,24 +759,30 @@
             </a>
           </div>
           <div class="contact-grid">
-            <form class="lead" novalidate>
+            <form class="lead" method="post" action="" data-endpoint="" data-mailto="training@sherdil.org" novalidate data-subject="Course recommendation request">
+              <input type="hidden" name="form_subject" value="Course recommendation request">
+              <input type="hidden" name="page_url" value="">
+              <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
               <div class="lead__head"><span class="icon-box has-3d"><img class="ico3d" data-icon="mail" src="assets/v13/icons3d/duo/web/mail.webp" width="96" height="96" alt="" loading="lazy" decoding="async"></span>
-                <div><b>Not Sure Which Course Fits You?</b><small>Fill out the form and our team will get back to
-                    you.</small></div>
+                <div><b>Not Sure Which Course Fits You?</b><small>Share a few details and a Sherdil advisor will reply by email or phone.</small></div>
               </div>
               <div class="lead__row">
                 <label class="field"><svg class="ico">
                     <use href="#i-user" />
-                  </svg><span>Name<input name="name" placeholder="Enter your name" required
+                  </svg><span>Name<input name="name" data-label="Name" placeholder="Enter your name" required
                       autocomplete="name"></span></label>
                 <label class="field"><svg class="ico">
                     <use href="#i-phone" />
-                  </svg><span>WhatsApp number<input name="phone" type="tel" placeholder="03XX XXXXXXX" required
+                  </svg><span>Phone / WhatsApp<input name="phone" data-label="Phone" type="tel" placeholder="03XX XXXXXXX" required
                       autocomplete="tel"></span></label>
               </div>
               <label class="field"><svg class="ico">
+                  <use href="#i-mail" />
+                </svg><span>Email<input name="email" data-label="Email" type="email" placeholder="you@example.com" required
+                      autocomplete="email"></span></label>
+              <label class="field"><svg class="ico">
                   <use href="#i-star" />
-                </svg><span>Experience level<select name="level" required>
+                </svg><span>Experience level<select name="level" data-label="Experience" required>
                     <option value="">Select experience level</option>
                     <option>Beginner, new to IT</option>
                     <option>IT background, new to cloud</option>
@@ -784,7 +790,7 @@
                   </select></span></label>
               <label class="field"><svg class="ico">
                   <use href="#i-cloud" />
-                </svg><span>Interested in<select name="interest" required>
+                </svg><span>Interested in<select name="interest" data-label="Interested in" required>
                     <option value="">Choose a cloud path</option>
                     <option>AWS</option>
                     <option>Microsoft Azure</option>
@@ -795,11 +801,14 @@
                   </select></span></label>
               <label class="field field--area"><svg class="ico">
                   <use href="#i-target" />
-                </svg><span>Goal<textarea name="goal" rows="3"
+                </svg><span>Goal<textarea name="goal" data-label="Goal" rows="3"
                     placeholder="Tell us about your career goal..."></textarea></span></label>
-              <button class="btn btn--primary btn--block btn--lg" type="submit"><svg class="ico">
+              <label class="lead__consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Sherdil IT Academy may contact me about my enquiry.</span></label>
+              <p class="lead__error" role="alert" hidden></p>
+              <button class="btn btn--primary btn--block btn--lg lead__submit" type="submit"><svg class="ico">
                   <use href="#i-send" />
-                </svg>Recommend My Course</button>
+                </svg><span>Recommend My Course</span></button>
+              <p class="lead__note"><svg class="ico"><use href="#i-shield"/></svg>Your details are only used to reply to you. Prefer WhatsApp? <a href="https://wa.me/923318367709?text=Hello%20Sherdil%20IT%20Academy" target="_blank" rel="noopener">Chat with us</a></p>
             </form>
             <div class="office">
               <div class="office__img"><img src="assets/img/photos/campus-2017.webp" alt="Sherdil IT Academy lab"
@@ -918,8 +927,8 @@
     aria-label="Chat on WhatsApp"><svg class="ico">
       <use href="#i-wa" />
     </svg></a>
-  <script src="assets/js/designs/v13.js?v=9"></script>
-  <script src="assets/js/designs/v13-pages.js?v=22" defer></script>
+  <script src="assets/js/designs/v13.js?v=10"></script>
+  <script src="assets/js/designs/v13-pages.js?v=24" defer></script>
 </body>
 
 </html>

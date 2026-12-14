@@ -50,7 +50,7 @@ pages.push({
           ${head('Still deciding?', 'Not Sure Which Course <span class="hl">Fits You?</span>', 'Tell us your background and the course you are considering. A Sherdil advisor will reply on WhatsApp within one working day.', { icon: 'i-help', center: false })}
           ${checklist(['Live classes on Google Meet, every session recorded on the LMS', 'Your own cloud lab account during the course', 'Pay in monthly instalments', 'Exam preparation for official certifications'])}
         </div>
-        ${leadForm(L, { subject: 'Course advice request', courseOptions: COURSE_OPTIONS, fields: ['name', 'phone', 'interest', 'city', 'message'], title: 'Get a course recommendation', button: 'Request a call back' })}
+        ${leadForm(L, { subject: 'Course advice request', courseOptions: COURSE_OPTIONS, fields: ['name', 'email', 'phone', 'city', 'interest', 'message'], title: 'Get a course recommendation', button: 'Request a call back' })}
       </div>`, { soft: true }),
 });
 
@@ -133,7 +133,7 @@ pages.push({
         </div>
       </div>`)
     + section(`${head('Sherdil believes in', 'Think. Learn. <span class="hl">Earn.</span>', 'Three ideas behind every course we teach.', { icon: 'i-target' })}
-      <div class="values">${[
+      <div class="vcards">${[
         ['target', 'Think with clarity', 'Look at real facts and figures, and at current and future demand, before taking an opportunity.'],
         ['cap', 'Learn with purpose', 'Build confidence and push yourself to learn harder for a better career.'],
         ['trophy', 'Earn with potential', 'The more you learn, the more you can earn.'],
@@ -164,7 +164,7 @@ pages.push({
           .map(([h, c, i, b, s, ext]) => `<a class="mirror" href="${h}"${ext ? ' target="_blank" rel="noopener"' : ''}><span class="ch ${c}">${ico(i)}</span><div><b>${b}</b><small>${esc(s)}</small></div>${ico('i-right', 'ico chev')}</a>`).join('')}
       </div>
       <div class="contact-split">
-        ${leadForm(L, { title: 'Send us a message', sub: 'We reply on WhatsApp, usually the same working day.', subject: 'Contact form', courseOptions: COURSE_OPTIONS, fields: ['name', 'phone', 'email', 'subject', 'interest', 'message'], button: 'Send message' })}
+        ${leadForm(L, { title: 'Send us a message', sub: 'We reply by email or phone, usually the same working day.', subject: 'Contact form', courseOptions: COURSE_OPTIONS, fields: ['name', 'phone', 'email', 'subject', 'interest', 'message'], button: 'Send message' })}
         <div class="offices">${CONTACT.offices.map((o, i) => `<article class="office-card mirror reveal"><span class="office-card__flag">${o.flag}</span><div><h3>${esc(o.name)}</h3>${o.lines.map((l) => `<p>${esc(l)}</p>`).join('')}${o.phones.map((p) => `<p class="office-card__ph">${ico('i-phone')}${esc(p)}</p>`).join('')}${i === 0 ? `<p class="office-card__ph">${ico('i-clock')}${esc(CONTACT.hours)}</p><a class="chip chip--blue" href="${CONTACT.maps}" target="_blank" rel="noopener">Get directions ${ico('i-pin')}</a>` : ''}</div></article>`).join('')}</div>
       </div>
       <div class="map-frame mirror reveal"><iframe title="Map: Sherdil House, North Nazimabad, Karachi" src="https://maps.google.com/maps?q=Sherdil%20House%20North%20Nazimabad%20Karachi&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>`),
@@ -202,11 +202,11 @@ pages.push({
     title: 'Transform Your IT Career with <span class="hl">Cloud & DevOps</span> Certifications',
     lead: 'Live, hands-on training from an authorised AWS and Alibaba Cloud training partner, preparing you for AWS, Azure, Google Cloud and DevOps certifications.',
     actions: btn(L.u('courses/'), 'Explore courses', { icon: 'i-cap' }) + btn(wa('I want a free career consultation'), 'WhatsApp us', { kind: 'glass', icon: 'i-wa', ext: true }),
-    side: `<div class="phero__form">${leadForm(L, { title: 'Book your free career consultation', sub: 'A Sherdil advisor will WhatsApp you within one working day.', subject: 'Free career consultation', courseOptions: COURSE_OPTIONS, fields: ['name', 'phone', 'interest', 'city'], button: 'Request a call back' })}</div>`,
+    side: `<div class="phero__form">${leadForm(L, { title: 'Book your free career consultation', sub: 'A Sherdil advisor will contact you within one working day.', subject: 'Free career consultation', courseOptions: COURSE_OPTIONS, fields: ['name', 'email', 'phone', 'city', 'interest'], button: 'Request a call back' })}</div>`,
   }) + section(`${head('The challenge', 'Is This <span class="hl">You?</span>', '', { icon: 'i-target' })}
       <div class="pain">${[['brief', 'Stuck in a low-paying IT job'], ['monitor', 'Tried self-learning but it did not work'], ['cloud', 'Confused about which cloud to learn'], ['cap', 'Fresh graduate with no direction']].map(([i, t]) => `<article class="pain__item mirror reveal"><span class="icon-box has-3d">${ico3d(L.u, i === 'brief' ? 'building' : i)}</span><h3>${t}</h3></article>`).join('')}</div>`, { soft: true })
     + section(`${head('The solution', 'Why Sherdil Is <span class="hl">Different</span>', '', { icon: 'i-star' })}
-      <div class="values">${[
+      <div class="vcards">${[
         ['play', 'Hands-on, live training', 'Live classes on Google Meet with hands-on labs. Every session is recorded on the LMS.'],
         ['medal', 'Authorised training partner', 'Authorised for AWS and Alibaba Cloud, and we also train on Microsoft Azure and Google Cloud.'],
         ['users', 'Career-first approach', 'We prepare you for official exams. Jobs are not guaranteed, but with your consent we share graduate profiles with companies that approach us.'],
@@ -300,7 +300,7 @@ pages.push({
     actions: btn(CONTACT.elearning, 'Visit elearning.sherdil.org', { icon: 'i-arrow', ext: true }) + btn(L.u('courses/'), 'Live courses', { kind: 'glass', icon: 'i-cap' }),
     side: heroPhoto(L, 'assets/img/photos/training-10pearls-a.webp', 'Sherdil cloud training session', `${ico('i-clock')}<span><b>24/7</b> access</span>`),
   }) + section(`${head('Why Sherdil E-Learning', 'Five Reasons to <span class="hl">Learn With Us</span>', '', { icon: 'i-star' })}
-      <div class="values values--5">${[
+      <div class="vcards vcards--5">${[
         ['users', 'Expert-led courses', 'Practical learning paths from experienced instructors, aligned with recognised certifications.'],
         ['clock', 'Flexible learning', 'Learn at your own pace; the platform is open 24/7 around your other commitments.'],
         ['layers', 'Broad catalogue', 'Multi-Cloud, DevOps, Data Science, Linux and more.'],
@@ -366,7 +366,7 @@ pages.push({
           ${checklist(['Cloud security, DevOps & automation', 'Multi-Cloud AWS / Azure / Google Cloud certification training', 'Onsite at your office or live online', 'Hands-on labs on real cloud accounts'])}
           <p class="center-cta" style="justify-content:flex-start">${btn(L.u('case-studies/'), 'Read our case studies', { kind: 'soft', icon: 'i-file', lg: false })}</p>
         </div>
-        ${leadForm(L, { title: 'Corporate training enquiry', sub: 'Share your team size and goals.', subject: 'Corporate training enquiry', courseOptions: COURSE_OPTIONS, fields: ['name', 'phone', 'team', 'city', 'interest', 'message'], button: 'Request a proposal' })}
+        ${leadForm(L, { title: 'Corporate training enquiry', sub: 'Share your team size and goals.', subject: 'Corporate training enquiry', courseOptions: COURSE_OPTIONS, fields: ['name', 'email', 'phone', 'team', 'interest', 'message'], button: 'Request a proposal' })}
       </div>`),
 });
 

@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/designs/v13.css?v=9">
-  <link rel="stylesheet" href="../assets/css/designs/v13-pages.css?v=22">
+  <link rel="stylesheet" href="../assets/css/designs/v13-pages.css?v=24">
   <script>document.documentElement.classList.add("js");(function(){try{var t=localStorage.getItem("sherdil-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}})()</script>
   <meta name="color-scheme" content="light dark">
 </head>
@@ -445,16 +445,21 @@
           <ul class="checks "><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Live classes on Google Meet, every session recorded on the LMS</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Your own cloud lab account during the course</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Pay in monthly instalments</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Exam preparation for official certifications</span></li></ul>
         </div>
         
-          <form class="lead" novalidate data-subject="Course advice request">
-            <div class="lead__head"><span class="icon-box has-3d"><img class="ico3d" data-icon="chat" src="../assets/v13/icons3d/duo/web/chat.webp" width="96" height="96" alt="" loading="lazy" decoding="async"></span>
-              <div><b>Get a course recommendation</b><small>Share a few details and a Sherdil advisor will reply on WhatsApp.</small></div>
+          <form class="lead" method="post" action="" data-endpoint="" data-mailto="training@sherdil.org" novalidate data-subject="Course advice request">
+            <input type="hidden" name="form_subject" value="Course advice request">
+            <input type="hidden" name="page_url" value="">
+            <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+            <div class="lead__head"><span class="icon-box has-3d"><img class="ico3d" data-icon="mail" src="../assets/v13/icons3d/duo/web/mail.webp" width="96" height="96" alt="" loading="lazy" decoding="async"></span>
+              <div><b>Get a course recommendation</b><small>Share a few details and a Sherdil advisor will reply by email or phone.</small></div>
             </div>
-            <div class="lead__row"><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Name<input name="name" data-label="Name" placeholder="Enter your name" required autocomplete="name"></span></label><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>WhatsApp number<input name="phone" data-label="WhatsApp" type="tel" placeholder="03XX XXXXXXX" required autocomplete="tel"></span></label></div>
+            <div class="lead__row"><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Name<input name="name" data-label="Name" placeholder="Enter your name" required autocomplete="name"></span></label><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span>Email<input name="email" data-label="Email" type="email" placeholder="you@example.com" required autocomplete="email"></span></label></div>
+            <div class="lead__row"><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Phone / WhatsApp<input name="phone" data-label="Phone" type="tel" placeholder="03XX XXXXXXX" required autocomplete="tel"></span></label><label class="field"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>City<input name="city" data-label="City" placeholder="Karachi" autocomplete="address-level2"></span></label></div>
             <label class="field field--select"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg><span>Course interest<select name="interest" data-label="Interested in" required><option value="">Choose a course</option><optgroup label="Upcoming batches"><option data-sub="Starts 6 Dec 2026 · PKR 90,000">AWS 3-in-1, Batch #63 (Weekends)</option><option data-sub="Starts 7 Dec 2026 · PKR 175,000">Multi-Cloud Golden Batch #17 (Weekdays)</option><option data-sub="Starts 18 Dec 2026 · PKR 5,000">AWS Fundamentals: One-Day Training</option><option data-sub="Starts 21 Dec 2026 · PKR 30,000">Cloud Computing Bootcamp for Teens</option><option data-sub="Starts 19 Dec 2026 · PKR 175,000">Multi-Cloud Golden Batch #18 (Weekends)</option><option data-sub="Starts 19 Jan 2027 · PKR 42,000">AWS 3-in-1, Batch #64 (Weekdays)</option><option data-sub="Starts 8 Jan 2027 · PKR 300,000">Multicloud Premium Course, Batch #3</option><option data-sub="PKR 90,000">Azure 2-in-1, Batch #25</option></optgroup><optgroup label="Cloud computing"><option>Sherdil Multicloud Mentorship Program</option><option data-sub="PKR 125,000">Alibaba Cloud 2-in-1</option><option data-sub="PKR 245,000">Sherdil Professional Diploma in Multi-Cloud Engineering</option><option data-sub="PKR 90,000">Google Cloud Masterclass</option><option data-sub="PKR 120,000">Multi-Cloud Golden Batch (FREE Training: AZ-104)</option></optgroup><optgroup label="Specialty"><option data-sub="PKR 20,000">Professional Freelancing Launchpad: Upwork &amp; Fiverr</option></optgroup><optgroup label="DevOps"><option data-sub="PKR 90,000">Sherdil Certified DevOps Engineer</option><option>DevOps Engineer 1-Day Bootcamp</option></optgroup><optgroup label="Other"><option>Corporate / team training</option><option>Not sure yet, need advice</option></optgroup></select></span></label>
-            <label class="field"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>City<input name="city" data-label="City" placeholder="Karachi" autocomplete="address-level2"></span></label>
             <label class="field field--area"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg><span>Message<textarea name="message" data-label="Message" rows="3" placeholder="Tell us about your goal..."></textarea></span></label>
-            <button class="btn btn--primary btn--block btn--lg" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Request a call back</button>
-            <p class="lead__note"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Your details are only used to reply to you.</p>
+            <label class="lead__consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Sherdil IT Academy may contact me about my enquiry.</span></label>
+            <p class="lead__error" role="alert" hidden></p>
+            <button class="btn btn--primary btn--block btn--lg lead__submit" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-send"/></svg><span>Request a call back</span></button>
+            <p class="lead__note"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Your details are only used to reply to you. Prefer WhatsApp? <a href="https://wa.me/923318367709?text=Hello%20Sherdil%20IT%20Academy" target="_blank" rel="noopener">Chat with us</a></p>
           </form>
       </div>
     </div>
@@ -543,8 +548,8 @@
     aria-label="Chat on WhatsApp"><svg class="ico">
       <use href="#i-wa" />
     </svg></a>
-  <script src="../assets/js/designs/v13.js?v=9"></script>
-  <script src="../assets/js/designs/v13-pages.js?v=22" defer></script>
+  <script src="../assets/js/designs/v13.js?v=10"></script>
+  <script src="../assets/js/designs/v13-pages.js?v=24" defer></script>
 </body>
 
 </html>

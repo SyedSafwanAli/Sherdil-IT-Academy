@@ -112,30 +112,55 @@
     d.addEventListener('toggle', function () { if (d.open) faqs.forEach(function (o) { if (o !== d) o.open = false; }); });
   });
 
-  /* Lead forms: validate, then hand the details to WhatsApp (WordPress will replace this with a real form handler) */
+  /* Lead forms: validate, then send by email.
+     - data-endpoint set (Vercel /api/contact, or the WordPress form plugin later): POST the form, show success / error.
+     - no endpoint yet (static site): open an email draft to the academy with the details filled in. */
   $$('form.lead').forEach(function (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var ok = true;
-      $$('[required]', form).forEach(function (f) {
-        var bad = !f.value.trim();
-        var box = f.closest('.field'); if (box) box.classList.toggle('is-invalid', bad);
-        if (bad) ok = false;
-      });
-      if (!ok) { var first = $('.is-invalid input, .is-invalid select, .is-invalid textarea', form); if (first) first.focus(); return; }
-      var lines = [form.getAttribute('data-subject') || 'Enquiry from the Sherdil IT Academy website'];
-      $$('input, select, textarea', form).forEach(function (f) {
-        if (!f.name || !f.value.trim() || f.type === 'hidden' && f.name === 'website') return;
-        var label = f.getAttribute('data-label') || f.name.charAt(0).toUpperCase() + f.name.slice(1);
-        lines.push(label + ': ' + f.value.trim());
-      });
-      window.open('https://wa.me/923318367709?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
-      var name = (form.elements.name ? form.elements.name.value.trim().split(' ')[0] : '');
+    var url = form.querySelector('[name="page_url"]');
+    if (url) url.value = location.href;
+    var err = $('.lead__error', form);
+    var btn = $('.lead__submit', form) || $('[type="submit"]', form);
+    function showError(text) { if (err) { err.textContent = text; err.hidden = false; } }
+    function done(title, text) {
       var msg = document.createElement('div');
       msg.className = 'form-ok';
       msg.setAttribute('role', 'status');
-      msg.textContent = 'Thanks' + (name ? ' ' + name : '') + '! WhatsApp has opened with your details. Send the message and a Sherdil advisor will reply shortly.';
+      msg.innerHTML = '<span class="form-ok__ic" aria-hidden="true"></span><b></b><p></p>';
+      msg.querySelector('b').textContent = title;
+      msg.querySelector('p').textContent = text;
       form.replaceWith(msg);
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (err) err.hidden = true;
+      var hp = form.querySelector('[name="website"]');
+      if (hp && hp.value) return; // bot filled the hidden field
+      var ok = true, first = null;
+      $$('[required]', form).forEach(function (f) {
+        var bad = f.type === 'checkbox' ? !f.checked : !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.value.trim()));
+        var box = f.closest('.field') || f.closest('.lead__consent'); if (box) box.classList.toggle('is-invalid', bad);
+        if (bad && !first) first = f;
+        if (bad) ok = false;
+      });
+      if (!ok) { showError('Please fill in the highlighted fields.'); if (first && first.focus) first.focus(); return; }
+      var name = (form.elements.name ? form.elements.name.value.trim().split(' ')[0] : '');
+      var endpoint = form.getAttribute('data-endpoint');
+      if (endpoint) {
+        btn.disabled = true; btn.classList.add('is-loading');
+        fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r; })
+          .then(function () { done('Thank you' + (name ? ', ' + name : '') + '!', 'Your message has been sent. A Sherdil advisor will reply by email or phone, usually the same working day.'); })
+          .catch(function () { btn.disabled = false; btn.classList.remove('is-loading'); showError('Sorry, the message could not be sent. Please try again or email ' + form.getAttribute('data-mailto') + '.'); });
+        return;
+      }
+      // no backend yet: prepare an email to the academy
+      var lines = [];
+      $$('input, select, textarea', form).forEach(function (f) {
+        if (!f.name || f.type === 'hidden' || f.type === 'checkbox' || f.name === 'website' || !f.value.trim()) return;
+        lines.push((f.getAttribute('data-label') || f.name) + ': ' + f.value.trim());
+      });
+      location.href = 'mailto:' + form.getAttribute('data-mailto') + '?subject=' + encodeURIComponent((form.getAttribute('data-subject') || 'Website enquiry') + (name ? ' from ' + name : '')) + '&body=' + encodeURIComponent(lines.join('\n'));
+      done('Almost done' + (name ? ', ' + name : '') + '!', 'Your email app has opened with your details. Press send and a Sherdil advisor will reply, usually the same working day.');
     });
   });
 })();
