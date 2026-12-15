@@ -9,6 +9,8 @@ import { CLIENT_LIST, REGIONS, clientMap, logoWall, clientStrip } from './client
 import { clientIntro, clientProcess, clientFaq, CLIENT_FAQS } from './clients-content.mjs';
 import { FEEDBACK, feedbackHero, feedbackWall } from './feedback.mjs';
 import { successHero, successFeatured, successWall, successLightbox } from './success.mjs';
+import { POSTS, CATS, postPage, postSchema, postHead, blogList, blogListSchema, postsByCat, setKnownPaths } from './blog.mjs';
+import { existsSync } from 'node:fs';
 import { esc, ico, ico3d, pkr, fmtDate, wa, pageHero, head, section, btn, courseGrid, courseCard, filters, faqBlock, leadForm, statTiles, checklist, ctaBand, initials } from './lib.mjs';
 
 const abs = (path) => `${SITE.url}/${path}`;
@@ -382,30 +384,48 @@ pages.push({
     title: 'Cloud & DevOps <span class="hl">Case Studies</span>',
     lead: 'Projects for clients in e-commerce, healthcare, financial services and software. Each shows the client\'s challenge and our solution.',
     actions: btn(L.u('contact-us/'), 'Discuss your project', { icon: 'i-chat' }),
-  }) + section(`<div class="cases">${CASES.map(([i, t, ch, so]) => `<article class="case mirror reveal"><span class="icon-box icon-box--lg">${ico(i)}</span><h2>${esc(t)}</h2><div class="case__row"><small>Client challenge</small><p>${esc(ch)}</p></div><div class="case__row case__row--sol"><small>Our solution</small><p>${esc(so)}</p></div></article>`).join('')}</div>`)
+  }) + section(`<div class="cases cases--art">${CASES.map(([i, t, ch, so], n) => { const art = CASE_ART[n]; const img = art && existsSync(new URL(`../../assets/v13/cases/${art}.webp`, import.meta.url)); return `<article class="case case--art reveal" data-tilt style="--d:${(n % 3) * 90}ms">
+        <figure class="case__art${img ? '' : ' case__art--icon'}"><span class="case__glow" aria-hidden="true"></span>${img ? `<img src="${L.u(`assets/v13/cases/${art}.webp`)}" alt="${esc(t)} illustration" width="900" height="600" loading="lazy">` : `<span class="icon-box icon-box--lg">${ico(i)}</span>`}<span class="case__num">${String(n + 1).padStart(2, '0')}</span></figure>
+        <div class="case__body"><h2>${esc(t)}</h2>
+          <div class="case__row"><small><svg class="ico"><use href="#i-target"/></svg>Client challenge</small><p>${esc(ch)}</p></div>
+          <div class="case__row case__row--sol"><small><svg class="ico"><use href="#i-check"/></svg>Our solution</small><p>${esc(so)}</p></div>
+        </div></article>`; }).join('')}</div>`)
     + section(`${head('Client spotlights', 'Selected <span class="hl">Engagements</span>', '', { icon: 'i-building' })}
       <div class="spots">${CASE_CLIENTS.map(([n, d]) => `<article class="spot mirror reveal"><b>${esc(n)}</b><p>${esc(d)}</p></article>`).join('')}</div>`, { soft: true }),
 });
 
+const CASE_ART = ['consult', 'aiops', 'devops', 'migration', 'healthcare', 'security', 'cost', 'maintenance', 'sso', 'hybrid', 'sap', 'liftshift', 'training'];
+
 /* ================================================================ UPDATES (blog index) */
 pages.push({
   slug: 'sherdil-updates', nav: 'about',
-  title: 'Sherdil Updates: Cloud Careers, Certifications & DevOps',
-  description: 'Guides from Sherdil IT Academy on cloud careers and salaries, AWS and Kubernetes certifications, DevOps courses and the cloud industry in Pakistan.',
+  title: 'Sherdil Updates: Cloud Careers, Certifications & DevOps Guides',
+  description: `${POSTS.length} guides from Sherdil IT Academy on cloud careers and salaries in Pakistan, AWS, Azure, Google Cloud and Kubernetes certifications, DevOps and IT courses in Karachi.`,
   crumbs: [['Sherdil Updates', 'sherdil-updates/']],
-  schema: () => [{ '@type': 'Blog', name: 'Sherdil Updates', url: abs('sherdil-updates/'), blogPost: UPDATES.map(([t, d, s]) => ({ '@type': 'BlogPosting', headline: t, datePublished: d, url: `https://academy.sherdil.org/${s}/` })) }],
-  body: (L) => {
-    const cats = [...new Set(UPDATES.map((u) => u[3]))];
-    const key = (c) => c.toLowerCase().replace(/[^a-z]+/g, '-');
-    return pageHero(L, {
-      crumbs: [['Sherdil Updates', 'sherdil-updates/']], eyebrow: 'Blog & news', eyebrowIcon: 'i-trend',
-      title: 'Guides for Your <span class="hl">Cloud Career</span>',
-      lead: 'Articles on cloud careers and salaries, certifications, DevOps and the cloud industry in Pakistan.',
-    }) + section(`${filters([['all', 'All articles'], ...cats.map((c) => [key(c), c])])}
-      <div class="posts">${UPDATES.map(([t, d, s, c], i) => `<article class="post fitem mirror reveal" data-cat="${key(c)}"><a class="post__media" href="https://academy.sherdil.org/${s}/" tabindex="-1" aria-hidden="true"><img src="${L.u(`assets/img/photos/${['itcn-2024-a', 'training-10pearls-a', 'anniv7-group', 'gitex-2022-a', 'lab-2017-a', 'anniv6-stage', 'meetup-2020', 'campus-2017', 'aws-meetup-habib-2019'][i % 9]}.webp`)}" alt="" loading="lazy" width="600" height="400"></a><div class="post__body"><span class="c2__tag">${esc(c)}</span><h2><a href="https://academy.sherdil.org/${s}/">${esc(t)}</a></h2><p class="post__date">${ico('i-cal')}<time datetime="${d}">${fmtDate(d, true)}</time></p><a class="post__more" href="https://academy.sherdil.org/${s}/">Read article ${ico('i-arrow')}</a></div></article>`).join('')}</div>
-      <p class="center-cta">${btn('https://academy.sherdil.org/sherdil-updates/', 'All articles', { kind: 'soft', icon: 'i-arrow', ext: true })}</p>`);
-  },
+  schema: () => [blogListSchema(POSTS)],
+  body: (L) => blogList(L),
 });
+for (const c of CATS) {
+  pages.push({
+    slug: `category/${c[0]}`, nav: 'about',
+    title: `${c[1]} | Sherdil Updates | Sherdil IT Academy`,
+    description: `${c[2]} ${postsByCat(c).length} articles from Sherdil IT Academy.`,
+    crumbs: [['Sherdil Updates', 'sherdil-updates/'], [c[1], `category/${c[0]}/`]],
+    schema: () => [blogListSchema(postsByCat(c))],
+    body: (L) => blogList(L, { cat: c }),
+  });
+}
+for (const p of POSTS) {
+  const c = CATS.find((x) => x[1] === p.section) || CATS[4];
+  pages.push({
+    slug: p.slug, nav: 'about', ogType: 'article', priority: '0.7', lastmod: (p.modified || p.published || '').slice(0, 10),
+    title: p.seoTitle, description: p.description, ogImage: p.image,
+    crumbs: [['Sherdil Updates', 'sherdil-updates/'], [c[1], `category/${c[0]}/`], [p.title, p.slug + '/']],
+    extraHead: postHead(p),
+    schema: () => postSchema(p),
+    body: (L) => postPage(p, L),
+  });
+}
 
 /* ================================================================ STUDENT FEEDBACK (reels copied from the homepage at build time) */
 pages.push({
@@ -435,5 +455,6 @@ pages.push({
   }),
 });
 
+setKnownPaths(pages.map((p) => p.slug));
 export default pages;
 export { courseCard };

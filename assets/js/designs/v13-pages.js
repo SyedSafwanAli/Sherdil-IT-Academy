@@ -394,3 +394,115 @@
   }
   ctrls.forEach(function (b) { b.addEventListener('click', function () { var k = b.getAttribute('data-ss'); show(b.classList.contains('is-on') && k !== 'all' ? 'all' : k); }); });
 })();
+
+/* Blog: copy link, table-of-contents highlight, "show all articles" */
+(function () {
+  'use strict';
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (b) {
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-copy');
+      var ok = function () { b.classList.add('is-done'); b.setAttribute('aria-label', 'Link copied'); setTimeout(function () { b.classList.remove('is-done'); b.setAttribute('aria-label', 'Copy link'); }, 1800); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, function () {}); else ok();
+    });
+  });
+  var toc = document.querySelector('.post-toc');
+  if (toc && 'IntersectionObserver' in window) {
+    var links = {};
+    Array.prototype.forEach.call(toc.querySelectorAll('a'), function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(links).forEach(function (k) { links[k].classList.toggle('is-on', k === en.target.id); });
+      });
+    }, { rootMargin: '-15% 0px -70% 0px' });
+    Object.keys(links).forEach(function (id) { var h = document.getElementById(id); if (h) io.observe(h); });
+  }
+  var wall = document.querySelector('[data-blogwall]');
+  var more = wall && wall.querySelector('[data-blogmore]');
+  if (more) more.addEventListener('click', function () { wall.classList.add('is-all'); });
+})();
+
+/* Case studies: pointer tilt + illustration parallax (own code, no third-party library) */
+(function () {
+  var cards = document.querySelectorAll('[data-tilt]');
+  if (!cards.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(hover: hover)').matches) return;
+  cards.forEach(function (card) {
+    var img = card.querySelector('.case__art img'), raf = 0;
+    card.addEventListener('pointermove', function (e) {
+      var r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () {
+        card.classList.add('is-tilting');
+        card.style.transform = 'rotateX(' + (-y * 7).toFixed(2) + 'deg) rotateY(' + (x * 9).toFixed(2) + 'deg) translateY(-6px)';
+        if (img) { img.style.setProperty('--px', (x * 14).toFixed(1) + 'px'); img.style.setProperty('--py', (y * 10).toFixed(1) + 'px'); }
+      });
+    });
+    card.addEventListener('pointerleave', function () {
+      cancelAnimationFrame(raf);
+      card.classList.remove('is-tilting');
+      card.style.transform = '';
+      if (img) { img.style.removeProperty('--px'); img.style.removeProperty('--py'); }
+    });
+  });
+})();
+
+/* Animated 3D icons: staggered idle float, pop-in on scroll, bounce when their card is hovered */
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var icons = Array.prototype.slice.call(document.querySelectorAll('img.ico3d'));
+  if (!icons.length) return;
+  icons.forEach(function (img, i) { img.style.setProperty('--i3d', (-(i * 0.7) % 5).toFixed(2) + 's'); });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      var n = 0;
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var img = en.target;
+        img.style.setProperty('--i3e', (n++ * 0.08).toFixed(2) + 's');
+        img.classList.remove('i3-wait'); img.classList.add('i3-in');
+        img.addEventListener('animationend', function done() { img.classList.remove('i3-in'); img.removeEventListener('animationend', done); });
+        io.unobserve(img);
+      });
+    }, { threshold: 0.2 });
+    icons.forEach(function (img) {
+      var r = img.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) return; // already on screen: no entrance
+      img.classList.add('i3-wait'); io.observe(img);
+    });
+  }
+
+})();
+
+/* Blender-animated 3D icons: swap each static icon for its looping animated WebP once it is on screen.
+   Static icon stays as the fallback (no JS, reduced motion, data saver). Path: icons3d/anim<set>/web/<name>.webp */
+(function () {
+  var NAMES = 'building calendar cap chat check clock cloud globe layers mail medal monitor phone pin play rocket shield trophy users'.split(' ');
+  var SETS = { duo: true, blue: false };          // which colour sets have animated renders
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (navigator.connection && navigator.connection.saveData) return;
+  var root = document.documentElement;
+  function set() { return root.dataset.theme === 'dark' ? 'blue' : 'duo'; }
+  function live(img) {
+    var s = set();
+    if (!SETS[s] || NAMES.indexOf(img.dataset.icon) < 0) return;
+    var src = img.getAttribute('src');
+    var next = src.replace(/icons3d\/[a-z]+\/web\/([a-z0-9-]+)\.webp$/, 'icons3d/anim' + s + '/web/$1.webp');
+    if (next === src) return;
+    var pre = new Image();
+    pre.onload = function () { img.setAttribute('src', next); img.classList.add('i3-live'); };
+    pre.src = next;
+  }
+  var icons = Array.prototype.slice.call(document.querySelectorAll('img.ico3d[data-icon]'));
+  if (!icons.length || !('IntersectionObserver' in window)) return;
+  var seen = [];
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { seen.push(en.target); live(en.target); io.unobserve(en.target); } });
+  }, { rootMargin: '120px 0px' });
+  icons.forEach(function (img) { io.observe(img); });
+  // the theme toggle resets icons to the static set of the new theme; re-apply the animated set afterwards
+  var btn = document.querySelector('[data-theme-toggle]');
+  if (btn) btn.addEventListener('click', function () {
+    setTimeout(function () { seen.forEach(function (img) { img.classList.remove('i3-live'); live(img); }); }, 0);
+  });
+})();

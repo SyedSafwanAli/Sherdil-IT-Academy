@@ -279,7 +279,7 @@ def ic_clock():
 
 
 def ic_layers():
-    for z, m in ((-0.55, 'navy'), (0.0, 'blue'), (0.55, 'sky')):
+    for z, m in ((-0.36, 'navy'), (0.0, 'blue'), (0.36, 'sky')):
         box((1.9, 1.9, 0.26), (0, 0, z), (0, 0, math.radians(45)), m, 0.12)
 
 

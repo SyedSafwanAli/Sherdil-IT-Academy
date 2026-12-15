@@ -20,7 +20,7 @@ import pages from '../../src/site/pages.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true }); fs.writeFileSync(path.join(ROOT, p), s); };
-const CSS_V = 24;
+const CSS_V = 32;
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const HOME_RAW = read('index.html');
@@ -115,7 +115,7 @@ for (const p of pages) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(p.title)}</title>
   <meta name="description" content="${esc(p.description)}">
-  ${seoHead({ title: p.title, description: p.description, url, image: SITE.url + '/' + (p.ogImage || SITE.ogImage), type: p.slug.startsWith('courses/') ? 'article' : 'website', noindex: p.noindex, graph })}
+  ${seoHead({ title: p.title, description: p.description, url, image: SITE.url + '/' + (p.ogImage || SITE.ogImage), type: p.ogType || (p.slug.startsWith('courses/') ? 'article' : 'website'), noindex: p.noindex, graph })}${p.extraHead ? '\n  ' + p.extraHead : ''}
   <link rel="icon" href="${L.u(SITE.logo)}" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,13 +144,13 @@ ${chrome(FOOT, L, '')}
 </html>
 `;
   write(p.flat ? `${p.slug}.html` : `${p.slug}/index.html`, html);
-  if (!p.noindex) sitemap.push({ loc: url, pri: p.slug.startsWith('courses/') ? '0.8' : p.slug.includes('/') ? '0.6' : '0.7' });
+  if (!p.noindex) sitemap.push({ loc: url, pri: p.priority || (p.slug.startsWith('courses/') ? '0.8' : p.slug.includes('/') ? '0.6' : '0.7'), lastmod: p.lastmod });
 }
 
 /* ---------------------------------------------------------------- 4. sitemap + robots */
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemap.map((s) => `  <url><loc>${s.loc}</loc><lastmod>${TODAY}</lastmod><priority>${s.pri}</priority></url>`).join('\n')}
+${sitemap.map((s) => `  <url><loc>${s.loc}</loc><lastmod>${s.lastmod || TODAY}</lastmod><priority>${s.pri}</priority></url>`).join('\n')}
 </urlset>
 `);
 write('robots.txt', `User-agent: *
